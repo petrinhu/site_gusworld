@@ -1,0 +1,26 @@
+{
+  "test_command": "bash scripts/testes.sh",
+  "timeout_sec": 90,
+  "production_globs": [
+    "src/lib/**/*.php",
+    "scripts/conversor/**/*.php",
+    "public_html/assets/**/*.js"
+  ],
+  "test_globs": [
+    "tests/**",
+    "scripts/testes-fixtures/**"
+  ],
+  "exclude_globs": [
+    "src/content/**",
+    "src/templates/**",
+    "src/includes/**",
+    "src/i18n/**",
+    "public_html/**/*.php",
+    "docs/**",
+    "data/**",
+    "resources/**",
+    "inbox/**",
+    ".claude/**"
+  ],
+  "_onde_tdd_nao_cabe": "content e i18n sao conteudo; templates e includes sao UI declarativa; scripts/*.php soltos sao script avulso (ignorados por nao casar production_globs). Conversor e JS de public_html/assets tem teste e ficam cobertos."
+}
