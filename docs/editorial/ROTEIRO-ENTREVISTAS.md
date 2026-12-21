@@ -14,6 +14,11 @@ A partir da **#3**, a seção 16 deixa de ser convidado avulso e passa a percorr
 |:--:|:----------|:-------|
 | #1 | **O criador** (`root@glyfesse>`) — o Gus entrevista quem o fez; 1ª pergunta: *"por que você me fez?"* | Publicada 2026-07-21 |
 | #2 | **O zumbi-ator** (arquétipo, não-party) — comédia de contraste, method actor sindicalizado | Publicada 2026-07-25 |
+| #3 | **Gus Vector Tavus Vance** (o entrevistador vira entrevistado; quem pergunta é o Cauã "Volt") | Publicada 2026-08-04 |
+| #4 | **Cauã "Volt" Berenger** (o Gus pergunta; a inversão da #3) | Publicada 2026-09-03 |
+| #5 | **Jaci "Proxy" Vanderbist** | Publicada 2026-09-05 |
+| #6 | **Yakov** (Trilha B) | Publicada 2026-10-29 |
+| #7 | **Brunus "Vetorial" Solveckt** (Trilha B) | Publicada 2026-11-04 |
 
 ## A fila da party
 
@@ -22,9 +27,9 @@ Fonte canônica: `Projects/gusworld/docs/narrative/characters/party.md` (rev. 2,
 | Ordem | Ed | Convidado | Idade | Papel / facção | Linguagem-âncora | Estado |
 |:-----:|:--:|:----------|:-----:|:---------------|:-----------------|:-------|
 | 1 | **#3** | **Gus Vector Tavus Vance** — o entrevistador vira entrevistado | 11 | Utility/Control · independente | **C-Arcane** | 🔒 **Fixado pelo líder** · **quem pergunta = Cauã "Volt"** (decidido 2026-07-25) |
-| 2 | (a definir) | **Cauã "Volt" Berenger** | 13 | Striker (EMP cinético) · Dutos Infernais | Pythia | proposta · ⚠️ já estreia como **entrevistador** na #3 (ver nota) |
-| 3 | (a definir) | **Jaci "Proxy" Vanderbist** | 11 | Healer biológica · Selve Sombria | Pythia | proposta |
-| 4 | (a definir) | **Bento "Requiem" Chevalier** | 14 | Tanque (gravitacional) · Ordem Recursiva | Asmódico | proposta |
+| 2 | **#4** | **Cauã "Volt" Berenger** | 13 | Striker (EMP cinético) · Dutos Infernais | Pythia | publicada na #4 (2026-09-03) |
+| 3 | **#5** | **Jaci "Proxy" Vanderbist** | 11 | Healer biológica · Selve Sombria | Pythia | publicada na #5 (2026-09-05) |
+| 4 | **#8** | **Bento "Requiem" Chevalier** | 14 | Tanque (gravitacional) · Ordem Recursiva | Asmódico | fixado pelo líder em 21/12/2026; espera o perfil Big Five do jogo |
 | 5 | (a definir) | **Iara "Lumen" Koslov** | 12 | Infiltradora (ofuscamento) · Cult Mirage (desertora) | Óxido | proposta |
 | 6 | (a definir) | **Linda "Siren" Neumann** | 12 | Crowd control (sônico) · Underground do Silêncio | Óxido | proposta |
 | 7 | (a definir) | **Dante "Grid" Alencar** ⚠️ | 13 | Suporte logístico · Periferia Industrial | Asmódico → C-Arcane | 🔒 **ENTRA, e é o ÚLTIMO** (decidido 2026-07-25) · ver ⚠️ |

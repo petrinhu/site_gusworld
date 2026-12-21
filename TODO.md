@@ -204,6 +204,7 @@ WSJF = CoD / Job Size. CoD = Valor + Criticidade + Redução de Risco (1-20 cada
 - `TODO-LINHAS-CITADAS`: a pauta e os briefs da #7 citam `TODO.md:193` para a reserva da refundação, que está em outra linha; e o registro dela diz "Ele tentou refatorar" onde a frase do líder diz "Tentei refatorar". -- origem: conferência pós-publicação da #7 · data: 2026-11-04
 - `QA-LAZY-PRINT`: o `--screenshot` do Firefox não dispara `loading=lazy`: pôster e capas saem pretos no print de página inteira sem que o site tenha defeito. O QA precisa rolar a página ou olhar o arquivo servido. -- origem: QA da #7 · data: 2026-11-04
 - `QA-FF-ISOLADO-PERFIL`: em 04/11/2026 o Firefox isolado com perfil novo falhou com "RenderCompositorSWGL failed" e BiDi recusado, enquanto o perfil `/var/tmp/qa-ed7/perfil` gravava normal. Causa não investigada. -- origem: QA da #7 · data: 2026-11-04
+- `ED8-PAUTA`: 🔄 **Edição #8 aberta em 21/12/2026.** Ordem do líder, verbatim: *"vamos para a próxima edição"*. Janela 04/09 a 11/10/2026 (escolha do líder por AskUserQuestion; esticada de 10/10 para 11/10 para a primeira imagem do GlintFx, 11/10 00:29). Tema: *"Pronto não é pronto"* (escolha do líder). Entrevista = **Bento "Requiem" Chevalier** (escolha do líder, depois de eu ter oferecido o Cauã por engano: ele saiu na #4), que ESPERA o perfil Big Five pedido ao jogo pelo bus e por mensagem direta em 21/12 (decisão do líder: "Espera o perfil"). Levantamento em scratchpad, conferência em andamento. -- origem: líder · data: 2026-12-21
 
 ## Tabela de pendências
 
