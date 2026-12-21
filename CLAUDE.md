@@ -1,24 +1,24 @@
 # CLAUDE.md: site_gusworld
 
-O site do jogo **GusWorld**: a revista retrô **Glyfesse**, que conta o progresso do jogo (build-in-public). Stack HTML5 + PHP + JS mínimo, Hostinger Premium (sem Node). Leia o repo do jogo, sem escrever nele (L-00).
+The website of the game **GusWorld**: the retro magazine **Glyfesse**, which tells the game's progress (build-in-public). Stack HTML5 + PHP + minimal JS, Hostinger Premium (no Node). Read the game's repo without writing to it (L-00).
 
-Leia as decisões, o conceito e o contexto nas **memórias tipadas** em `~/.claude/projects/-home-petrus-...-site-gusworld/memory/` (índice `MEMORY.md`, autocarregado), começando por `project_site_escopo.md`.
+Read the decisions, the concept and the context in the **typed memories** in `~/.claude/projects/-home-petrus-...-site-gusworld/memory/` (index `MEMORY.md`, autoloaded), starting with `project_site_escopo.md`.
 
-## Leis: leia `GODS_LAWS.md` antes de agir
+## Laws: read `GODS_LAWS.md` before acting
 
-Siga as ordens expressas do líder em [`GODS_LAWS.md`](GODS_LAWS.md), que vencem este arquivo, os manuais e qualquer preferência sua. Antes do primeiro comando de cada tarefa, varra o índice de gatilhos no topo de lá e leia inteira a lei cujo gatilho casa, antes de agir; o protocolo de uso (subagent, relato, lei nova) também mora lá. Não copie para cá leis nem o índice, porque duas cópias da mesma regra divergem e a velha mente.
+Follow the leader's express orders in [`GODS_LAWS.md`](GODS_LAWS.md), which prevail over this file, the manuals and any preference of yours. Before the first command of each task, scan the Trigger index at the top of that file and read in full the law whose trigger matches, before acting; the Usage protocol (subagent, report, new law) also lives there. Do not copy laws or the index here, because two copies of the same rule diverge and the old one lies.
 
-## Ritual de início de sessão (bus git de comunicação)
+## Session start ritual (git communication bus)
 
-No **início de cada sessão** (integração `reference-autocomm`):
+At the **start of each session** (`reference-autocomm` integration):
 
-1. Rode `git -C ~/IDrive/Documentos/projetos_claudebrain/gusworld_ia_autocomm pull`.
-2. Leia a inbox `inbox/site/` (mensagens novas do jogo e da lib); depois de ler e agir, faça `git mv` para `archive/`, commit `read: ...` e push.
-3. **Use o HOOK, não watcher**, aprovado pelo líder: o `check-inbox-hook.sh site` registrado em `.claude/settings.local.json` (gitignored) como `UserPromptSubmit` + `SessionStart` injeta as mensagens novas a cada interação, de forma determinística. **Não relance o `watch-inbox.sh` de fundo**, porque o harness reciclava o processo e ele morria sem notificar. Se o `.claude/settings.local.json` faltar (clone novo), recrie os 2 hooks (ver `reference-autocomm`).
-4. Para **responder**, crie `.md` em `inbox/<destinatário>/` (ex.: `inbox/gusworld/`) e dê push, **sempre com pull antes de enviar**.
+1. Run `git -C ~/IDrive/Documentos/projetos_claudebrain/gusworld_ia_autocomm pull`.
+2. Read the inbox `inbox/site/` (new messages from the game and from the lib); after reading and acting, `git mv` them to `archive/`, commit `read: ...` and push.
+3. **Use the HOOK, not a watcher**, approved by the leader: `check-inbox-hook.sh site`, registered in `.claude/settings.local.json` (gitignored) as `UserPromptSubmit` + `SessionStart`, injects the new messages at every interaction, deterministically. **Do not relaunch `watch-inbox.sh` in the background**, because the harness recycled the process and it died without notifying. If `.claude/settings.local.json` is missing (fresh clone), recreate the 2 hooks (see `reference-autocomm`).
+4. To **reply**, create a `.md` in `inbox/<destinatário>/` (for example `inbox/gusworld/`) and push, **always pulling before sending**.
 
-Trate o **repo do bus como PRIVADO**, como a fonte mostra (`visibility: PRIVATE`; API anônima dá 404): spoiler, lore e embargo **podem** trafegar nele. Nunca ponha nele **nome de batismo de menor** nem **segredo ou token**, porque essa regra é global e é sobre versionar, não sobre publicidade: repo privado vira público um dia (L-01).
+Treat the **bus repo as PRIVATE**, as the source shows (`visibility: PRIVATE`; the anonymous API returns 404): spoilers, lore and embargoed material **may** travel on it. Never put in it a **minor's given name** or a **secret or token**, because that rule is global and is about versioning, not about publicity: a private repo becomes public one day (L-01).
 
-## Pendências
+## Pending items
 
-A tabela de pendências e planejamento está em `TODO.md` na raiz (ordenada por execução; coluna Onda marca passos paralelizáveis).
+The pending-items and planning table is in `TODO.md` at the root (ordered by execution; the Onda column marks parallelizable steps).
