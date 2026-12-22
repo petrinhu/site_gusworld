@@ -689,3 +689,9 @@ A terceira linha faz o Firefox usar só fontes do sistema, que já estão na má
 - F9 e F12: "Aprovar os dois (Recomendada)".
 - F2 e F5: "Aprovar (Recomendada)". Com isso, a tradução para o inglês da Programação e o epitáfio em inglês ficam aprovados.
 - A fila §17 está vazia; só resta a F3 em execução (a entrevista do Bento).
+
+### Decisões do líder, 22/12/2026 (terceiro bloco, textos curtos)
+- Nota do editor: "A, a da Errata (Recomendada)".
+- Pensamentos do Gus na Nota, no Detonado, nas Cartas e na Errata: "Aprovar os quatro (Recomendada)".
+- Linha da capa no Expediente: "Linha seca (Recomendada)".
+- Os sete pontos menores (código "nenhum, no tempo desta edição"; rótulo "Interruptor: mostrar só a primeira imagem"; título do pôster "Depois do conserto / o que a janela mostrou"; crédito com vírgulas; "19"; Errata seca; dek): "Aprovar os sete (Recomendada)".
