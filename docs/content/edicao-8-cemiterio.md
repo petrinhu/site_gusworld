@@ -16,7 +16,8 @@ Como a pedra do "Windows por último", na #7, esta não tem data de nascimento.
 
 ### 4 a 8 horas
 **No registro desde 21/ago/2026 · &#8224;05/set/2026**
-EPITAFIO-DO-LIDER-PENDENTE
+*Aqui jaz um número.*  
+*Saiu dos documentos. Segue no registro.*
 
 O que houve antes de 21 de agosto, esta pedra não afirma. A data da morte é 5 de setembro, o dia em que o número saiu de seis documentos do jogo. A reportagem de capa conta como foi.
 
@@ -32,7 +33,8 @@ Like Issue #7's stone for "Windows last", this one has no date of birth.
 
 ### 4 to 8 hours
 **On record since Aug 21 2026 · &#8224;Sep 05 2026**
-EPITAFIO-DO-LIDER-PENDENTE
+*Here lies a number.*  
+*It left the documents. It stays on the record.*
 
 What happened before August 21, this stone does not state. The date of death is September 5, the day the number left six of the game's documents. The cover story tells how it happened.
 

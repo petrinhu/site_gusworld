@@ -676,3 +676,9 @@ A terceira linha faz o Firefox usar só fontes do sistema, que já estão na má
 **O conserto de verdade fica para o M0 da #9** (lá a referência é refeita de qualquer jeito): trocar a quarta linha do perfil por `user_pref("widget.gtk.overlay-scrollbars.enabled", false);`, que usa a barra de rolagem clássica, sem o apagamento. O nome existe no Firefox 162, conferido no binário. **[INF]** Não está medido: ele muda o desenho das caixas que rolam e por isso exigiria refazer e validar as 12 referências agora, antes do M7, sem orçamento de rodada para isso. Se o M0 da #9 der 12 de 12 em 3 rodadas com ele, a exceção da #5 deixa de existir.
 
 **A causa da diferença na #6 en 1280 da primeira tentativa** segue sem confirmação, mas a #6 en 1280 saiu igual nas 3 rodadas do M0, então ela não bloqueia nada.
+
+### Decisões do líder, 22/12/2026 08:54 (AskUserQuestion)
+- F3: "Aprovar as 6 (Recomendada)". As 18 perguntas ao Bento seguem para o agente de persona com as seis escolhas recomendadas.
+- F4: "Saiu, segue no registro (Recomendada)". O epitáfio em pt é "Aqui jaz um número. / Saiu dos documentos. Segue no registro." A tradução para o inglês, "Here lies a number. / It left the documents. It stays on the record.", é de agente e vai ao líder junto com a F2.
+- F1, F6, F7: "Aprovar as três (Recomendada)".
+- F10: "Não reescrever (Recomendada)".
