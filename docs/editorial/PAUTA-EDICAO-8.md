@@ -577,3 +577,5 @@ Registro: `TODO.md`, item `ED8-PAUTA` (commit cfb1e93, 21/12/2026; atualizado na
 - **PQ12**, resposta do líder, verbatim: "A sessão do jogo (Recomendada)". O pedido foi feito à sessão GusWorld por mensagem direta.
 - **Lacuna 10:** a sessão GusWorld confirmou por mensagem direta que o Bento entra no primeiro lote, junto com o piloto do Cauã.
 - **Capa (PQ10):** a arte foi entregue pelo líder, gerada no Grok com o prompt principal. O original fica em `resources/arquivo_pessoal_petrus/` (gitignored), tem 1408x1408 e traz a assinatura C2PA nos metadados.
+
+**Ordem do líder, 21/12/2026 22:11, verbatim:** *"personalidade de bento sendo produzida, nao publique sem a entrevista baseada nela"*. Efeito: a D4 fica resolvida para o GATE-GO. **A #8 NÃO publica sem a Entrevista do Bento feita a partir do perfil Big Five dele.** A seção 16 vazia com graça e a entrevista alternativa estão descartadas. O resto da edição segue em produção.
