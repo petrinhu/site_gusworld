@@ -581,3 +581,12 @@ Registro: `TODO.md`, item `ED8-PAUTA` (commit cfb1e93, 21/12/2026; atualizado na
 **Ordem do líder, 21/12/2026 22:11, verbatim:** *"personalidade de bento sendo produzida, nao publique sem a entrevista baseada nela"*. Efeito: a D4 fica resolvida para o GATE-GO. **A #8 NÃO publica sem a Entrevista do Bento feita a partir do perfil Big Five dele.** A seção 16 vazia com graça e a entrevista alternativa estão descartadas. O resto da edição segue em produção.
 
 - **Errata, M1 (PQ5), decisão do líder em 21/12/2026 ~22:40:** *"Corrigir e pôr na Errata (Recomendada)"*. Na #7, sec-07 (pt e en), sai a palavra "suporte" da citação, porque a fonte diz "por o Windows por ultimo". A Errata da #8 registra isso numa linha seca. O alerta do número 1.361 foi conferido pelo main e não é erro, porque o `main` do legado tem 1361 commits.
+
+## 17. Fila do líder (aberta em 21/12/2026 23:16, quando o líder foi dormir)
+
+Cada item vem com a recomendação do main. Nada aqui bloqueia o resto da produção.
+
+| # | Item | Arquivo | Recomendação |
+|---|---|---|---|
+| F1 | Aprovar a redação das 4 linhas do Gus na Programação (pt e en), que seguem a fórmula das #4 a #7, e o texto da desculpa do root | `docs/content/edicao-8-programacao.md`, pt nas linhas 18 a 29 e 54, en nas linhas 67 a 78 e 103 | Aprovar como está |
+| F2 | Tradução EN da Programação, feita por agente | mesmo arquivo | Aprovar depois da revisão |
