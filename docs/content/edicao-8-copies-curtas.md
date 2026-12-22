@@ -2,7 +2,7 @@
 
 ## Seção 10, Classificado novo
 
-> **Status: RASCUNHO v1, submeter ao líder (GATE-SPOILER e GATE-COPY).** Escrito pelo `ux-writer` em 21/12/2026, pela ordem de `docs/editorial/BRIEFS-EDICAO-8.md` §4.9 e pela D6 da pauta ("Só no mundo do jogo"). Nada aqui está aprovado; a tradução para o inglês é de agente e também vai ao líder.
+> **Status: aprovado pelo líder em 22/12/2026.** Escrito pelo `ux-writer` em 21/12/2026, pela ordem de `docs/editorial/BRIEFS-EDICAO-8.md` §4.9 e pela D6 da pauta ("Só no mundo do jogo"). a tradução para o inglês é de agente.
 > **Lacuna 4 verificada pelo main (21/12/2026 23:45):** a autoria da regra citada no comentário de 03/09 é da conta do líder, não do Gus Dragon (`VER`, última linha de 21/12 23:45).
 > Anunciante anônimo do mundo, falando de dentro (T8, L-25); a rima com o tema fica para o GATE-SPOILER.
 > **Não diz (D6, T12, L-24):** o que o GATE-SPOILER fixar; a lista fica fora do versionamento (L-09).
@@ -29,7 +29,7 @@ Interested: classifieds@glyfesse.gu · Subject: ad ID cbfdaeeb. The Glyfesse tea
 
 ## Brinquedo, legenda
 
-> **Status: RASCUNHO v1, submeter ao líder (GATE-COPY).** Escrito pelo `ux-writer` em 21/12/2026, pela ordem de `docs/editorial/BRIEFS-EDICAO-8.md` §4.12 (linhas 593 a 596) e pela D14 da pauta (verbatim em `docs/editorial/PAUTA-EDICAO-8.md:556-559`), com a PQ2 e a PQ3 (`PAUTA-EDICAO-8.md:563-564`). Nada aqui está aprovado; a tradução para o inglês é de agente e também vai ao líder. Só a legenda: os rótulos do interruptor (`BRIEFS-EDICAO-8.md:201` e `:620`) não estavam nesta ordem e seguem sem texto.
+> **Status: aprovado pelo líder em 22/12/2026.** Escrito pelo `ux-writer` em 21/12/2026, pela ordem de `docs/editorial/BRIEFS-EDICAO-8.md` §4.12 (linhas 593 a 596) e pela D14 da pauta (verbatim em `docs/editorial/PAUTA-EDICAO-8.md:556-559`), com a PQ2 e a PQ3 (`PAUTA-EDICAO-8.md:563-564`). a tradução para o inglês é de agente. Só a legenda: os rótulos do interruptor (`BRIEFS-EDICAO-8.md:201` e `:620`) não estavam nesta ordem e seguem sem texto.
 > **O que cada frase faz (D14; brief §4.12, linhas 593 a 595):** "Parou? É de propósito" diz que o quadrado parado é de propósito; "A página não está quebrada: ninguém precisa avisar a redação" diz, com a palavra do líder na D14, que não é defeito da página e que ninguém precisa avisar; a frase do interruptor diz que é assim que a janela do GlintFx ficava no Linux até o conserto de 9 de outubro; "Desligue..." diz como voltar; a última frase atende quem pediu menos movimento ao aparelho (PQ3).
 > **Uma legenda só, verdadeira nos dois modos:** com movimento, o quadrado para na primeira imagem e as outras voltam quando se desliga; com menos movimento, a tira fica só com a primeira e as outras voltam (PQ3). A última frase é condicional e vale para todos, então a legenda pode ficar sempre visível, num elemento só (aceite (b) do brief, `BRIEFS-EDICAO-8.md:603`). A legenda segue o comportamento do brief §4.12 (`:585-596`), que ainda é PROPOSTA ao GATE-LENTE e não foi renderizado: se a montagem mudar o comportamento, a legenda muda junto.
 > **Voz e glossário:** voz da revista, de fora; sem prompt, sem fala nem pensamento de personagem. Texto de papel, com acento (`docs/editorial/PIPELINE-EDICAO.md:197`). Imperativo, como as legendas dos brinquedos da banca (`src/i18n/pt.php:122`, `:170`, `:192`, `:233`). A palavra é "imagem" (en "image"), decidida, como na Galeria (`docs/content/edicao-8-galeria-bugs.md:17` e `:57`). "Interruptor" (en "switch") é o nome do controle, e o rótulo que vier tem de casar com ele. "A redação" (en "the newsroom") é o nome do contato no rodapé, "Fale com a redação" (`src/i18n/pt.php:265`; `src/i18n/en.php:258`), por onde o leitor escreveria. "Quadrado verde", e não "quadradinho", que é o nome do herói da banca (`src/i18n/pt.php:84`).
@@ -52,7 +52,7 @@ Stopped? It is on purpose. The page is not broken: no one needs to tell the news
 
 ## Brinquedo, rótulo do interruptor
 
-> **Status: RASCUNHO v1, submeter ao líder (GATE-COPY).** Escrito pelo `ux-writer` em 22/12/2026, pela ordem de `docs/editorial/BRIEFS-EDICAO-8.md` §4.12 (`:620`, "a legenda e os rótulos") e pela mensagem do main de 22/12/2026, 00:10. Ocorrência 3 de `## pt-BR` e de `## EN` neste arquivo. Nada aqui está aprovado; a tradução para o inglês é de agente e também vai ao líder.
+> **Status: aprovado pelo líder em 22/12/2026.** Escrito pelo `ux-writer` em 22/12/2026, pela ordem de `docs/editorial/BRIEFS-EDICAO-8.md` §4.12 (`:620`, "a legenda e os rótulos") e pela mensagem do main de 22/12/2026, 00:10. Ocorrência 3 de `## pt-BR` e de `## EN` neste arquivo. a tradução para o inglês é de agente.
 > **Siglas destes blocos:** `BUS/` é o clone do bus (`gusworld_ia_autocomm`, só leitura); `PRIV/` é `resources/arquivo_pessoal_petrus/edicao-8/`, fora do versionamento; `VER` é `PRIV/ed8-verificado.md`.
 > **Onde entra:** o texto troca o marcador `ROTULO-INTERRUPTOR-PENDENTE` do `<label for="ed8-j30-interruptor">`, em `src/content/edicao-8/pt/janela-30-quadros.php:6` e `src/content/edicao-8/en/janela-30-quadros.php:6`. Este agente não editou esses arquivos.
 > **Por que este texto:** "Interruptor" é a palavra da legenda ("Ligue o interruptor"; en "Flip the switch"), e "mostrar só a primeira imagem" é o que a legenda diz que acontece com ele ligado ("com o interruptor ligado fica só a primeira"; en "with the switch on only the first one stays"). Vale nos dois modos: com movimento, ligado, a janela fica na primeira imagem; com menos movimento, ligado, a tira fica só com a primeira. Um rótulo com "parar" não valeria no modo de menos movimento, em que nada anda.
@@ -76,7 +76,7 @@ Switch: show only the first image
 
 ## Seção 5, A Nota
 
-> **Status: RASCUNHO v1, submeter ao líder (GATE-COPY).** Escrito pelo `ux-writer` em 22/12/2026, pela ordem do brief §4.13, peça 1. Ocorrência 4. Molde: `src/content/edicao-7/pt/sec-05.php:7-9` (receita `classe_lista: placar`, como na #7). Fala e `//` do Gus: submeter (T7).
+> **Status: aprovado pelo líder em 22/12/2026.** Escrito pelo `ux-writer` em 22/12/2026, pela ordem do brief §4.13, peça 1. Ocorrência 4. Molde: `src/content/edicao-7/pt/sec-05.php:7-9` (receita `classe_lista: placar`, como na #7). Fala e `//` do Gus: (T7).
 > **A linha do código (trava O3, lacuna 5, fechada em `VER:99`):** nenhum arquivo C++ do jogo no recorte, até 11/10 às 15:23. O critério é o de `VER:99`, escrito: no recorte o repositório do jogo recebeu textos e uma ferramenta Python de inventário de arte (05/09 17:30), que não são código de jogo. A linha não leva data, como o Detonado ("No tempo que ela cobre"): "até 11 de outubro", sem hora, pode ser lido como o dia inteiro, e `VER:53` mostra por que isso não vale; com a hora do corte, a linha chamaria atenção para o que veio logo depois (T1). Vai como pergunta ao líder, com as três formas: sem data (recomendada), com a hora, só a data.
 > **"Prazo: nenhum":** continua valendo na janela: a regra da casa ("Sem prazo, por regra da casa", `BUS/archive/<arquivo da onda de 03/09>`) e, em 12/09, "sem prioridade e sem prazo" (`BUS/inbox/glintfx/archive/20260912-1648-gusworld-entrada.md:24`).
 > **O `//`:** novo; não repete o "eu disse que a nota subia" da #7. Em branco não é zero: dar zero já seria julgar, e não há o que jogar. Sem palavra de produção (L-25). 68 caracteres em pt e 70 em en, classe `//` (R4).
@@ -113,7 +113,7 @@ How do you grade a game that still has no code? Like this:
 
 ## Seção 8, Detonado (vazio com graça)
 
-> **Status: RASCUNHO v1, submeter ao líder (GATE-COPY; vazio, re-gate sempre).** Escrito pelo `ux-writer` em 22/12/2026, pela ordem do brief §4.13, peça 2. Ocorrência 5. Molde: `src/content/edicao-7/pt/sec-08.php:4`; o fecho continua igual ("Volta quando houver por onde começar.").
+> **Status: aprovado pelo líder em 22/12/2026 (vazio; re-gate sempre).** Escrito pelo `ux-writer` em 22/12/2026, pela ordem do brief §4.13, peça 2. Ocorrência 5. Molde: `src/content/edicao-7/pt/sec-08.php:4`; o fecho continua igual ("Volta quando houver por onde começar.").
 > **Trava O3:** a mesma da Nota (`VER:99`). Aqui a frase não usa data: "No tempo que ela cobre" vale sem depender da hora do corte.
 > **O `//`:** novo. Passa no teste da L-25: lido como fala de um menino num mundo real, é alguém que se recusa a escrever o guia de um caminho que ninguém percorreu. Sem palavra de produção. Um erro de digitação de propósito em cada língua ("nao", "im"), no ritmo do canon; o `revisor-textual` não corrige. 60 caracteres em pt e 60 em en, classe `//`.
 > **Não diz:** o que o GATE-SPOILER fixar; a lista fica fora do versionamento (L-09).
@@ -141,7 +141,7 @@ This issue has no walkthrough either. In the time it covers there was still no g
 
 ## Seção 9, Errata e Cartas
 
-> **Status: RASCUNHO v1, submeter ao líder (GATE-COPY).** Escrito pelo `ux-writer` em 22/12/2026, pela ordem do brief §4.13, peças 3 e 4, com a §4.8 (a) e (b). Ocorrência 6. Molde: `src/content/edicao-5/pt/sec-09.php` e `docs/content/edicao-6-copies-curtas.md:89-119` (dois prompts no mesmo bloco; em EN o segundo caminho vira `~/cards$`).
+> **Status: aprovado pelo líder em 22/12/2026.** Escrito pelo `ux-writer` em 22/12/2026, pela ordem do brief §4.13, peças 3 e 4, com a §4.8 (a) e (b). Ocorrência 6. Molde: `src/content/edicao-5/pt/sec-09.php` e `docs/content/edicao-6-copies-curtas.md:89-119` (dois prompts no mesmo bloco; em EN o segundo caminho vira `~/cards$`).
 > **Errata, M1:** decisão do líder, "Corrigir e pôr na Errata (Recomendada)", numa linha seca (`docs/editorial/PAUTA-EDICAO-8.md:583`). O texto da #7: `src/content/edicao-7/pt/sec-07.php:20` e `src/content/edicao-7/en/sec-07.php:20`. A fonte: `BUS/archive/20260903-0530-glintfx-novidades-paridade-e-documentacao.md:48` ("por o Windows por ultimo"). A frase da #7 é discurso indireto, por isso a Errata não a chama de citação. "Junto com esta edição" só vale se o conserto da #7 subir no mesmo deploy da #8, como na #5; se subir antes, a frase vira "já saiu da #7".
 > **Variante mais longa, em que a revista assume a palavra, se o líder preferir:** "Na #7, no Cemitério das Ideias Mortas, escrevemos "pôr o suporte ao Windows por último". A fonte, o registro da sessão do GlintFX, fala em pôr o Windows por último. A palavra "suporte" (na versão em inglês, "support") foi acréscimo nosso e sai da #7 junto com esta edição."
 > **Nota da D9:** abre com "Uma atualização, que não é correção", para não se ler como item da Errata (§4.8 b; pauta §3.1). Cita no modo da #6 (`src/content/edicao-6/pt/sec-04.php:16`): repositório, número, data. Data e hora iguais a `VER:35` (2026-09-14T22:15:19Z, 19h15 em Brasília). "Sem nenhum comentário humano" é `VER:37`; o "até ali" prende a frase à data narrada (T1). "Issue" vem explicada como "pedido público", como a Reportagem faz com a issue 11.
@@ -188,7 +188,7 @@ Letters: none this time.
 
 ## Seção 10, Classificados (reuso da #1)
 
-> **Status: RASCUNHO v1, submeter ao líder; reuso literal, sem copy nova.** Ocorrência 7. O anúncio novo é a ocorrência 1 deste arquivo ("Seção 10, Classificado novo") e entra depois do último anúncio reusado (brief §4.9). O partial de sempre é `src/content/edicao-7/pt/sec-10.php` e `en/sec-10.php`, idêntico à #1, com o prompt antigo `nome@glyfesse>` que o conversor recusa (`docs/content/DIALETO.md:47-51`); por isso o texto não é colado aqui. O marcador serve à varredura antes do GATE-GO e não pode aparecer em partial publicado.
+> **Status: aprovado pelo líder em 22/12/2026.** Ocorrência 7. O anúncio novo é a ocorrência 1 deste arquivo ("Seção 10, Classificado novo") e entra depois do último anúncio reusado (brief §4.9). O partial de sempre é `src/content/edicao-7/pt/sec-10.php` e `en/sec-10.php`, idêntico à #1, com o prompt antigo `nome@glyfesse>` que o conversor recusa (`docs/content/DIALETO.md:47-51`); por isso o texto não é colado aqui. O marcador serve à varredura antes do GATE-GO e não pode aparecer em partial publicado.
 > **Não diz:** o que o GATE-SPOILER fixar; a lista fica fora do versionamento (L-09).
 
 ## pt-BR
@@ -205,7 +205,7 @@ REUSO-EDICAO-1-CLASSIFICADOS
 
 ## Seção 12, Próximos Lançamentos
 
-> **Status: RASCUNHO v1, submeter ao líder (GATE-COPY).** Escrito pelo `ux-writer` em 22/12/2026, pela ordem do brief §4.11 e §4.13, peça 6 (D10, "Linha datada"). Ocorrência 8. Fala do root: submeter; ele reescreve como quiser.
+> **Status: aprovado pelo líder em 22/12/2026.** Escrito pelo `ux-writer` em 22/12/2026, pela ordem do brief §4.11 e §4.13, peça 6 (D10, "Linha datada"). Ocorrência 8. Fala do root: ele reescreve como quiser.
 > **Ordem:** a linha de sempre (`src/content/edicao-7/pt/sec-12.php:7`), a linha sem prazo que continua a da #7 (`:9`) e a linha datada. A linha datada põe dois fatos lado a lado e não os julga: o que a #6 publicou (`src/content/edicao-6/pt/sec-12.php:12`; en `src/content/edicao-6/en/sec-12.php:11`) e as 19 versões de 05/09 a 10/10, a primeira por decisão do líder (`VER:28`; `PRIV/fontes/contagens.md:32-33`, PODE IMPRIMIR).
 > **Número:** "19" em algarismo, pelo aceite do brief (§4.11, "o número 19"); se o líder preferir por extenso, "dezenove", como no veredito de `contagens.md`.
 > **Aceite do brief §4.11:** nenhuma das três palavras proibidas no texto do bloco (conferido com Grep).
@@ -238,7 +238,7 @@ In #6, which ran to August 20, I wrote that GlintFX would have no new version un
 
 ## Seção 13, Pôster central
 
-> **Status: RASCUNHO v1, submeter ao líder (GATE-COPY e GATE-RENDER).** Escrito pelo `ux-writer` em 22/12/2026, pela ordem do brief §4.13, peça 7 (PQ6, que altera a D5; PQ7, só o crédito). Ocorrência 9. Molde de estrutura: `src/content/edicao-7/pt/sec-13.php:34-59` (kicker, título, tarja, ficha, `alt`, crédito, dobra), montado à mão. A M5 põe a imagem no lugar do marcador `PRIMEIRA-IMAGEM` (`BRIEFS-EDICAO-8.md:886-888`).
+> **Status: aprovado pelo líder em 22/12/2026.** Escrito pelo `ux-writer` em 22/12/2026, pela ordem do brief §4.13, peça 7 (PQ6, que altera a D5; PQ7, só o crédito). Ocorrência 9. Molde de estrutura: `src/content/edicao-7/pt/sec-13.php:34-59` (kicker, título, tarja, ficha, `alt`, crédito, dobra), montado à mão. A M5 põe a imagem no lugar do marcador `PRIMEIRA-IMAGEM` (`BRIEFS-EDICAO-8.md:886-888`).
 > **Título e tarja:** "Depois do conserto / o que a janela mostrou" rima com o pôster da #7 ("Depois de apagar / e o que ficou") e diz só o que a mensagem da sessão do GlintFX garante: a cena foi desenhada depois do conserto (`BUS/archive/20261011-0029-glintfx-primeira-imagem.md:26`) e o teste leu o que a janela mostrou (`:15`), no limite da pauta (`PAUTA-EDICAO-8.md:498-499`; T13). Não usa "a primeira imagem" no título: nesta edição a Galeria, a legenda e o rótulo do brinquedo chamam de "primeira imagem" o quadro em que a janela parava, e o pôster mostra a cena depois do conserto. A legenda que a sessão propôs (`:28`) fala em "primeira janela", mas a janela já existia em 06/09 (`VER:30`).
 > **Variante de título, se o líder preferir casar com a seção 18:** "A primeira imagem / de um programa feito com o GlintFX" (en "The first image / from a program made with GlintFX"), que repete o assunto que o Gus lê no bus (`docs/content/edicao-8-gus-le-o-bus.md:22`) e o aviso "guarda a imagem para o pôster central" (`:49`). O custo é a palavra "primeira imagem" com dois sentidos na mesma edição.
 > **Ficha:** só o crédito ao GlintFX, sem linha de licença (PQ7) e sem "Imagem gerada", porque a imagem não saiu de um gerador de imagem: um programa a desenhou. Sem a medida em pixels, que não está em `contagens.md` (T10); se o main registrar a medida, ela volta ao lugar em negrito da ficha, como na #5 e na #7.
@@ -273,7 +273,7 @@ tear along the fold
 
 ## Seção 14, Brinde (reuso da #1)
 
-> **Status: RASCUNHO v1, submeter ao líder; reuso literal, sem copy nova, como na #7.** Ocorrência 10. O partial de sempre é `src/content/edicao-7/pt/sec-14.php` e `en/sec-14.php`, idêntico à #1, #3, #4 e #5. Para a M1: o partial da #7 usa a classe de terminal da #7 (`crt-v7`, `src/content/edicao-7/pt/sec-14.php:43`), e o escopo da #8 se decide na M1 (`BRIEFS-EDICAO-8.md:882`). O marcador serve à varredura antes do GATE-GO.
+> **Status: aprovado pelo líder em 22/12/2026.** Ocorrência 10. O partial de sempre é `src/content/edicao-7/pt/sec-14.php` e `en/sec-14.php`, idêntico à #1, #3, #4 e #5. Para a M1: o partial da #7 usa a classe de terminal da #7 (`crt-v7`, `src/content/edicao-7/pt/sec-14.php:43`), e o escopo da #8 se decide na M1 (`BRIEFS-EDICAO-8.md:882`). O marcador serve à varredura antes do GATE-GO.
 > **Não diz:** o que o GATE-SPOILER fixar; a lista fica fora do versionamento (L-09).
 
 ## pt-BR
@@ -290,11 +290,11 @@ REUSO-EDICAO-1-BRINDE
 
 ## Seção 15, Cupom (recorrente, sem bloco)
 
-> **Status: RASCUNHO v1, submeter ao líder. Sem bloco e sem ocorrência, de propósito, como na #7.** O Cupom é o mesmo mini-app de sempre: o partial só inclui `src/includes/cupom.php`, e a copy vem do i18n (`src/i18n/pt.php:205-225` e o par em `src/i18n/en.php`). Não há texto novo, e um bloco aqui só mudaria a contagem de ocorrências da receita. Fica registrado para a peça 8 do brief §4.13 não parecer esquecida.
+> **Status: aprovado pelo líder em 22/12/2026.** O Cupom é o mesmo mini-app de sempre: o partial só inclui `src/includes/cupom.php`, e a copy vem do i18n (`src/i18n/pt.php:205-225` e o par em `src/i18n/en.php`). Não há texto novo, e um bloco aqui só mudaria a contagem de ocorrências da receita. Fica registrado para a peça 8 do brief §4.13 não parecer esquecida.
 
 ## Seção 19, Expediente: linhas
 
-> **Status: RASCUNHO v1, submeter ao líder (GATE-COPY).** Escrito pelo `ux-writer` em 22/12/2026, pela ordem do brief §4.13, peça 10, itens (a) a (f), e pelo pedido do main (capa gerada pelo líder no Grok, HQ, declaração de IA, crédito do Gus Dragon). Ocorrência 11. Montado à mão, no molde de `src/content/edicao-7/pt/sec-19.php:11-29`: cada parágrafo vira um `<p class="colo-creditos">`, e o último, `colo-direitos`. O "Escrito por / Editado por" e o cabeçalho que sai dos dados continuam como na #7 e não estão aqui.
+> **Status: aprovado pelo líder em 22/12/2026.** Escrito pelo `ux-writer` em 22/12/2026, pela ordem do brief §4.13, peça 10, itens (a) a (f), e pelo pedido do main (capa gerada pelo líder no Grok, HQ, declaração de IA, crédito do Gus Dragon). Ocorrência 11. Montado à mão, no molde de `src/content/edicao-7/pt/sec-19.php:11-29`: cada parágrafo vira um `<p class="colo-creditos">`, e o último, `colo-direitos`. O "Escrito por / Editado por" e o cabeçalho que sai dos dados continuam como na #7 e não estão aqui.
 > **Ordem proposta:** capa, pôster, HQ, crédito do Gus Dragon, entrevista (marcador), texto, traduções, direitos.
 > **Capa (f):** a linha do brief, "Prompt: Claude · Imagem gerada: Grok Imagine" (PQ10; `PAUTA-EDICAO-8.md:285` e `:579`). Não fala em C2PA. Justificativa em PRIV/expediente-fora.md. A linha declara a ferramenta e o prompt, sem defesa por pessoa nem por intenção (memória de disclosure).
 > **Pôster (a):** desenhado por um programa de exemplo de uma biblioteca escrita com agentes de IA (L-09; `PAUTA-EDICAO-8.md:292`), capturado por um teste automático (`BUS/archive/20261011-0029-glintfx-primeira-imagem.md:15`), com só o crédito ao GlintFX (PQ7). O rodapé de toda página diz "exceto obras de terceiros creditadas no Expediente" (`src/i18n/pt.php:264`); esta é a linha que credita.
@@ -349,7 +349,7 @@ All rights reserved.
 
 ## Seção 19, Expediente: nota do editor
 
-> **Status: RASCUNHO v1, submeter ao líder; o texto é dele (pauta §6, item 3; brief §4.13, peça 11).** Ocorrência 12. O bloco traz só o prompt do root e o marcador `NOTA-DO-EDITOR-PENDENTE`. Responde à nota da #7 (`src/content/edicao-7/pt/sec-19.php:35`). Abaixo, três opções marcadas PROPOSTA, para o líder escolher, reescrever ou ditar outra. Pela D3, nenhuma afirma a origem do número.
+> **Status: aprovado pelo líder em 22/12/2026: opção A, a da Errata.** Ocorrência 12. O bloco traz só o prompt do root e o marcador `NOTA-DO-EDITOR-PENDENTE`. Responde à nota da #7 (`src/content/edicao-7/pt/sec-19.php:35`). Abaixo, as três opções PROPOSTA; a escolhida é a A. Pela D3, nenhuma afirma a origem do número.
 > **PROPOSTA A (recomendada; a Errata):** pt "Na edição passada eu escrevi que a decisão e a frase estavam aqui, com as datas. Estavam. Na mesma edição havia uma palavra que a fonte não tinha. Esta edição tira a palavra e diz onde ela estava." en "Last issue I wrote that the decision and the sentence were here, with their dates. They were. The same issue had a word the source did not have. This issue takes the word out and says where it was."
 > **PROPOSTA B (o número):** pt "Em 28 de agosto eu derrubei um número. Em 5 de setembro ele ainda estava escrito nos documentos do jogo. Esta edição conta como ele saiu de lá, e sobre ele só afirma o que o registro mostra." en "On August 28 I struck down a number. On September 5 it was still written in the game's documents. This issue tells how it came out of them, and about it claims only what the record shows."
 > **PROPOSTA C (o título):** pt "Na edição passada, as decisões eram minhas e estavam aqui, com as datas. Nesta, uma regra parecia pronta e não estava. A edição para em 11 de outubro sem dizer se agora está, e eu também não digo." en "Last issue, the decisions were mine and were here, with their dates. In this one, a rule looked done and was not. The issue stops on October 11 without saying whether it is now, and I do not say either."
@@ -374,7 +374,7 @@ NOTA-DO-EDITOR-PENDENTE
 
 ## Dek da capa
 
-> **Status: RASCUNHO v1, submeter ao líder (GATE-COPY), PROPOSTA.** Escrito pelo `ux-writer` em 22/12/2026, pela ordem do brief §4.13, peça 12, e da pauta §7. Ocorrência 13. Vai em `data/edicoes.php` pela M8a (este agente não edita esse arquivo). Fecha com a frase de janela no molde da #7 ("Esta edição vai até 3 de setembro."), com o começo, como no exemplo do brief.
+> **Status: aprovado pelo líder em 22/12/2026.** Escrito pelo `ux-writer` em 22/12/2026, pela ordem do brief §4.13, peça 12, e da pauta §7. Ocorrência 13. Vai em `data/edicoes.php` pela M8a (este agente não edita esse arquivo). Fecha com a frase de janela no molde da #7 ("Esta edição vai até 3 de setembro."), com o começo, como no exemplo do brief.
 > **D3 e T14:** "parecia decidido" é a formulação da Reportagem ("parecia decidida", `docs/content/edicao-8-reportagem.md:16`). "Uma janela que parecia pronta": a janela do GlintFX, dada como quase pronta em 06/09 e parada no Linux até o conserto de 09/10 (`VER:29`, `VER:45`). As duas metades rimam com o título, "Pronto Não É Pronto".
 > **Tamanho:** pt 113 caracteres, en 107, contados à mão; o dek da #7 tem 114 em pt (`data/edicoes.php`).
 > **Não diz:** o que o GATE-SPOILER fixar; a lista fica fora do versionamento (L-09).
