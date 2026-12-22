@@ -1,6 +1,6 @@
 # Edição #8 · Seção 18 · O Gus lê o bus
 
-> RASCUNHO v1, submeter ao líder. Escrito pelo `technical-writer` em 21/12/2026 a partir do brief §4.5 de `docs/editorial/BRIEFS-EDICAO-8.md` (com a ordem de serviço comum da §3.2 e as travas da §1), da pauta rev. 1 (D5 alterada pela PQ6; PQ8) e da tabela verificada privada (`VER`, em `resources/arquivo_pessoal_petrus/edicao-8/`, fora do versionamento). Porte S, teto de 200 palavras no bloco pt-BR. Molde: `docs/content/edicao-7-gus-le-o-bus.md`.
+> APROVADA pelo líder em 22/12/2026 (decisão F8). Escrito pelo `technical-writer` em 21/12/2026 a partir do brief §4.5 de `docs/editorial/BRIEFS-EDICAO-8.md` (com a ordem de serviço comum da §3.2 e as travas da §1), da pauta rev. 1 (D5 alterada pela PQ6; PQ8) e da tabela verificada privada (`VER`, em `resources/arquivo_pessoal_petrus/edicao-8/`, fora do versionamento). Porte S, teto de 200 palavras no bloco pt-BR. Molde: `docs/content/edicao-7-gus-le-o-bus.md`.
 > N = 1, medido na O2 e recontado por mim, só leitura (Notas, item 2). Grau 1 da fórmula (`canon_gus_le_o_bus_formula`): o comentário vem antes da leitura; não há grau 2 nem a ironia do grau 3.
 > A imagem não aparece nesta seção (PQ6, que altera a D5): ela vai ao pôster central, com a legenda. Aqui ela só é citada em texto. Nenhuma tag de imagem e nenhum marcador de imagem neste arquivo.
 > O silêncio da caixa se conta sem contar (PQ8). A mensagem não traz nada do Gus Dragon, e esta seção não o cita.
