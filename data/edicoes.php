@@ -328,33 +328,22 @@ return [
         'na_linha_tempo' => true,
     ],
 
-    // ── #8 · RASCUNHO (NÃO renderizado) ───────────────────────────────────────
-    // Demonstra o mecanismo do drip: estado 'rascunho' fica no array mas NUNCA
-    // aparece na banca/linha (os helpers o filtram). Publicar = trocar a string
-    // abaixo para 'publicada'. Mantido deliberadamente vago e sem frame para
-    // não spoilar nada. Preencher titulo/dek/frame/data reais só na hora de
-    // publicar. É o marcador do drip que a #7 deixou de ser ao publicar: o
-    // array sempre reserva a próxima vaga.
-    //
-    // ★ ELA NÃO É ENFEITE (ED5-PAUTA): é a FIXTURE VIVA de que
-    // tests/linha-tempo-vazia.test.php e tests/og-banca-ed.test.php dependem
-    // para provar o guard anti-vazamento de rascunho — sem NENHUM 'rascunho'
-    // neste array, os dois guards passam à toa (nada sobra pra filtrar) e não
-    // testam mais nada. Isso já aconteceu uma vez: quando a #5 foi publicada
-    // sem deixar sucessora, a suíte ficou vermelha por FALTA de fixture, não
-    // por bug. Ao publicar a #8 de verdade, criar a #9 com este mesmo molde
-    // ANTES de rodar a suíte de novo — nunca depois.
+    // ── #8 · PRONTO NÃO É PRONTO ─────────────────────────────────────────────
+    // Publicada em 22/12/2026 por ordem do líder ("autorizo push/merge/tag/deploy"),
+    // com o uptime capturado no ato.
     [
         'numero'         => 8,
         'revisao'        => 1,
-        'estado'         => 'rascunho',
+        'estado'         => 'publicada',
         'slug_pt'        => 'edicao-8',
         'slug_en'        => 'edition-8',
         'data'           => '2026-09-04',
         'titulo_pt'      => 'Pronto Não É Pronto',
         'titulo_en'      => 'Done Is Not Done',
-        'dek_pt'         => '',
-        'dek_en'         => '',
+        'dek_pt'         => 'Um número que parecia decidido e uma janela que parecia pronta. '
+                          . 'Esta edição vai de 4 de setembro a 11 de outubro.',
+        'dek_en'         => 'A number that looked decided and a window that looked done. '
+                          . 'This issue runs from September 4 to October 11.',
         'frame'          => '/assets/edicao-8/capa-pronto.jpg',
         'frame_alt_pt'   => 'Fichas de papel pautado e formulários com caixas vazias, uma delas circulada à mão em rosa; '
                           . 'à direita, a tela de um monitor antigo com um visto ciano.',
@@ -362,6 +351,45 @@ return [
                           . 'on the right, the screen of an old monitor with a cyan check mark.',
         'og_image'       => '/assets/edicao-8/og-edicao-8.jpg',
         'capa_en'        => '/assets/edicao-8/og-edicao-8-en.jpg',
+        // UPTIME das sessões de trabalho no expediente do masthead (ver a
+        // nota da #3). Capturado no publish real via `scripts/uptime-sessoes.sh`
+        // e CONGELADO: registro histórico datado, não um contador vivo.
+        'uptime'         => ['jogo' => 2611, 'glintfx' => 1806], // capturado em 22/12/2026 11:41
+        'na_linha_tempo' => true,
+    ],
+
+    // ── #9 · RASCUNHO (NÃO renderizado) ──────────────────────────────────────
+    // Demonstra o mecanismo do drip: estado 'rascunho' fica no array mas NUNCA
+    // aparece na banca/linha (os helpers o filtram). Publicar = trocar a string
+    // abaixo para 'publicada'. Mantido deliberadamente vago e sem frame para
+    // não spoilar nada. Preencher titulo/dek/frame/data reais só na hora de
+    // publicar. É o marcador do drip que a #8 deixou de ser ao publicar: o
+    // array sempre reserva a próxima vaga.
+    //
+    // ★ ELA NÃO É ENFEITE (ED5-PAUTA): é a FIXTURE VIVA de que
+    // tests/linha-tempo-vazia.test.php e tests/og-banca-ed.test.php dependem
+    // para provar o guard anti-vazamento de rascunho: sem NENHUM 'rascunho'
+    // neste array, os dois guards passam à toa (nada sobra pra filtrar) e não
+    // testam mais nada. Isso já aconteceu uma vez: quando a #5 foi publicada
+    // sem deixar sucessora, a suíte ficou vermelha por FALTA de fixture, não
+    // por bug. Ao publicar a #9 de verdade, criar a #10 com este mesmo molde
+    // ANTES de rodar a suíte de novo, nunca depois.
+    [
+        'numero'         => 9,
+        'revisao'        => 1,
+        'estado'         => 'rascunho',
+        'slug_pt'        => 'edicao-9',
+        'slug_en'        => 'edition-9',
+        'data'           => '',
+        'titulo_pt'      => '',
+        'titulo_en'      => '',
+        'dek_pt'         => '',
+        'dek_en'         => '',
+        'frame'          => null,
+        'frame_alt_pt'   => null,
+        'frame_alt_en'   => null,
+        'og_image'       => null,
+        'capa_en'        => null,
         'na_linha_tempo' => true, // era visual: entrará no scrubber quando publicar
     ],
 
