@@ -4,7 +4,7 @@
 <figure class="ed8-janela30">
   <input type="checkbox" id="ed8-j30-interruptor" class="ed8-janela30-chk" autocomplete="off" aria-describedby="ed8-j30-legenda">
   <label for="ed8-j30-interruptor" class="ed8-janela30-rotulo">ROTULO-INTERRUPTOR-PENDENTE</label>
-  <div class="ed8-janela30-janela" tabindex="0">
+  <div class="ed8-janela30-janela" role="region" aria-label="Janela do brinquedo, 30 imagens">
     <div class="ed8-janela30-tira">
 <?php for ($i = 0; $i < 30; $i++) : ?>
       <span class="ed8-janela30-cel" style="--i:<?= $i ?>"><span class="ed8-janela30-sq"></span></span>

@@ -682,3 +682,10 @@ A terceira linha faz o Firefox usar só fontes do sistema, que já estão na má
 - F4: "Saiu, segue no registro (Recomendada)". O epitáfio em pt é "Aqui jaz um número. / Saiu dos documentos. Segue no registro." A tradução para o inglês, "Here lies a number. / It left the documents. It stays on the record.", é de agente e vai ao líder junto com a F2.
 - F1, F6, F7: "Aprovar as três (Recomendada)".
 - F10: "Não reescrever (Recomendada)".
+
+### Decisões do líder, 22/12/2026 (segundo bloco, AskUserQuestion)
+- F11: "A, com barras (Recomendada)".
+- F8: "Aprovar como está (Recomendada)".
+- F9 e F12: "Aprovar os dois (Recomendada)".
+- F2 e F5: "Aprovar (Recomendada)". Com isso, a tradução para o inglês da Programação e o epitáfio em inglês ficam aprovados.
+- A fila §17 está vazia; só resta a F3 em execução (a entrevista do Bento).

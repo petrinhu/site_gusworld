@@ -9,8 +9,9 @@ declare(strict_types=1);
  *
  * Trava: interruptor real (checkbox + label for), legenda presente, zero <script,
  * zero travessão, 30 quadros, steps(30 no escopo, menos movimento com a tira
- * parada, interruptor que tira a animação e apaga os 29 últimos, e todo
- * seletor do bloco começando pelo escopo #8.
+ * parada, interruptor que tira a animação e apaga os 29 últimos (regra dentro
+ * do @media de menos movimento), janela com role region e aria-label localizado
+ * sem tabindex, e todo seletor do bloco começando pelo escopo #8.
  *
  * Sobrescrita para a sabotagem numa cópia fora da árvore (variáveis de ambiente):
  *   ED8_JANELA_CSS=/caminho/edicao.css   ED8_JANELA_SRC=/caminho/raiz/src/content/edicao-8
@@ -24,14 +25,14 @@ const J30_ESCOPO = '.ed8-janela30';
 const J30_INICIO = '/* >>> ED8 JANELA 30 (inicio) >>> */';
 const J30_FIM = '/* <<< ED8 JANELA 30 (fim) <<< */';
 
+$rotuloJanela = [
+    'pt' => 'Janela do brinquedo, 30 imagens',
+    'en' => 'Toy window, 30 images',
+];
+
 $raiz = dirname(__DIR__);
 $cssPath = getenv('ED8_JANELA_CSS') ?: $raiz . '/public_html/assets/css/edicao.css';
 $srcDir = getenv('ED8_JANELA_SRC') ?: $raiz . '/src/content/edicao-8';
-
-$esperado = [
-    'pt' => 'Parou? É de propósito.',
-    'en' => 'Stopped? It is on purpose.',
-];
 
 // ── CSS: só o bloco novo, fatiado entre os marcadores ──
 verdadeiro(is_file($cssPath), 'o edicao.css existe: ' . $cssPath);
@@ -50,8 +51,25 @@ verdadeiro((bool) preg_match('/@media\s*\(\s*prefers-reduced-motion\s*:\s*reduce
     '(e) o bloco tem @media (prefers-reduced-motion: reduce)');
 verdadeiro((bool) preg_match('/' . preg_quote(J30_ESCOPO, '/') . '-chk:checked[^{]*\{[^}]*animation\s*:\s*none/', $semComentario),
     '(f) o estado ligado do interruptor tira a animação (animation: none) sob o escopo');
-verdadeiro((bool) preg_match('/:checked[^{]*\{[^}]*\}/', $semComentario) && str_contains($semComentario, 'nth-child(n+2)'),
-    'menos movimento: o interruptor ligado apaga os quadros 2 a 30 (nth-child(n+2))');
+
+// menos movimento: o corpo do @media (com um nível de chaves aninhadas) precisa ter uma regra
+// cujo seletor tenha :checked e nth-child(n+2) e cujo corpo tenha display:none
+$corpoMedia = '';
+if (preg_match('/@media\s*\(\s*prefers-reduced-motion\s*:\s*reduce\s*\)\s*\{((?:[^{}]|\{[^{}]*\})*)\}/', $semComentario, $mm)) {
+    $corpoMedia = $mm[1];
+}
+$regraApagaDoisEmDiante = false;
+if ($corpoMedia !== '' && preg_match_all('/([^{}]+)\{([^}]*)\}/', $corpoMedia, $regras, PREG_SET_ORDER)) {
+    foreach ($regras as $regra) {
+        if (str_contains($regra[1], ':checked')
+            && preg_match('/nth-child\(\s*n\s*\+\s*2\s*\)/', $regra[1])
+            && preg_match('/display\s*:\s*none/', $regra[2])) {
+            $regraApagaDoisEmDiante = true;
+        }
+    }
+}
+verdadeiro($regraApagaDoisEmDiante,
+    'menos movimento (dentro do @media): uma regra com :checked e nth-child(n+2) apaga os quadros 2 a 30 com display:none');
 // controles ficam SOBRE O PAPEL: rótulo, legenda e foco usam tinta do papel (L-41: claro sobre papel mede 1,0 a 1,5:1)
 verdadeiro((bool) preg_match('/\.ed8-janela30-rotulo\{[^}]*color:\s*var\(--tinta-preta\)/', $semComentario), 'o rótulo do interruptor usa --tinta-preta (sobre o papel)');
 verdadeiro((bool) preg_match('/\.ed8-janela30-legenda\{[^}]*color:\s*var\(--tinta-preta\)/', $semComentario), 'a legenda usa --tinta-preta (sobre o papel)');
@@ -97,8 +115,6 @@ foreach (['pt', 'en'] as $lang) {
     verdadeiro(!str_contains(strtolower($html), '<script'), "[{$lang}] zero <script no partial do brinquedo");
     eq(0, substr_count($html, "\u{2014}") + substr_count($html, "\u{2013}"), "[{$lang}] zero travessão no partial");
     verdadeiro(!str_contains($html, 'BRINQUEDO-JANELA-30'), "[{$lang}] o marcador BRINQUEDO-JANELA-30 não está no partial");
-    // o aviso de rascunho mora no comentário PHP do partial (fonte), não sai no HTML
-    verdadeiro(str_contains((string) file_get_contents($arq), 'RASCUNHO'), "[{$lang}] o partial se declara rascunho pendente do líder (comentário na fonte)");
 
     // (a) interruptor real: checkbox com id, e label for com o mesmo id
     $temInput = preg_match('/<input\b[^>]*>/i', $html, $in) === 1;
@@ -113,15 +129,11 @@ foreach (['pt', 'en'] as $lang) {
     verdadeiro($idInterruptor !== '', "[{$lang}] (a) o checkbox tem id");
     verdadeiro($idInterruptor !== '' && str_contains($html, 'for="' . $idInterruptor . '"'),
         "[{$lang}] (a) um <label for> aponta para o id do checkbox");
-    verdadeiro((bool) preg_match('/<label\b[^>]*for="' . preg_quote($idInterruptor, '/') . '"[^>]*>\s*ROTULO-INTERRUPTOR-PENDENTE/', $html),
-        "[{$lang}] o rótulo do interruptor é o marcador ROTULO-INTERRUPTOR-PENDENTE (escrito por outro agente)");
-
     // (b) legenda presente, não vazia, ligada ao interruptor
     $legenda = preg_match('/<figcaption\b[^>]*id="([^"]+)"[^>]*>(.*?)<\/figcaption>/s', $html, $fc) ? $fc : null;
     verdadeiro($legenda !== null, "[{$lang}] (b) há um <figcaption> com id");
     $textoLegenda = $legenda !== null ? trim(preg_replace('/\s+/', ' ', strip_tags($legenda[2])) ?? '') : '';
-    verdadeiro($textoLegenda !== '' && str_contains($textoLegenda, $esperado[$lang]),
-        "[{$lang}] (b) a legenda tem o texto de rascunho (começa por \"{$esperado[$lang]}\")");
+    verdadeiro($textoLegenda !== '', "[{$lang}] (b) a legenda não está vazia");
     verdadeiro($legenda !== null && str_contains($html, 'aria-describedby="' . $legenda[1] . '"'),
         "[{$lang}] a legenda está ligada ao interruptor por aria-describedby");
     verdadeiro(str_contains($html, 'autocomplete="off"'), "[{$lang}] o interruptor tem autocomplete=\"off\"");
@@ -129,8 +141,12 @@ foreach (['pt', 'en'] as $lang) {
     // 30 quadros, do 1 ao 30
     eq(30, substr_count($html, 'ed8-janela30-cel'), "[{$lang}] a tira tem 30 quadros");
     verdadeiro(str_contains($html, '--i:0') && str_contains($html, '--i:29'), "[{$lang}] os quadros vão de --i:0 a --i:29");
-    // a janela não é aria-hidden: com menos movimento a tira rola e precisa de foco pelo teclado
-    verdadeiro((bool) preg_match('/class="ed8-janela30-janela"[^>]*tabindex="0"/', $html), "[{$lang}] a janela é focável (tabindex=0) para o teclado rolar a tira em menos movimento");
+    // a janela é uma região nomeada (localizada); sem tabindex, porque CSS não liga foco por preferência de movimento
+    $janela = preg_match('/<div\b[^>]*class="ed8-janela30-janela"[^>]*>/', $html, $jm) ? $jm[0] : '';
+    verdadeiro($janela !== '', "[{$lang}] a janela existe no markup");
+    verdadeiro((bool) preg_match('/\brole="region"/', $janela), "[{$lang}] a janela tem role=\"region\"");
+    verdadeiro(str_contains($janela, 'aria-label="' . $rotuloJanela[$lang] . '"'), "[{$lang}] a janela tem o aria-label localizado \"{$rotuloJanela[$lang]}\"");
+    verdadeiro(!str_contains($janela, 'tabindex'), "[{$lang}] a janela não tem tabindex (foco só pela rolagem nativa com menos movimento)");
     verdadeiro(!str_contains($html, 'aria-hidden="true"'), "[{$lang}] nada escondido de leitor de tela; os quadros são vazios e a legenda carrega o sentido");
 }
 

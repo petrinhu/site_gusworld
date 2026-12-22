@@ -3117,7 +3117,8 @@ html.lightbox-aberto{overflow:hidden}
    Modelo: a tira tem 30 quadros, cada um com o quadrado verde numa posição diferente (--i, de 0 a 29). A janela mostra
    um quadro por vez e a tira desliza com steps(30): o quadrado anda da esquerda à direita e recomeça. Interruptor
    ligado = a tira para no quadro 1 (animation none). Menos movimento = a tira não anima, os 30 quadros aparecem lado
-   a lado, e com o interruptor ligado só o primeiro fica (PQ3). A janela é focável para o teclado poder rolar a tira. */
+   a lado, e com o interruptor ligado só o primeiro fica (PQ3). A janela não tem tabindex: CSS não liga foco por
+   preferência de movimento, então só a rolagem nativa (overflow-x) com menos movimento deixa o teclado chegar nela. */
 .ed8-janela30{
   --j30-w:min(78vw,18rem); --j30-h:6.5rem; --j30-sq:1.5rem;
   display:grid; grid-template-columns:auto 1fr; column-gap:.6rem; row-gap:.75rem; align-items:center;
