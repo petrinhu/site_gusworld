@@ -45,7 +45,7 @@ This section only looks after the stone.
 ### 1. Status e o que está em aberto
 
 - **Epitáfio (D8): do líder.** O marcador do epitáfio ocupa a linha do epitáfio, logo abaixo da linha das datas, onde a #7 tinha a citação (`docs/content/edicao-7-cemiterio.md:28` e `:53`). Aparece uma vez no pt-BR e uma no EN, e em nenhum outro lugar deste arquivo. Nenhum epitáfio foi escrito; as propostas foram ao main no relatório, fora do arquivo. Quando o líder escrever, o texto entra na forma da #7 (citação, uma linha por frase) e o marcador sai.
-- Precisão do main (21/12/2026 23:45): 'seis documentos', porque um relatório de processo do jogo ainda cita o número; a formulação da PQ4 fica para o líder ratificar.
+- Precisão do main (21/12/2026 23:30): 'seis documentos', porque um relatório de processo do jogo ainda cita o número; a formulação da PQ4 fica para o líder ratificar.
 - **Linha de prompt (T7, submeter ao líder).** A mesma da #7, nas duas línguas (`src/content/edicao-7/pt/sec-07.php:6`; `src/content/edicao-7/en/sec-07.php:6`). Nenhum pensamento novo.
 - **Linha das datas, para a montagem (sugestão, não decisão).** No `.md` ela vai numa linha só, com `·`, como a pedra 2 da #7. O `.lapide-datas` empilha os `<span>` (`public_html/assets/css/edicao.css:423-427`); dois `<span>`, um com "No registro desde 21/ago/2026" e outro com `&#8224;05/set/2026`, leem como as pedras da #3 à #6 e não dependem de caber numa linha em 390px. A montagem decide, com print do `qa-engineer`.
 - **EN:** vai ao líder junto com o pt.
