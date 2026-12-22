@@ -3109,3 +3109,64 @@ html.lightbox-aberto{overflow:hidden}
     width:calc(min(1080px,100vw) - 2 * clamp(20px,3.5vw,56px)); box-sizing:border-box;
   }
 }
+
+/* >>> ED8 JANELA 30 (inicio) >>> */
+/* ═══════════════════ EDIÇÃO #8 · brinquedo da Galeria: a janela de 30 quadros (M3, D14, PQ2, PQ3) ═══════════════════
+   RASCUNHO, pendente do líder (GATE-LENTE, GATE-RENDER). Só CSS, zero JS: o estado mora no :checked do interruptor
+   (checkbox real com label for). Todo seletor começa por .ed8-janela30, para nenhuma regra de outra edição mudar.
+   Modelo: a tira tem 30 quadros, cada um com o quadrado verde numa posição diferente (--i, de 0 a 29). A janela mostra
+   um quadro por vez e a tira desliza com steps(30): o quadrado anda da esquerda à direita e recomeça. Interruptor
+   ligado = a tira para no quadro 1 (animation none). Menos movimento = a tira não anima, os 30 quadros aparecem lado
+   a lado, e com o interruptor ligado só o primeiro fica (PQ3). A janela é focável para o teclado poder rolar a tira. */
+.ed8-janela30{
+  --j30-w:min(78vw,18rem); --j30-h:6.5rem; --j30-sq:1.5rem;
+  display:grid; grid-template-columns:auto 1fr; column-gap:.6rem; row-gap:.75rem; align-items:center;
+  margin:clamp(14px,2.4vw,20px) 0; max-width:100%;
+}
+.ed8-janela30-chk{
+  -webkit-appearance:none; appearance:none; position:relative; grid-column:1; grid-row:1;
+  width:2.75rem; height:1.5rem; margin:0; flex:0 0 auto; cursor:pointer;
+  border:2px solid var(--tinta-preta); border-radius:999px; background:var(--papel);
+}
+.ed8-janela30-chk::before{
+  content:""; position:absolute; top:50%; left:3px; width:1rem; height:1rem; margin-top:-.5rem;
+  border-radius:50%; background:var(--tinta-preta); transition:transform .15s ease;
+}
+.ed8-janela30-chk:checked{background:var(--tinta-preta)}
+.ed8-janela30-chk:checked::before{transform:translateX(1.25rem); background:var(--papel)}
+.ed8-janela30-chk:focus-visible{outline:2px solid var(--tinta-ciano); outline-offset:3px}
+.ed8-janela30-rotulo{
+  grid-column:2; grid-row:1; min-height:44px; display:flex; align-items:center;
+  font-family:ui-monospace,monospace; font-size:15px; line-height:1.3; color:var(--tinta-preta); cursor:pointer;
+}
+.ed8-janela30-janela{
+  grid-column:1 / -1; grid-row:2; width:var(--j30-w); height:var(--j30-h); overflow:hidden;
+  position:relative; background:#050a06; border:1px solid #2ad07a; border-radius:4px; box-sizing:border-box;
+}
+.ed8-janela30-janela:focus-visible{outline:2px solid var(--tinta-ciano); outline-offset:3px}
+.ed8-janela30-tira{
+  display:flex; width:calc(30 * var(--j30-w)); height:100%;
+  animation:ed8-janela30-andar 3s steps(30, jump-none) infinite;
+}
+.ed8-janela30-cel{position:relative; flex:0 0 var(--j30-w); height:100%}
+.ed8-janela30-sq{
+  position:absolute; top:50%; width:var(--j30-sq); height:var(--j30-sq); margin-top:calc(var(--j30-sq) / -2);
+  left:calc(var(--i) * (100% - var(--j30-sq)) / 29); background:#5dfc9a; box-shadow:0 0 8px #5dfc9a66;
+}
+.ed8-janela30-chk:checked ~ .ed8-janela30-janela .ed8-janela30-tira{animation:none}
+.ed8-janela30-legenda{
+  grid-column:1 / -1; grid-row:3; margin:0; max-width:74ch;
+  font-family:var(--font-corpo,Georgia,serif); font-size:var(--t-base); line-height:1.5; color:var(--tinta-preta);
+}
+@keyframes ed8-janela30-andar{
+  from{transform:translateX(0)}
+  to{transform:translateX(calc(-29 * var(--j30-w)))}
+}
+@media (prefers-reduced-motion:reduce){
+  .ed8-janela30{--j30-w:4.5rem}
+  .ed8-janela30-chk::before{transition:none}
+  .ed8-janela30-janela{width:100%; max-width:100%; overflow-x:auto}
+  .ed8-janela30-tira{animation:none; width:auto}
+  .ed8-janela30-chk:checked ~ .ed8-janela30-janela .ed8-janela30-cel:nth-child(n+2){display:none}
+}
+/* <<< ED8 JANELA 30 (fim) <<< */
