@@ -600,3 +600,54 @@ Cada item vem com a recomendação do main. Nada aqui bloqueia o resto da produ�
 | F10 | O commit 835fb9f, já enviado ao repositório público, tinha numa nota interna do classificado a lista do que o anúncio não pode dizer. O 6623234 tirou a lista, mas ela segue no histórico. A lista só nomeia o sistema, que a T12 permite, e não conta nenhuma regra | `docs/content/edicao-8-copies-curtas.md` | Não reescrever o histórico. Se o senhor preferir reescrever, isso é com o senhor (L-28) |
 | F11 | Roteiro da HQ (seção 11), antes da arte. Três quadros sem personagem, com a tela de um instalador: "instalando...", a barra enche, "pronto", e começa outra etapa com a barra vazia. Quatro escolhas: (1) a versão A (com barras), a C ("recalculando...", a barra volta à metade) ou a B (sem barras); (2) cada quadro abre com "resultado: tudo certo", a última linha da HQ da #7; (3) as legendas "instalando.", "pronto.", "pronto."; (4) nenhum personagem | `docs/content/edicao-8-hq-roteiro.md` | (1) A, mas, se a barra cheia seguida da vazia lembrar a bateria do classificado, a B; (2) sim; (3) como estão; (4) nenhum |
 | F12 | Legenda do brinquedo da Galeria (D14). O texto recomendado começa com "Parou? É de propósito. A página não está quebrada: ninguém precisa avisar a redação." e diz que o quadrado para na primeira imagem, como a janela do GlintFX ficava no Linux até o conserto de 9 de outubro. Diz "a redação" e não "o suporte" porque o link do rodapé se chama "Fale com a redação". Escolhas: uma legenda só, começar pelo quadrado andando, ou duas legendas, uma para cada modo | `docs/content/edicao-8-copies-curtas.md`, bloco "Brinquedo, legenda" | Uma legenda só |
+
+## Decisão do CTO sobre o método do M0 (para ratificação do líder)
+
+**Registro de 22/12/2026, 00:18 (GMT-3), pelo Caetano (CTO), com o líder dormindo, pela ordem dele de levar dúvida técnica ao C-level do domínio.** Nada aqui está ratificado; o líder pode trocar qualquer ponto.
+
+**O problema, em linguagem simples.** O M0 tira duas vezes a "foto" da página inteira de cada edição já publicada (#5, #6 e #7, em português e inglês, na largura do celular, 390, e na do computador, 1280: 12 combinações) e confere se as duas fotos são idênticas pela impressão digital do arquivo (o hash). Se a mesma página, sem mudança nenhuma, sai com fotos diferentes, a comparação do M7 (antes e depois do CSS novo da #8) não prova nada. Até aqui as fotos não se repetiam.
+
+**O que eu medi (2 rodadas das 12, uma de cada vez, Firefox isolado, sem tocar no Firefox nem na placa de vídeo do líder).** Perfil com JavaScript desligado e com a preferência de "menos movimento" ligada. Resultado: **5 de 12 pares iguais** (#6 pt 390, #6 en 390, #7 pt 390, #7 en 390, #7 en 1280). Os 7 diferentes, com o número de pixels diferentes e onde começa a diferença:
+
+| Combinação | Pixels diferentes | Onde |
+|---|---|---|
+| #5 pt 390 | 507.918 | a partir de y=2336 |
+| #5 en 390 | 39 | perto de y=24166 |
+| #5 pt 1280 | menos de 1 | faixa de 4x69 em x=851, y=19011 |
+| #5 en 1280 | 1.931.180 | a partir de y=455 |
+| #6 pt 1280 | 1.635.010 | a partir de y=390 |
+| #6 en 1280 | 2.636 | espalhado |
+| #7 pt 1280 | 2.543.360 | a partir de y=361 |
+
+**O que eu vi nos recortes das fotos (fato) e o que concluo deles (inferência, marcada [INF]).**
+
+1. **A mesma frase quebra a linha em lugares diferentes.** Fato: as letras são idênticas nas duas fotos, mas a linha termina em outro ponto. Visto no subtítulo da capa da #7 pt 1280 e da #5 en 1280 (regra `.dek`, `max-width:52ch`, `edicao.css:159`) e no recuo das linhas dos pensamentos `//` da #5 pt 390 (`padding-left:3ch; text-indent:-3ch`, `edicao.css:326`). As duas regras medem em "ch", a largura de um algarismo da fonte. Fato também: pelo código do próprio Firefox 162, o `--screenshot` espera o evento de carga da página e fotografa logo em seguida, sem esperar a página assentar. **[INF]** A causa provável: o Firefox calcula o "ch" com a fonte reserva do sistema enquanto a fonte da revista ainda está chegando, e às vezes a foto sai antes do recálculo. **[INF]** Se for isso, não é defeito do site, porque o leitor de verdade vê o recálculo uma fração de segundo depois; é defeito só da foto.
+2. **Uma barra fina perto das caixas de código.** Fato: na #5 en 390 a diferença é um traço vertical na borda direita de uma caixa de código e um traço horizontal embaixo da caixa seguinte. **[INF]** A evidência aponta para a barra de rolagem que essas caixas ganham (`pre` com `overflow-x:auto`, `edicao.css:547`), que surge e vai apagando sozinha, e a foto pega a barra em momentos diferentes.
+
+**Cobertura, combinação por combinação:** a quebra de linha foi vista na #7 pt 1280, na #5 en 1280 e na #5 pt 390; a barra fina, na #5 en 390 e na #5 pt 1280. A #6 pt 1280 só tem a posição da diferença, que começa onde fica o subtítulo, sem recorte aberto. **A causa da #6 en 1280 (2.636 pixels, espalhados) é desconhecida**: não foi olhada, e as fotos da segunda rodada já foram apagadas.
+
+**A faixa misteriosa da #5 (4x69 em x=851, y=19011):** fato, ela fica no papel claro, ao lado de uma caixa de código, e a diferença máxima é de 1 nível de cor em 255. Isso descarta o cursor piscando (`.crt-cur`), que fica na tela escura do terminal. **[INF]** A evidência aponta para a mesma barra de rolagem do item 2. Não proponho investigação nova antes do M0: se a quarta linha do perfil abaixo não a estabilizar, o M0 mostra.
+
+**O que JavaScript desligado e menos movimento resolveram:** a digitação do terminal e os ramos de código que mudam com o movimento reduzido saem da foto. Não resolveram as diferenças acima, que não dependem de JavaScript. As duas rodadas usaram o mesmo perfil, que ficou com 49 MB de memória guardada (cache) depois da primeira foto: uma variável que não controlei.
+
+**Decisão: o método do M0 e do M7.** O mesmo comando de sempre (Firefox isolado, `--screenshot`, altura 32000, um por vez na fila `pesado`), com o perfil cujo `user.js` tem estas 4 linhas, e só elas:
+
+```
+user_pref("javascript.enabled", false);
+user_pref("ui.prefersReducedMotion", 1);
+user_pref("browser.display.use_document_fonts", 0);
+user_pref("layout.testing.overlay-scrollbars.always-visible", true);
+```
+
+E **um perfil novo para cada foto**, copiado de uma pasta modelo que só tem esse `user.js`, para nenhuma foto herdar a memória guardada da anterior.
+
+A terceira linha faz o Firefox usar só fontes do sistema, que já estão na máquina, para a medida "ch" não mudar no meio do caminho. A quarta deixa a barra de rolagem sempre visível. Os dois nomes existem no Firefox 162 instalado, conferidos no binário. **[INF]** O efeito de cada uma é inferência minha pelo nome; ainda não foi medido aqui, porque as 2 rodadas permitidas já tinham sido usadas no diagnóstico. **O método está decidido, mas não validado: o M0 é o primeiro teste dele.**
+
+**O que se perde (o custo da escolha).** A foto do hash não mostra as fontes reais da revista, nem os estados que só existem com JavaScript (o brinquedo com botões, a digitação). Continua pegando o que o M7 precisa pegar: qualquer mudança de CSS que mexa em tamanho, espaço, cor, quebra de linha ou posição nas edições publicadas. As fontes reais e os estados com JavaScript ficam com o M9, que olha a página inteira com JavaScript ligado e com a fonte de verdade, recorte por recorte.
+
+**Critério de aceite.**
+- **M0:** 3 rodadas seguidas das 12 combinações com esse perfil, as três com hash igual em todas as 12 (36 fotos, 12 hashes). Duas rodadas não bastam: na primeira tentativa, sem `user.js`, a #6 e a #7 ficaram estáveis em 4 rodadas, e mesmo assim a página muda sozinha, como as rodadas seguintes mostraram com outro perfil. Algumas rodadas iguais num método não garantem nada; o aceite fica em 3 rodadas seguidas, todas com o mesmo método. A referência é a primeira rodada.
+- **M7:** 1 rodada com o mesmo perfil e o mesmo comando, depois do CSS da #8; os 12 hashes iguais aos da referência do M0. Hash diferente: recortar a região e olhar antes de reprovar (a exceção do cupom, cujo voto muda a página, continua valendo, como na #7).
+- **Se o M0 falhar com esse perfil:** não tentar outra preferência por conta própria. O plano B é tirar a foto pelo controle remoto que já vem dentro do Firefox (Marionette), esperando a página assentar e repetindo a foto até duas seguidas saírem iguais. O servidor desse controle já vem no Firefox, mas não existe na máquina nenhum programa que fale com ele (conferi: não há `geckodriver`, `selenium` nem `marionette_driver`). Então seria preciso escrever um programa pequeno ou instalar um, e instalar passa pelo líder (L-22 do site). É uma ferramenta nova e passa por despacho próprio.
+
+**As 5 fotos guardadas** em `/var/tmp/qa-ed8m0/out/ref/` são do perfil sem as duas linhas novas. Servem de prova deste diagnóstico, **não** de referência para o M7. O M0 refaz a referência com o perfil final.
