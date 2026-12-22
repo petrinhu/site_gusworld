@@ -651,3 +651,28 @@ A terceira linha faz o Firefox usar só fontes do sistema, que já estão na má
 - **Se o M0 falhar com esse perfil:** não tentar outra preferência por conta própria. O plano B é tirar a foto pelo controle remoto que já vem dentro do Firefox (Marionette), esperando a página assentar e repetindo a foto até duas seguidas saírem iguais. O servidor desse controle já vem no Firefox, mas não existe na máquina nenhum programa que fale com ele (conferi: não há `geckodriver`, `selenium` nem `marionette_driver`). Então seria preciso escrever um programa pequeno ou instalar um, e instalar passa pelo líder (L-22 do site). É uma ferramenta nova e passa por despacho próprio.
 
 **As 5 fotos guardadas** em `/var/tmp/qa-ed8m0/out/ref/` são do perfil sem as duas linhas novas. Servem de prova deste diagnóstico, **não** de referência para o M7. O M0 refaz a referência com o perfil final.
+
+### Adendo do CTO: o critério da #5 (registro de 22/12/2026, 00:38, GMT-3, para ratificação do líder)
+
+**O que o M0 mostrou com o perfil de 4 linhas (relato do main):** 3 rodadas, 8 de 12 combinações iguais nas três, todas as da #6 e da #7. As 4 da #5 oscilam, sempre na borda das caixas de código.
+
+**O que eu medi numa rodada extra só da #5** (4 fotos, mesmo perfil, um perfil novo por foto), comparando com a referência da rodada 1 do M0:
+- en 390: igual. pt 1280: diferença máxima de 1 nível em 255. pt 390: 39 em 255. en 1280: **102 em 255**.
+- Todas as regiões diferentes são faixas de **4 pixels de espessura**: verticais, na borda direita de uma caixa de código, ou horizontais, na borda de baixo. Por exemplo, na en 1280: 4x92 em x=802, y=20859; 655x4 em y=21767; 559x4 em y=9874.
+- Abri o recorte da faixa vertical da en 1280 e olhei: é a barra de rolagem da caixa de código (a do "CAVEAT"), mais clara numa foto e mais apagada na outra. **Fato visto, não inferência:** a barra ainda está apagando na hora da foto. A quarta linha do perfil não segurou esse apagamento.
+
+**Por que não uma tolerância de cor fixa:** o QA mediu no máximo 20 em 255; a minha rodada deu 102 em 255 na mesma página. Um número fixo de tolerância não se sustentou nem entre duas medições, e qualquer número largo o bastante para a barra também esconderia mudança real de cor na página inteira.
+
+**Decisão: o critério do M7 para a #5.**
+- **#6 e #7 (8 combinações):** hash igual ao da referência, sem exceção.
+- **#5 (4 combinações):** hash igual passa. Se o hash diferir, a combinação só passa se as três condições valerem juntas:
+  1. o mapa das diferenças (`magick <ref> <nova> -compose difference -composite -colorspace gray -threshold 0 -define connected-components:verbose=true -define connected-components:area-threshold=0 -connected-components 8 null:`) só tem, além do fundo, regiões com **4 pixels ou menos de espessura** (largura ou altura da caixa da região até 4);
+  2. cada região fica **encostada na borda direita ou na borda de baixo de uma caixa de código**, conferido abrindo e olhando o recorte de cada uma;
+  3. nenhuma outra diferença na página.
+  Qualquer região mais grossa, fora da borda de uma caixa de código, ou um texto que se mexeu, reprova.
+- **O que esse critério não pega (custo declarado):** uma mudança de CSS que mexa só numa faixa de 4 pixels na borda das caixas de código da #5, como a cor ou a largura da barra de rolagem. Qualquer mudança que mexa no tamanho, no lugar ou no texto da caixa aparece fora da faixa e reprova.
+- **Não é uma ferramenta nova:** é um comando do ImageMagick, que já está na máquina, mais o olho, como a exceção do cupom.
+
+**O conserto de verdade fica para o M0 da #9** (lá a referência é refeita de qualquer jeito): trocar a quarta linha do perfil por `user_pref("widget.gtk.overlay-scrollbars.enabled", false);`, que usa a barra de rolagem clássica, sem o apagamento. O nome existe no Firefox 162, conferido no binário. **[INF]** Não está medido: ele muda o desenho das caixas que rolam e por isso exigiria refazer e validar as 12 referências agora, antes do M7, sem orçamento de rodada para isso. Se o M0 da #9 der 12 de 12 em 3 rodadas com ele, a exceção da #5 deixa de existir.
+
+**A causa da diferença na #6 en 1280 da primeira tentativa** segue sem confirmação, mas a #6 en 1280 saiu igual nas 3 rodadas do M0, então ela não bloqueia nada.
