@@ -18,7 +18,7 @@ O programa rodava. A tela, não. No Linux, a janela do GlintFX, a biblioteca que
 
 ### O pedido que saía tarde
 
-Para pôr a imagem seguinte na tela, a biblioteca precisa de um sinal do Linux de que já pode mandar a próxima. O pedido desse sinal tem de ir junto com a imagem. O GlintFX fazia o pedido depois de entregar a imagem: tarde demais. O sinal não chegava, e a imagem seguinte não saía.
+Para pôr a imagem seguinte na tela, a biblioteca precisa de um sinal do sistema de janelas do Linux de que já pode mandar a próxima. O pedido desse sinal tem de ir junto com a imagem. O GlintFX fazia o pedido depois de entregar a imagem: tarde demais. O sinal não chegava, e a imagem seguinte não saía.
 
 O registro de mudanças da versão 0.6.1.0, de 10 de outubro (a lista do que muda em cada versão da biblioteca), conta o que acontecia por dentro: cada pedido para mostrar uma imagem nova voltava com a resposta `skipped_hidden`, que em inglês quer dizer "pulada, escondida", e a imagem não chegava à tela. A janela estava ali, à vista, com a primeira imagem.
 
@@ -58,7 +58,7 @@ The program was running. The screen was not. On Linux, the window of GlintFX, th
 
 ### The request that went out late
 
-To put the next image on the screen, the library needs a signal from Linux that it may send the next one. The request for that signal has to travel with the image. GlintFX made the request after handing the image over: too late. The signal never came, and the next image never went out.
+To put the next image on the screen, the library needs a signal from the Linux window system that it may send the next one. The request for that signal has to travel with the image. GlintFX made the request after handing the image over: too late. The signal never came, and the next image never went out.
 
 The changelog of version 0.6.1.0, dated October 10 (the list of what changes in each version of the library), tells what was happening inside: each request to show a new image came back with the answer `skipped_hidden`, "skipped, hidden", and the image never reached the screen. The window was right there, in plain view, with the first image.
 
@@ -92,13 +92,13 @@ This gallery records the defects and the category of each one on October 11.
 
 ### 1. Pendências para o líder e para o main
 
-- **Prompt de abertura (T7):** só o nome da seção, como na #7 (`gus@glyfesse:~/galeria$ galeria de bugs`; en `gus@glyfesse:~/galeria$ bug gallery`), precedente que o líder aprovou em 03/11/2026. Nenhuma outra fala nem pensamento do Gus: uma fala de personagem sobre a janela de uma biblioteca não passa no teste da L-25, e o brief §4.2 só permite fala "se houver". Vai ao líder.
+- **Prompt de abertura (T7):** só o nome da seção, no molde publicado da #7 (`src/content/edicao-7/pt/sec-06.php:2` e `src/content/edicao-7/en/sec-06.php:2`); o deste número vai ao líder no GATE-CONTEUDO. Nenhuma outra fala nem pensamento do Gus: uma fala de personagem sobre a janela de uma biblioteca não passa no teste da L-25, e o brief §4.2 só permite fala "se houver". Vai ao líder.
 - **Gus Dragon (T3, T4):** a peça não cita palavra dele, então não há o marcador de citação da T4. As casas do catálogo (Bug Consertado, Bug Funcional, Bug Possível) já estão publicadas na #7 (`src/content/edicao-7/pt/sec-06.php:14`) e entram aqui só como nome de categoria, com o crédito duplo, uma vez por língua. Quem classifica é a revista: nada desta janela foi lançado no catálogo (`VER:67`, `VER:95`), e o texto não diz que foi. A data de criação do catálogo e o título dele ficam fora (T1; a #7 já contou). O crédito não vira matéria nem linha de achado: o defeito não é achado dele, e o texto não diz que é. **Decisão do líder (21/12/2026, pergunta 2 da seção 6), rótulo escolhido, verbatim: "Usar as casas dele (Recomendada)".** O texto fica como estava, nas duas línguas, com a frase "Esta galeria usa as casas" (en "This gallery uses the categories"), que deixa claro que quem classifica é a revista.
 - **O "1 para 30" (T10), APLICADO na v2:** **decisão do líder (21/12/2026, pergunta 1 da seção 6), rótulo escolhido, verbatim: "Entra (Recomendada)".** Na v1 o texto saía sem o número ("todas as imagens, e não só a primeira"), porque `PRIV/fontes/contagens.md` não registrava a contagem. Depois da resposta, o main conferiu o número na linha 10 da mensagem do commit dd763772 e o registrou como PODE IMPRIMIR no adendo de `PRIV/fontes/contagens.md` (linhas 51 e 52; o `stat` dá a gravação às 22:59:28 de 21/12/2026). A frase entrou no lugar da última frase do parágrafo de "O conserto", nas duas línguas:
   - pt: "No teste automático da biblioteca, a contagem de imagens desenhadas foi de 1, antes do conserto, para 30, depois."
   - en: "In the library's automated test, the count of drawn images went from 1 before the fix to 30 after it."
   - Fontes: `contagens.md`, adendo, linhas 51 e 52 (PODE IMPRIMIR, com o comando e a linha da mensagem); `VER:45`, coluna "citação curta". Não abri o repositório do GlintFx: os fatos desta peça vêm só de `PRIV/`.
-  - Horário: o relato do main dava as respostas por volta de 23:58 e o adendo por volta de 23:55, mas o relógio da máquina marcava 23:00 quando li o adendo, e o arquivo foi gravado às 22:59:28. Estas notas não usam as horas do relato.
+  - Horário da decisão: 21/12/2026, antes das 22:59.
 - **O brinquedo (D14, PQ2):** o marcador do brinquedo (brief §4.2) está numa linha só em cada bloco, e só ali no arquivo, logo depois do item da janela do Linux (depois da etiqueta) e antes do item do Windows. A peça não descreve o brinquedo: a legenda é do `ux-writer` (brief §4.12), e o brinquedo é decisão do líder (D14). Desde a v2, o texto imprime o "1 para 30" do teste (item acima), o mesmo par de números do brinquedo (brief §4.12: o quadrado anda 30 quadros e, travado, fica no quadro 1). O texto não fala do brinquedo; se os dois se ligam, quem liga é a legenda.
 - **Ponte com a Programação (PROPOSTA):** a linha "As horas anteriores daquele mesmo 6 de setembro são assunto da Seção de Programação." aponta sem contar (divisória da pauta §3.1: a Programação para às 07:51 de 06/09; a ordem das 15:55 é da Galeria). Se a Programação não entrar, a linha sai inteira e não deixa ponta. Nome da seção conferido em `src/i18n/pt.php:365` e `src/i18n/en.php:350`.
 - **A etiqueta (T13 e T1):** "Bug Consertado" vai sempre com a data de 11/10, o último dia da janela (D1). Nenhuma palavra de estado futuro: nem as que o aceite do brief §4.2 proíbe, nem as que prometem um depois.
