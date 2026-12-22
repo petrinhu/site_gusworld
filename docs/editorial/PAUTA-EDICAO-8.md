@@ -701,3 +701,8 @@ A terceira linha faz o Firefox usar só fontes do sistema, que já estão na má
 - Linha da entrevista no Expediente: "Assim (Recomendada)". A tradução para o inglês é de agente.
 - Consentimento do responsável para o crédito do Gus Dragon: "Registrar (Recomendada)". O registro fica no arquivo privado da edição.
 - Leitura do C2PA da capa: "Pode ler (Recomendada)". O exiftool mostrou, no manifesto do original, a ação c2pa.created, o agente "Grok Imagine" e o tipo de origem trainedAlgorithmicMedia. Isso confere com a linha da capa no Expediente.
+
+### Decisões do líder, 22/12/2026 ~09:50 (entrevista do Bento)
+- Respostas 1 a 6, 7 a 12 e 13 a 18: "Aprovar as 6 (Recomendada)", nos três blocos.
+- Fatos novos do Bento: "Revista + propor ao jogo (Recomendada)". Os fatos saem na revista, vão à sessão do jogo como sugestão de canon e o tamanho fica como está.
+- Conferência do main: a resposta 18 lê o "deixa pra lá" da pergunta 17 como uma recusa do próprio Gus. Isso casa com o pensamento escondido do Gus na 17, que o agente não viu. A resposta fica.
