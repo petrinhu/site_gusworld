@@ -317,7 +317,7 @@ A HQ desta edição foi criada pela revista: roteiro e arte de agentes de IA, ap
 
 A issue 11, de onde parte a reportagem de capa, e o catálogo de bugs usado na Galeria são de Gus Dragon, playtester, Revisor Adversarial de Design.
 
-ENTREVISTA-BENTO-PENDENTE
+As respostas do Bento são de um personagem, escritas por agentes de IA a partir da ficha dele, e aprovadas pelo editor.
 
 Texto: rascunhado com agentes de IA e revisado pelo editor.
 
@@ -337,7 +337,7 @@ The comic in this issue was made by the magazine itself: script and art by AI ag
 
 Issue 11, where the cover story starts, and the bug catalog used in the Bug Gallery are by Gus Dragon, playtester, Adversarial Design Reviewer.
 
-ENTREVISTA-BENTO-PENDENTE
+Bento's answers are a character's, written by AI agents from his character sheet, and approved by the editor.
 
 Text: drafted with AI agents and reviewed by the editor.
 

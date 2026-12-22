@@ -695,3 +695,9 @@ A terceira linha faz o Firefox usar só fontes do sistema, que já estão na má
 - Pensamentos do Gus na Nota, no Detonado, nas Cartas e na Errata: "Aprovar os quatro (Recomendada)".
 - Linha da capa no Expediente: "Linha seca (Recomendada)".
 - Os sete pontos menores (código "nenhum, no tempo desta edição"; rótulo "Interruptor: mostrar só a primeira imagem"; título do pôster "Depois do conserto / o que a janela mostrou"; crédito com vírgulas; "19"; Errata seca; dek): "Aprovar os sete (Recomendada)".
+
+### Decisões do líder, 22/12/2026 ~09:35 (quarto bloco)
+- Reportagem, citação da regra reescrita: "Manter como está (Recomendada)".
+- Linha da entrevista no Expediente: "Assim (Recomendada)". A tradução para o inglês é de agente.
+- Consentimento do responsável para o crédito do Gus Dragon: "Registrar (Recomendada)". O registro fica no arquivo privado da edição.
+- Leitura do C2PA da capa: "Pode ler (Recomendada)". O exiftool mostrou, no manifesto do original, a ação c2pa.created, o agente "Grok Imagine" e o tipo de origem trainedAlgorithmicMedia. Isso confere com a linha da capa no Expediente.
