@@ -770,3 +770,6 @@ A terceira linha faz o Firefox usar só fontes do sistema, que já estão na má
 ### Decisões do líder, 22/12/2026 ~12:00 (lançamento)
 - Post do X: "A, sem o nome (Recomendada)". Link EN: "/pt/?ed=8 (Recomendada)". Quem posta é o líder.
 - Login do Gus Dragon no LANCAMENTO-EDICAO-5.md: "Tirar e reescrever o histórico (Recomendada)".
+
+### Decisão do líder, 22/12/2026 12:48 (card)
+- O card da #8 que está no ar: "Aprovar (Recomendada)". Falta só o post, que o líder faz.
