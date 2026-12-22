@@ -3179,3 +3179,18 @@ html.lightbox-aberto{overflow:hidden}
 .conteudo .enc .chapa.deitada{aspect-ratio:4/3; background:var(--tinta-preta)}
 .conteudo .enc .chapa.deitada img{display:block; width:100%; height:100%; object-fit:contain}
 /* <<< ED8 M6 (fim) <<< */
+
+/* >>> ED8 QA-RENDER (inicio) >>> */
+/* QA de render da #8 em 390px (medido em Firefox). Dois defeitos, ambos só da #8:
+   1) a tarja do pôster passava da chapa (390 pt: a tarja terminava em 359 px e a chapa
+      em 332; en: 379). A tarja tem nowrap e 300 a 321 px de largura, e a chapa tem 274.
+      Até 560px a fonte cai para 13px e o espaçamento para .12em; max-width e wrap são a
+      rede: se ainda assim não couber, quebra em vez de vazar. Em 1280 não muda.
+   2) o número do quadro (.hq-n, de 31 a 41 px) cobria a primeira letra da tela (36,6 px).
+      O texto da tela recua 24px, e o número fica na margem. Só o HQ da #8 tem .ed8-hq. */
+.conteudo .enc:has(.chapa.deitada) .tarja{max-width:100%; white-space:normal; box-sizing:border-box}
+@media (max-width:560px){
+  .conteudo .enc:has(.chapa.deitada) .tarja{font-size:13px; letter-spacing:.12em}
+}
+.conteudo .hq.ed8-hq .crt-tela{padding-left:24px}
+/* <<< ED8 QA-RENDER (fim) <<< */

@@ -6,7 +6,7 @@
    parte feita, "." a que falta; o rotulo do role="img" diz o estado para o leitor de tela.
    Estilos: edicao.css, classes da #7 (.hq-q-col, .hq-leg) e as existentes (.hq-strip,
    .hq-q, .crt-tela, .crt-v7, .pr, .dim). */ ?>
-<figure class="hq">
+<figure class="hq ed8-hq">
   <div class="hq-strip">
 
     <?php /* Quadro 1: a conferencia deu tudo certo, a instalacao comeca e vai pela metade. */ ?>

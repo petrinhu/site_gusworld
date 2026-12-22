@@ -6,7 +6,7 @@
    the done part, "." the part left; the role="img" label tells the screen reader the state.
    Styles: edicao.css, the #7 classes (.hq-q-col, .hq-leg) and the existing ones (.hq-strip,
    .hq-q, .crt-tela, .crt-v7, .pr, .dim). */ ?>
-<figure class="hq">
+<figure class="hq ed8-hq">
   <div class="hq-strip">
 
     <?php /* Panel 1: the check said all clear, so the install starts and gets halfway. */ ?>
