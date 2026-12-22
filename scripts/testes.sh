@@ -17,9 +17,10 @@
 
 set -euo pipefail
 
-# Piso de arquivos de teste: 24 .test.php + 11 .test.js (cresce com a trilha do conversor).
+# Piso de arquivos de teste: 25 .test.php + 11 .test.js (cresce com a trilha do conversor;
+# +1 = conteudo-lint, que pega conteudo PHP de src/content/ que nao faz parse).
 # Apagar um teste exige baixar este numero DE PROPOSITO, no mesmo commit.
-PISO_ARQUIVOS=35
+PISO_ARQUIVOS=36
 
 # Contadores globais preenchidos por rodar_php e rodar_js.
 PHP_ENC=0; PHP_ROD=0; PHP_OK=0; PHP_FALHA=0; PHP_ASSERTS=0

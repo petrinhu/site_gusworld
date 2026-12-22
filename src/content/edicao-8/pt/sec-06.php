@@ -1,4 +1,4 @@
-<?php /* Galeria de Bugs (#8), a partir de docs/content/edicao-8-galeria-bugs.md (
+<?php /* Galeria de Bugs (#8), a partir de docs/content/edicao-8-galeria-bugs.md (## pt-BR). */ ?>
 <p class="fala"><span class="prompt">gus@glyfesse:~/galeria$</span> <span class="dito">galeria de bugs</span></p>
 
 <h3>A janela que virou foto</h3>
