@@ -98,7 +98,7 @@ Este bloco é interno e nunca é lido pelo conversor. Nada aqui vai ao ar.
 - **A ponte com a #7 é a primeira linha.** Todo quadro abre com `resultado: tudo certo` (en `result: all clear`), a última linha de texto da HQ da #7 (`src/content/edicao-7/pt/sec-11.php:44`; `src/content/edicao-7/en/sec-11.php:44`). As linhas de cima rolaram para fora da tela, como num terminal de verdade. É a ponte 8 da pauta (`docs/editorial/PAUTA-EDICAO-8.md:267`): a HQ nova continua dali. Quem não leu a #7 vê uma conferência que deu certo e uma instalação que começa, e a piada não depende da #7.
 - **Sem usuário e sem prompt**, como na #7 (decisão 2 do líder na #7, `docs/content/edicao-7-hq-roteiro.md:143`): a máquina trabalha sozinha, ninguém digita. Nenhuma fala de personagem. O brief manda parar e perguntar se o roteiro precisasse de uma (`docs/editorial/BRIEFS-EDICAO-8.md:554`), e ele não precisa.
 - **A barra de progresso é o desenho.** Só ASCII: `#` para a parte feita e `.` para a que falta, entre colchetes, dez casas. Sem número e sem porcentagem na tela: a T8 põe porcentagem nas seções técnicas (`BRIEFS-EDICAO-8.md:121`); uma forma "tantos de tantos" lembraria a contagem da Galeria e do brinquedo (divisória, `BRIEFS-EDICAO-8.md:556`); e a tela da #7 não tinha dígito. A barra se entende sem nada disso.
-- **Dez casas, e não oito.** Com oito, a barra pela metade do quadro 1 teria quatro casas cheias de oito, e o par ecoaria o número da Reportagem de capa. Com dez, a metade são cinco, sem eco.
+- **Dez casas, e não oito.** A metade fica em cinco.
 - **Cores no código da #7.** Os dois vereditos, `resultado: tudo certo` e `pronto`, em `.pr`, o verde mais claro (`edicao.css:1746`), como o veredito da #7 (`docs/content/edicao-7-hq-roteiro.md:88`). A parte vazia de cada barra em `.dim`, o teor apagado (`edicao.css:1748`), que na #7 era a pista (`docs/content/edicao-7-hq-roteiro.md:87`). O resto no verde normal. **Nenhuma linha em `.er`** (`edicao.css:1747`): nada soa alarme, como na #7 (`docs/content/edicao-7-hq-roteiro.md:86`). O que brilha é o que a tela afirma; o que está apagado é o que ainda não foi feito.
 - **Legendas de uma palavra**, fora do quadro (`.hq-leg`, `edicao.css:2944-2947`), no molde da #7: cada uma diz o estado da tela, e a do quadro 3 repete a do quadro 2 de propósito, atrasada em relação à tela, como o "lendo." da #7 (decisão 3 do líder na #7, `docs/content/edicao-7-hq-roteiro.md:144`). Nenhuma legenda narra nem diz o resultado.
 - **Sem legenda do conjunto**, como na #7 (decisão 4 do líder na #7, `docs/content/edicao-7-hq-roteiro.md:145`).
@@ -118,7 +118,7 @@ Este bloco é interno e nunca é lido pelo conversor. Nada aqui vai ao ar.
 
 ### 3. O que o CSS mostra, quadro a quadro (para o `frontend-engineer`, M2)
 
-**O que já existe e não muda:** `.hq` > `.hq-strip` (uma coluna abaixo de 600px, três a partir de 600px, `edicao.css:1791-1798`) > `.hq-q-col` (o quadro e a legenda embaixo, `edicao.css:2940-2941`) > `.hq-q` (a moldura preta, `edicao.css:1799-1803`), com `.hq-n` (o número do quadro, `aria-hidden`, `edicao.css:1807-1811`) > `.crt-tela` (o tubo verde, `edicao.css:1730-1748`), mais a classe de escopo do terminal em 390 (`.crt-v7`, `edicao.css:3074-3084`, "so a #7 em diante"; a da #8 se decide no M1, `BRIEFS-EDICAO-8.md:558-560`). Cada linha de tela é um `<p>`. O cursor é `<span class="crt-cur" aria-hidden="true">`, numa linha própria. A legenda é `<p class="hq-leg">`, fora do quadro. Molde: `src/content/edicao-7/pt/sec-11.php:8-52`.
+**O que já existe e não muda:** `.hq` > `.hq-strip` (uma coluna abaixo de 600px, três a partir de 600px, `edicao.css:1791-1798`) > `.hq-q-col` (o quadro e a legenda embaixo, `edicao.css:2940-2941`) > `.hq-q` (a moldura preta, `edicao.css:1799-1803`), com `.hq-n` (o número do quadro, `aria-hidden`, `edicao.css:1807-1811`) > `.crt-tela` (o tubo verde, `edicao.css:1730-1748`), mais a classe de escopo do terminal em 390 (`.crt-v7`, `edicao.css:3074-3084`, `"so a #7 em diante"` (citação literal de edicao.css:3074); a da #8 se decide no M1, `BRIEFS-EDICAO-8.md:558-560`). Cada linha de tela é um `<p>`. O cursor é `<span class="crt-cur" aria-hidden="true">`, numa linha própria. A legenda é `<p class="hq-leg">`, fora do quadro. Molde: `src/content/edicao-7/pt/sec-11.php:8-52`.
 
 Versão A, linha a linha:
 
@@ -150,7 +150,7 @@ Requisitos:
 - **Nenhuma animação nova.** Só o cursor pisca, pela regra que já existe; com menos movimento ele para aceso (`edicao.css:2062-2070`, linha 2068). Nada a acrescentar para `prefers-reduced-motion`. Impressa, a tira funciona parada (molde da #3, `src/content/edicao-3/pt/sec-11.php:20-21`). O movimento desta edição é do brinquedo da Galeria.
 - **Nada de que a piada depende fica `aria-hidden`.** Na #2, o desenho ASCII dentro do terminal era enfeite, num `<pre class="hq-art">` com `aria-hidden` (`src/content/edicao-2/pt/sec-11.php:18-20`; `edicao.css:1846-1852`). Aqui a barra carrega a piada: ela é um `<p>` como as outras linhas, e o leitor de tela ouve o estado dela, não os caracteres. Sugestão, no padrão da casa: `role="img"` com `aria-label` no `<p>` da barra, como nas cenas da #3 (`src/content/edicao-3/pt/sec-11.php:30-31`). Os rótulos estão na tabela, PROPOSTA; são texto público e vão ao GATE-COPY e à conferência de spoiler, como todo `alt` (memória `project_spoiler_policy`).
 - **A barra não quebra de linha:** não tem espaço dentro. O `qa-engineer` confere que ela também não é cortada pela borda do quadro (o `.crt-tela` tem `overflow:hidden`, `edicao.css:1731`).
-- **O mesmo leiaute da #7, com a largura de 1280.** A linha de 22 caracteres da #7 não cabia a 1280 até a regra que dá à tira a largura da folha a partir de 600px (`edicao.css:3100-3111`); a de 21 desta HQ fica no mesmo limite (INFERÊNCIA), então a #8 precisa da mesma regra. Essa regra e a da legenda acertam hoje só a #7, pelo nome `.hq-q-col` (`edicao.css:2937` e `:3105-3106`; conferido por busca: só `src/content/edicao-7/pt/sec-11.php` e `src/content/edicao-7/en/sec-11.php` usam `.hq-q-col` e `.hq-leg`). Se a #8 usar os mesmos nomes, as regras passam a valer para ela, que é o que se quer, e os comentários do CSS que dizem "só a #7" envelhecem; se usar nomes novos, é bloco novo. Decisão do `frontend-engineer` no M1 e no M2, à luz da L-17 do site.
+- **O mesmo leiaute da #7, com a largura de 1280.** A linha de 22 caracteres da #7 não cabia em 1280 até a regra que dá à tira a largura da folha a partir de 600px (`edicao.css:3100-3111`); a de 21 desta HQ fica no mesmo limite (INFERÊNCIA), então a #8 precisa da mesma regra. Essa regra e a da legenda acertam hoje só a #7, pelo nome `.hq-q-col` (`edicao.css:2937` e `:3105-3106`; conferido por busca: só `src/content/edicao-7/pt/sec-11.php` e `src/content/edicao-7/en/sec-11.php` usam `.hq-q-col` e `.hq-leg`). Se a #8 usar os mesmos nomes, as regras passam a valer para ela, que é o que se quer, e os comentários do CSS que dizem "só a #7" envelhecem; se usar nomes novos, é bloco novo. Decisão do `frontend-engineer` no M1 e no M2, à luz da L-17 do site.
 - **Nenhuma regra existente muda** (molde da M2 da #7).
 
 ### 4. Largura e 390 px
@@ -172,7 +172,7 @@ Contagem à mão, letra a letra, espaços e pontos incluídos; o `revisor-textua
 
 - **R1, T2 (a ponte com a #7).** A primeira linha liga a instalação ao "tudo certo" da conferência da #7. Lido de fora, pode parecer que a HQ diz que aquele "tudo certo" causou o resto. As barras não acusam nada e nenhuma linha comenta, mas a leitura existe. Se o líder cortar a ponte, a HQ começa em `instalando...` e fica de pé (pergunta 2 do item 8).
 - **R2, repetição com outras peças da #8.** A Programação v2 faz uma ponte com o "tudo certo" da #7 (`docs/content/edicao-8-programacao.md:15`) e fala da lista do que faltava (`docs/content/edicao-8-programacao.md:38`); a Galeria v2 conta o aviso de pronto (`docs/content/edicao-8-galeria-bugs.md:31-33`) e a contagem do teste (`docs/content/edicao-8-galeria-bugs.md:37`); a Reportagem v2 trata do número e das horas (`docs/content/edicao-8-reportagem.md:14-18`). A HQ não usa frase nenhuma dessas peças; não fala de lista, janela, imagem, número, hora nem quadro; não tem alguém de fora que acha o problema; e não fecha com a pergunta sobre se ficou pronto, que é da Reportagem (`docs/content/edicao-8-reportagem.md:52`) e do fecho da edição (`PAUTA-EDICAO-8.md:498-499`). O `pronto` da tela é a palavra do tema, não citação. As duas pontes com o "tudo certo" da #7, a da Programação e a desta HQ, convivem: a da HQ é a ponte 8 da pauta, obrigatória.
-- **R3, GATE-SPOILER (a barra cheia e a vazia).** A seção 10, logo antes da HQ, ganha o classificado novo da bateria, que rima com o que parece cheio e não está (D6; `BRIEFS-EDICAO-8.md:529-531`). Uma barra cheia e, depois dela, uma vazia, uma seção adiante, pode ser lida como eco daquele anúncio. A barra da HQ é de progresso, com rótulo de instalação, e o roteiro não fala de bateria, de carga nem de energia; mas só o líder sabe se o eco toca a mecânica (L-09 do site; T12). Se tocar, a versão B tira as barras (item 6).
+- **R3, GATE-SPOILER (a barra cheia e a vazia).** A seção 10, logo antes da HQ, ganha um classificado novo, que é tema do GATE-SPOILER (D6; `BRIEFS-EDICAO-8.md:529-531`). Uma barra cheia e, depois dela, uma vazia, uma seção adiante, pode ser lida como eco daquele anúncio. A barra da HQ é de progresso, com rótulo de instalação, e o roteiro não fala de bateria, de carga nem de energia; mas só o líder sabe se o eco toca a mecânica (L-09 do site; T12). Se tocar, a versão B tira as barras (item 6).
 - **R4, data (T1).** Nenhuma data, hora ou número na tela nem nas legendas. Nada aponta para depois de 11/10 15:23: a etapa nova começa dentro da mesma cena.
 - **R5, nome e arquivo.** Nenhum nome real, apelido, arquivo, commit, sessão ou repositório (divisória, `BRIEFS-EDICAO-8.md:556-557`).
 - **R6, personagem e mundo (T8, L-25).** Nenhum personagem e nenhuma imagem. A tela é de um computador do mundo, e `instalando`, `pronto`, `finalizando` e `recalculando` são palavras de quem usa computador, não de quem faz o jogo. O canon de personalidade do Gus e o do sprite dele foram lidos e não se aplicam: o Gus não aparece.
@@ -254,7 +254,32 @@ _
 
 CSS da versão B: o da versão A sem as linhas de barra.
 
-**Versão C: o pronto que se recalcula.** Quadros 1 e 2 iguais aos da versão A. No quadro 3, em vez de uma etapa nova, a máquina refaz a conta, e a barra nova sai pela metade. A favor: é a lente da edição em forma de piada, a medida certa no lugar da medida que faltava; e a barra do quadro 3 repete a do quadro 1 (economia). Contra: tem as barras (R3, como a versão A); a volta para a metade pode ser lida como trabalho perdido; e uma conta refeita que mostra o trabalho maior do que parecia pode ser lida como eco da Reportagem de capa. Se o líder ler assim, a versão C usa o achado do Gus Dragon fora da matéria dele, o que a T3 proíbe (`BRIEFS-EDICAO-8.md:84-85`), e cai.
+**Versão C: o pronto que se recalcula.** Quadros 1 e 2 iguais aos da versão A. No quadro 3, em vez de uma etapa nova, a máquina refaz a conta, e a barra nova sai pela metade. A favor: é a lente da edição em forma de piada, a medida certa no lugar da medida que faltava; e a barra do quadro 3 repete a do quadro 1 (economia). Contra: tem as barras (R3, como a versão A); a volta para a metade pode ser lida como trabalho perdido; e pode ser lida como eco de outra peça da edição (ver brief §4.1). Se o líder ler assim, a versão C usa o achado do Gus Dragon fora da matéria dele, o que a T3 proíbe (`BRIEFS-EDICAO-8.md:84-85`), e cai.
+
+Versão C, quadros 1 e 2, pt-BR (iguais aos da versão A):
+
+Quadro 1
+
+```
+resultado: tudo certo
+instalando...
+[#####.....]
+_
+```
+
+*instalando.*
+
+Quadro 2
+
+```
+resultado: tudo certo
+instalando...
+[##########]
+pronto
+_
+```
+
+*pronto.*
 
 Versão C, quadro 3, pt-BR:
 
@@ -270,6 +295,31 @@ _
 
 *pronto.*
 
+Versão C, panels 1 and 2, EN (identical to version A):
+
+Panel 1
+
+```
+result: all clear
+installing...
+[#####.....]
+_
+```
+
+*installing.*
+
+Panel 2
+
+```
+result: all clear
+installing...
+[##########]
+done
+_
+```
+
+*done.*
+
 Versão C, panel 3, EN:
 
 ```
@@ -284,16 +334,9 @@ _
 
 *done.*
 
-CSS da versão C: o da versão A, com a última barra igual à do quadro 1 (`#####` no verde normal, `.....` em `.dim`) e o rótulo "barra de progresso pela metade" / "progress bar halfway".
+CSS da versão C: o da versão A, com a última barra igual à do quadro 1 (`#####` no verde normal, `.....` em `.dim`) e o rótulo "barra de progresso pela metade" / "progress bar halfway"; a primeira barra cheia do quadro 3 leva o rótulo "barra de progresso completa" / "progress bar complete".
 
-### 7. Ideias consideradas e deixadas de fora
-
-- A lista da #7, agora achada, e vazia ou com um item fora dela: repete a piada da #7 em vez de dar o passo seguinte, e é a tese da Programação da #8 (`docs/content/edicao-8-programacao.md:38`).
-- "Atualização disponível" logo depois do pronto: diz que o pronto não dura, não que mediu pouco, e aponta para depois da janela (T1 e T13).
-- A tela que para depois do pronto, ou algo que anda e trava: é a Galeria e o brinquedo (divisória).
-- Uma conferência feita à mão, por alguém de fora, que acha o que faltou: evocaria o achado do Gus Dragon, que é matéria própria (T3).
-- Tomada, energia, carga: encosta na bateria do classificado (R3).
-- Instalar e o programa não abrir: é a Programação e o item do Windows da Galeria.
+Movido para a pasta privada da edição (hq-fora.md), por L-09.
 
 ### 8. Pontos de decisão para o líder (a recomendada primeiro; vão pelo main)
 
@@ -329,7 +372,7 @@ Não pergunto de novo o que a #7 já decidiu e esta HQ repete (L-19 do site): se
 | A #3: economia, repetição de propósito, zero animação | `src/content/edicao-3/pt/sec-11.php:15-21` | FATO (lido) |
 | As #5 e #6 abriam com fala do Gus; a #7 não | `src/content/edicao-5/pt/sec-11.php:95-96`; `src/content/edicao-6/pt/sec-11.php:21-22`; `src/content/edicao-7/pt/sec-11.php:8-52` | FATO (lido) |
 | As decisões do líder na HQ da #7 | `docs/content/edicao-7-hq-roteiro.md:142-145` | FATO |
-| O classificado novo rima com o que parece cheio e não está | `BRIEFS-EDICAO-8.md:529-531` | FATO |
+| O classificado novo da seção 10 (ver GATE-SPOILER) | `BRIEFS-EDICAO-8.md:529-531` | FATO |
 | A barra cheia seguida de uma vazia pode ecoar o classificado da bateria | leitura minha | INFERÊNCIA, ao GATE-SPOILER |
 | A versão C pode ser lida como eco da Reportagem | leitura minha | INFERÊNCIA |
 | Quem não programa reconhece a barra que enche, o pronto e a etapa que começa vazia | experiência comum de instalador; não testado com leitor | INFERÊNCIA, a validar no GATE-LENTE |
