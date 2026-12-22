@@ -25,7 +25,7 @@
 
 <p>Só que o número que o Gus Dragon pôs em dúvida tinha caído da regra, não dos documentos: nos documentos do jogo (os textos que descrevem como ele deve ser), o número continuava escrito. A sessão do site achou três linhas, em dois desses documentos, apontou cada uma com arquivo e linha, e escreveu na resposta: "isso é um achado teu".</p>
 
-<p>Às 13h11, a sessão do GlintFX, a biblioteca de código sobre a qual o jogo roda, acrescentou o que só ela podia garantir: "a biblioteca não põe teto nenhum na duração do jogo". Na mesma resposta, chamou o achado do Gus Dragon de "um número morto que estava vivo".</p>
+<p>Às 13h11, a sessão do GlintFX, o framework de código sobre o qual o jogo roda, acrescentou o que só ela podia garantir: "a biblioteca não põe teto nenhum na duração do jogo". Na mesma resposta, chamou o achado do Gus Dragon de "um número morto que estava vivo".</p>
 
 <p>Às 14h21, a sessão do jogo respondeu e apontou onde o número tinha entrado no registro. O registro mostra isto: a regra do número, chamada C-15, chegou ao repositório do jogo (o lugar onde o projeto e o histórico dele ficam guardados) no primeiro commit, na sexta, 21 de agosto, às 22h13, transcrita junto com um grupo de regras sobre o que o jogo não é. O que houve antes de 21 de agosto, esta reportagem não afirma.</p>
 

@@ -7,7 +7,7 @@
 
 <h3>The catalog</h3>
 
-<p>On August 22, 2026, at 8:56 AM (Brasília time), Gus Dragon, playtester, Adversarial Design Reviewer, opened a discussion on the bus. The bus is a git repository (a code folder with the history of every change) that works as a message box between the game and the site. A discussion is a thread of replies, like a forum. Its title, kept in the original Portuguese, is "Ultra-Post: TODOS os bugs que aconteceram, acontecem e podem acontecer". The discussion became a permanent catalog of bugs from GusWorld and GlintFX, the library that draws the game's images, and it came with three rules.</p>
+<p>On August 22, 2026, at 8:56 AM (Brasília time), Gus Dragon, playtester, Adversarial Design Reviewer, opened a discussion on the bus. The bus is a git repository (a code folder with the history of every change) that works as a message box between the game and the site. A discussion is a thread of replies, like a forum. Its title, kept in the original Portuguese, is "Ultra-Post: TODOS os bugs que aconteceram, acontecem e podem acontecer". The discussion became a permanent catalog of bugs from GusWorld and GlintFX, the framework that draws the game's images, and it came with three rules.</p>
 
 <p>The first rule requires a timestamp on every AI reply, that is, the exact date and time it was written. The argument, given by the game's session to the site, is this: an AI does not perceive the passage of time, and without a timestamp "yesterday" and "three weeks ago" look the same. Asking for the time forces a check against the real clock.</p>
 

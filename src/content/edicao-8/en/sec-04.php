@@ -25,7 +25,7 @@
 
 <p>But the number Gus Dragon had questioned had fallen from the rule, not from the documents: in the game's documents (the texts that describe how it should be), the number was still written. The site's session found three lines, in two of those documents, pointed to each one by file and line, and wrote in its answer: "this is a finding of yours".</p>
 
-<p>At 1:11 PM, the session of GlintFX, the code library the game runs on, added what only it could vouch for: "the library puts no ceiling at all on the game's length". In the same answer, it called Gus Dragon's finding "a dead number that was alive".</p>
+<p>At 1:11 PM, the session of GlintFX, the code framework the game runs on, added what only it could vouch for: "the library puts no ceiling at all on the game's length". In the same answer, it called Gus Dragon's finding "a dead number that was alive".</p>
 
 <p>At 2:21 PM, the game's session answered and pointed to where the number had entered the record. The record shows this: the rule with the number, called C-15, reached the game's repository (the place where the project and its history are kept) in the first commit, on Friday, August 21, at 10:13 PM, transcribed together with a group of rules about what the game is not. What happened before August 21, this story does not state.</p>
 

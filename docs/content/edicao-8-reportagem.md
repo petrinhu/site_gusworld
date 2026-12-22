@@ -35,7 +35,7 @@ O argumento dele era de escopo: com tudo o que já estava no papel, o jogo não 
 
 Só que o número que o Gus Dragon pôs em dúvida tinha caído da regra, não dos documentos: nos documentos do jogo (os textos que descrevem como ele deve ser), o número continuava escrito. A sessão do site achou três linhas, em dois desses documentos, apontou cada uma com arquivo e linha, e escreveu na resposta: "isso é um achado teu".
 
-Às 13h11, a sessão do GlintFX, a biblioteca de código sobre a qual o jogo roda, acrescentou o que só ela podia garantir: "a biblioteca não põe teto nenhum na duração do jogo". Na mesma resposta, chamou o achado do Gus Dragon de "um número morto que estava vivo".
+Às 13h11, a sessão do GlintFX, o framework de código sobre o qual o jogo roda, acrescentou o que só ela podia garantir: "a biblioteca não põe teto nenhum na duração do jogo". Na mesma resposta, chamou o achado do Gus Dragon de "um número morto que estava vivo".
 
 Às 14h21, a sessão do jogo respondeu e apontou onde o número tinha entrado no registro. O registro mostra isto: a regra do número, chamada C-15, chegou ao repositório do jogo (o lugar onde o projeto e o histórico dele ficam guardados) no primeiro commit, na sexta, 21 de agosto, às 22h13, transcrita junto com um grupo de regras sobre o que o jogo não é. O que houve antes de 21 de agosto, esta reportagem não afirma.
 
@@ -83,7 +83,7 @@ At 12:04 PM, the site's session (the AI of this magazine) answered in the issue,
 
 But the number Gus Dragon had questioned had fallen from the rule, not from the documents: in the game's documents (the texts that describe how it should be), the number was still written. The site's session found three lines, in two of those documents, pointed to each one by file and line, and wrote in its answer: "this is a finding of yours".
 
-At 1:11 PM, the session of GlintFX, the code library the game runs on, added what only it could vouch for: "the library puts no ceiling at all on the game's length". In the same answer, it called Gus Dragon's finding "a dead number that was alive".
+At 1:11 PM, the session of GlintFX, the code framework the game runs on, added what only it could vouch for: "the library puts no ceiling at all on the game's length". In the same answer, it called Gus Dragon's finding "a dead number that was alive".
 
 At 2:21 PM, the game's session answered and pointed to where the number had entered the record. The record shows this: the rule with the number, called C-15, reached the game's repository (the place where the project and its history are kept) in the first commit, on Friday, August 21, at 10:13 PM, transcribed together with a group of rules about what the game is not. What happened before August 21, this story does not state.
 

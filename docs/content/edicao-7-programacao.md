@@ -10,7 +10,7 @@
 
 Um portão é um programa que confere o trabalho antes de ele ser aceito. Ele segue uma regra escrita, por exemplo "só pode usar bibliotecas desta lista (conjuntos de código pronto que outros escreveram)", e responde de um de dois jeitos: "tudo certo" ou "reprovado". A pergunta que quase ninguém faz é outra: o portão olhou para alguma coisa?
 
-Em 21 de agosto de 2026, a sessão de IA que trabalha no GlintFX, a biblioteca, montou um portão que disse "tudo certo" depois de olhar zero arquivos. A reportagem de capa conta por que o projeto estava recomeçando. Esta seção fica com a conferência.
+Em 21 de agosto de 2026, a sessão de IA que trabalha no GlintFX, o framework, montou um portão que disse "tudo certo" depois de olhar zero arquivos. A reportagem de capa conta por que o projeto estava recomeçando. Esta seção fica com a conferência.
 
 ```
 gus@glyfesse:~$ whoami
@@ -86,7 +86,7 @@ O root recusou uma exceção que dois agentes técnicos (sessões de IA com pape
 
 Foram 45 itens dados como concluídos, verificados um a um com evidência. Dezenove foram reabertos. Três achados pesaram mais:
 
-- A biblioteca chega ao Windows sem camada de plataforma nenhuma (o trecho do código que fala com cada sistema). Até os testes que não dependem de sistema estavam trancados atrás de uma condição de Linux.
+- O framework chega ao Windows sem camada de plataforma nenhuma (o trecho do código que fala com cada sistema). Até os testes que não dependem de sistema estavam trancados atrás de uma condição de Linux.
 - Nenhuma verificação interna do código tinha rodado no compilador da Microsoft (o programa que transforma o código em algo que o computador executa), porque o Windows só era compilado no modo de entrega final (a versão otimizada que vai para quem usa). O registro resume: "metade da rede de segurança do código nunca existiu lá."
 - Onze portões de qualidade nunca rodaram no Windows: licença, dependência zero, violação de camada e colisão de nome público (dependência zero: sem código de terceiros; violação de camada: uma parte do código usando outra que não deveria; colisão de nome público: dois nomes iguais visíveis de fora).
 
@@ -108,7 +108,7 @@ Quem quiser o caso técnico inteiro, com os registros, os portões e os números
 
 A gate is a program that checks work before it is accepted. It follows a written rule, for example "only libraries (ready-made code sets written by others) from this list may be used", and answers in one of two ways: "all clear" or "rejected". The question almost nobody asks is a different one: did the gate look at anything?
 
-On August 21, 2026, the AI session that works on GlintFX, the library, set up a gate that said "all clear" after looking at zero files. The cover story tells why the project was starting over. This section keeps the check.
+On August 21, 2026, the AI session that works on GlintFX, the framework, set up a gate that said "all clear" after looking at zero files. The cover story tells why the project was starting over. This section keeps the check.
 
 ```
 gus@glyfesse:~$ whoami
@@ -184,7 +184,7 @@ Root refused an exception that two technical agents (AI sessions acting as techn
 
 There were 45 items marked as done, checked one by one with evidence. Nineteen were reopened. Three findings stood out:
 
-- The library reaches Windows without any platform layer (the part of the code that talks to each system). Even the tests that do not depend on the system were locked behind a Linux-only condition.
+- The framework reaches Windows without any platform layer (the part of the code that talks to each system). Even the tests that do not depend on the system were locked behind a Linux-only condition.
 - No internal check of the code had ever run in Microsoft's compiler (the program that turns code into something the computer runs), because Windows was only compiled in release mode (the optimized version given to users). The record sums it up: "half of the code's safety net never existed there."
 - Eleven quality gates never ran on Windows: license, zero dependencies, layer violation and public name collision (zero dependencies: no third-party code; layer violation: one part of the code using another it should not; public name collision: two identical names visible from outside).
 

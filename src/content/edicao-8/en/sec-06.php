@@ -3,13 +3,13 @@
 
 <h3>The window that became a photo</h3>
 
-<p>The program was running. The screen was not. On Linux, the window of GlintFX, the library that draws the game's images, showed the first image and stayed on it, still as a photo. Anyone who plays knows the scene: a game that has hung. Except the program had not hung: it kept sending image after image to a screen that would not leave the first one.</p>
+<p>The program was running. The screen was not. On Linux, the window of GlintFX, the framework that draws the game's images, showed the first image and stayed on it, still as a photo. Anyone who plays knows the scene: a game that has hung. Except the program had not hung: it kept sending image after image to a screen that would not leave the first one.</p>
 
 <h3>The request that went out late</h3>
 
-<p>To put the next image on the screen, the library needs a signal from the Linux window system that it may send the next one. The request for that signal has to travel with the image. GlintFX made the request after handing the image over: too late. The signal never came, and the next image never went out.</p>
+<p>To put the next image on the screen, the framework needs a signal from the Linux window system that it may send the next one. The request for that signal has to travel with the image. GlintFX made the request after handing the image over: too late. The signal never came, and the next image never went out.</p>
 
-<p>The changelog of version 0.6.1.0, dated October 10 (the list of what changes in each version of the library), tells what was happening inside: each request to show a new image came back with the answer <code>skipped_hidden</code>, "skipped, hidden", and the image never reached the screen. The window was right there, in plain view, with the first image.</p>
+<p>The changelog of version 0.6.1.0, dated October 10 (the list of what changes in each version of the framework), tells what was happening inside: each request to show a new image came back with the answer <code>skipped_hidden</code>, "skipped, hidden", and the image never reached the screen. The window was right there, in plain view, with the first image.</p>
 
 <h3>The dates of the defect</h3>
 
@@ -19,11 +19,11 @@
 
 <h3>The notice that said done</h3>
 
-<p>On October 6, at 6:34 AM, the GlintFX session, the AI that works on the library, posted on the bus, the message channel between the project's AI sessions: "Drawing on the screen is done: version v0.6.0.0" (the sessions' quotes are translated from the Portuguese originals). The notice was about drawing colored rectangles and squares, in layers. On Linux, the window still stopped at the first image.</p>
+<p>On October 6, at 6:34 AM, the GlintFX session, the AI that works on the framework, posted on the bus, the message channel between the project's AI sessions: "Drawing on the screen is done: version v0.6.0.0" (the sessions' quotes are translated from the Portuguese originals). The notice was about drawing colored rectangles and squares, in layers. On Linux, the window still stopped at the first image.</p>
 
 <h3>The fix</h3>
 
-<p>On October 9, at 11:55 AM, the fix went into the code: the request for the signal started going out before the image was handed over. The fix is in version 0.6.1.0, from October 10, and not in 0.6.0.0, the version the done notice announced. At 6:00 PM that same day, the GlintFX session wrote on the bus: "We found and fixed a big defect". In the library's automated test, the count of drawn images went from 1 before the fix to 30 after it.</p>
+<p>On October 9, at 11:55 AM, the fix went into the code: the request for the signal started going out before the image was handed over. The fix is in version 0.6.1.0, from October 10, and not in 0.6.0.0, the version the done notice announced. At 6:00 PM that same day, the GlintFX session wrote on the bus: "We found and fixed a big defect". In the framework's automated test, the count of drawn images went from 1 before the fix to 30 after it.</p>
 
 <p>This gallery uses the categories of the bug catalog by Gus Dragon, playtester, Adversarial Design Reviewer. The catalog was introduced in Issue #7. On October 11, the last day this issue covers, the Linux window is under Bug Consertado (fixed), the category for what already happened and was resolved.</p>
 

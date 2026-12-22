@@ -14,13 +14,13 @@
 
 ### A janela que virou foto
 
-O programa rodava. A tela, não. No Linux, a janela do GlintFX, a biblioteca que desenha as imagens do jogo, mostrava a primeira imagem e ficava nela, parada como foto. Quem joga conhece a cena: é a de um jogo travado. Só que o programa não tinha travado: continuava mandando imagem atrás de imagem para uma tela que não saía da primeira.
+O programa rodava. A tela, não. No Linux, a janela do GlintFX, o framework que desenha as imagens do jogo, mostrava a primeira imagem e ficava nela, parada como foto. Quem joga conhece a cena: é a de um jogo travado. Só que o programa não tinha travado: continuava mandando imagem atrás de imagem para uma tela que não saía da primeira.
 
 ### O pedido que saía tarde
 
-Para pôr a imagem seguinte na tela, a biblioteca precisa de um sinal do sistema de janelas do Linux de que já pode mandar a próxima. O pedido desse sinal tem de ir junto com a imagem. O GlintFX fazia o pedido depois de entregar a imagem: tarde demais. O sinal não chegava, e a imagem seguinte não saía.
+Para pôr a imagem seguinte na tela, o framework precisa de um sinal do sistema de janelas do Linux de que já pode mandar a próxima. O pedido desse sinal tem de ir junto com a imagem. O GlintFX fazia o pedido depois de entregar a imagem: tarde demais. O sinal não chegava, e a imagem seguinte não saía.
 
-O registro de mudanças da versão 0.6.1.0, de 10 de outubro (a lista do que muda em cada versão da biblioteca), conta o que acontecia por dentro: cada pedido para mostrar uma imagem nova voltava com a resposta `skipped_hidden`, que em inglês quer dizer "pulada, escondida", e a imagem não chegava à tela. A janela estava ali, à vista, com a primeira imagem.
+O registro de mudanças da versão 0.6.1.0, de 10 de outubro (a lista do que muda em cada versão do framework), conta o que acontecia por dentro: cada pedido para mostrar uma imagem nova voltava com a resposta `skipped_hidden`, que em inglês quer dizer "pulada, escondida", e a imagem não chegava à tela. A janela estava ali, à vista, com a primeira imagem.
 
 ### As datas do defeito
 
@@ -30,11 +30,11 @@ As horas anteriores daquele mesmo 6 de setembro são assunto da Seção de Progr
 
 ### O aviso de pronto
 
-Em 6 de outubro, às 6h34, a sessão do GlintFX, a IA que trabalha na biblioteca, avisou no bus, o canal de mensagens entre as sessões de IA do projeto: "O desenho na tela ficou pronto: versão v0.6.0.0". O aviso falava de desenhar retângulos e quadrados coloridos, em camadas. No Linux, a janela ainda parava na primeira imagem.
+Em 6 de outubro, às 6h34, a sessão do GlintFX, a IA que trabalha no framework, avisou no bus, o canal de mensagens entre as sessões de IA do projeto: "O desenho na tela ficou pronto: versão v0.6.0.0". O aviso falava de desenhar retângulos e quadrados coloridos, em camadas. No Linux, a janela ainda parava na primeira imagem.
 
 ### O conserto
 
-Em 9 de outubro, às 11h55, o conserto entrou no código: o pedido do sinal passou a sair antes da entrega da imagem. O conserto está na versão 0.6.1.0, de 10 de outubro, e não na 0.6.0.0, a do aviso de pronto. Às 18h do mesmo dia 10, a sessão do GlintFX escreveu no bus: "Achamos e consertamos um defeito grande". No teste automático da biblioteca, a contagem de imagens desenhadas foi de 1, antes do conserto, para 30, depois.
+Em 9 de outubro, às 11h55, o conserto entrou no código: o pedido do sinal passou a sair antes da entrega da imagem. O conserto está na versão 0.6.1.0, de 10 de outubro, e não na 0.6.0.0, a do aviso de pronto. Às 18h do mesmo dia 10, a sessão do GlintFX escreveu no bus: "Achamos e consertamos um defeito grande". No teste automático do framework, a contagem de imagens desenhadas foi de 1, antes do conserto, para 30, depois.
 
 Esta galeria usa as casas do catálogo de bugs de Gus Dragon, playtester, Revisor Adversarial de Design. O catálogo foi apresentado na Edição #7. Em 11 de outubro, último dia que esta edição cobre, a janela do Linux está em Bug Consertado, a casa do que já aconteceu e foi resolvido.
 
@@ -54,13 +54,13 @@ Esta galeria registra os defeitos e a casa de cada um em 11 de outubro.
 
 ### The window that became a photo
 
-The program was running. The screen was not. On Linux, the window of GlintFX, the library that draws the game's images, showed the first image and stayed on it, still as a photo. Anyone who plays knows the scene: a game that has hung. Except the program had not hung: it kept sending image after image to a screen that would not leave the first one.
+The program was running. The screen was not. On Linux, the window of GlintFX, the framework that draws the game's images, showed the first image and stayed on it, still as a photo. Anyone who plays knows the scene: a game that has hung. Except the program had not hung: it kept sending image after image to a screen that would not leave the first one.
 
 ### The request that went out late
 
-To put the next image on the screen, the library needs a signal from the Linux window system that it may send the next one. The request for that signal has to travel with the image. GlintFX made the request after handing the image over: too late. The signal never came, and the next image never went out.
+To put the next image on the screen, the framework needs a signal from the Linux window system that it may send the next one. The request for that signal has to travel with the image. GlintFX made the request after handing the image over: too late. The signal never came, and the next image never went out.
 
-The changelog of version 0.6.1.0, dated October 10 (the list of what changes in each version of the library), tells what was happening inside: each request to show a new image came back with the answer `skipped_hidden`, "skipped, hidden", and the image never reached the screen. The window was right there, in plain view, with the first image.
+The changelog of version 0.6.1.0, dated October 10 (the list of what changes in each version of the framework), tells what was happening inside: each request to show a new image came back with the answer `skipped_hidden`, "skipped, hidden", and the image never reached the screen. The window was right there, in plain view, with the first image.
 
 ### The dates of the defect
 
@@ -70,11 +70,11 @@ The earlier hours of that same September 6 belong to the Programming Section.
 
 ### The notice that said done
 
-On October 6, at 6:34 AM, the GlintFX session, the AI that works on the library, posted on the bus, the message channel between the project's AI sessions: "Drawing on the screen is done: version v0.6.0.0" (the sessions' quotes are translated from the Portuguese originals). The notice was about drawing colored rectangles and squares, in layers. On Linux, the window still stopped at the first image.
+On October 6, at 6:34 AM, the GlintFX session, the AI that works on the framework, posted on the bus, the message channel between the project's AI sessions: "Drawing on the screen is done: version v0.6.0.0" (the sessions' quotes are translated from the Portuguese originals). The notice was about drawing colored rectangles and squares, in layers. On Linux, the window still stopped at the first image.
 
 ### The fix
 
-On October 9, at 11:55 AM, the fix went into the code: the request for the signal started going out before the image was handed over. The fix is in version 0.6.1.0, from October 10, and not in 0.6.0.0, the version the done notice announced. At 6:00 PM that same day, the GlintFX session wrote on the bus: "We found and fixed a big defect". In the library's automated test, the count of drawn images went from 1 before the fix to 30 after it.
+On October 9, at 11:55 AM, the fix went into the code: the request for the signal started going out before the image was handed over. The fix is in version 0.6.1.0, from October 10, and not in 0.6.0.0, the version the done notice announced. At 6:00 PM that same day, the GlintFX session wrote on the bus: "We found and fixed a big defect". In the framework's automated test, the count of drawn images went from 1 before the fix to 30 after it.
 
 This gallery uses the categories of the bug catalog by Gus Dragon, playtester, Adversarial Design Reviewer. The catalog was introduced in Issue #7. On October 11, the last day this issue covers, the Linux window is under Bug Consertado (fixed), the category for what already happened and was resolved.
 
@@ -95,8 +95,8 @@ This gallery records the defects and the category of each one on October 11.
 - **Prompt de abertura (T7):** só o nome da seção, no molde publicado da #7 (`src/content/edicao-7/pt/sec-06.php:2` e `src/content/edicao-7/en/sec-06.php:2`); o deste número vai ao líder no GATE-CONTEUDO. Nenhuma outra fala nem pensamento do Gus: uma fala de personagem sobre a janela de uma biblioteca não passa no teste da L-25, e o brief §4.2 só permite fala "se houver". Vai ao líder.
 - **Gus Dragon (T3, T4):** a peça não cita palavra dele, então não há o marcador de citação da T4. As casas do catálogo (Bug Consertado, Bug Funcional, Bug Possível) já estão publicadas na #7 (`src/content/edicao-7/pt/sec-06.php:14`) e entram aqui só como nome de categoria, com o crédito duplo, uma vez por língua. Quem classifica é a revista: nada desta janela foi lançado no catálogo (`VER:67`, `VER:95`), e o texto não diz que foi. A data de criação do catálogo e o título dele ficam fora (T1; a #7 já contou). O crédito não vira matéria nem linha de achado: o defeito não é achado dele, e o texto não diz que é. **Decisão do líder (21/12/2026, pergunta 2 da seção 6), rótulo escolhido, verbatim: "Usar as casas dele (Recomendada)".** O texto fica como estava, nas duas línguas, com a frase "Esta galeria usa as casas" (en "This gallery uses the categories"), que deixa claro que quem classifica é a revista.
 - **O "1 para 30" (T10), APLICADO na v2:** **decisão do líder (21/12/2026, pergunta 1 da seção 6), rótulo escolhido, verbatim: "Entra (Recomendada)".** Na v1 o texto saía sem o número ("todas as imagens, e não só a primeira"), porque `PRIV/fontes/contagens.md` não registrava a contagem. Depois da resposta, o main conferiu o número na linha 10 da mensagem do commit dd763772 e o registrou como PODE IMPRIMIR no adendo de `PRIV/fontes/contagens.md` (linhas 51 e 52; o `stat` dá a gravação às 22:59:28 de 21/12/2026). A frase entrou no lugar da última frase do parágrafo de "O conserto", nas duas línguas:
-  - pt: "No teste automático da biblioteca, a contagem de imagens desenhadas foi de 1, antes do conserto, para 30, depois."
-  - en: "In the library's automated test, the count of drawn images went from 1 before the fix to 30 after it."
+  - pt: "No teste automático do framework, a contagem de imagens desenhadas foi de 1, antes do conserto, para 30, depois."
+  - en: "In the framework's automated test, the count of drawn images went from 1 before the fix to 30 after it."
   - Fontes: `contagens.md`, adendo, linhas 51 e 52 (PODE IMPRIMIR, com o comando e a linha da mensagem); `VER:45`, coluna "citação curta". Não abri o repositório do GlintFx: os fatos desta peça vêm só de `PRIV/`.
   - Horário da decisão: 21/12/2026, antes das 22:59.
 - **O brinquedo (D14, PQ2):** o marcador do brinquedo (brief §4.2) está numa linha só em cada bloco, e só ali no arquivo, logo depois do item da janela do Linux (depois da etiqueta) e antes do item do Windows. A peça não descreve o brinquedo: a legenda é do `ux-writer` (brief §4.12), e o brinquedo é decisão do líder (D14). Desde a v2, o texto imprime o "1 para 30" do teste (item acima), o mesmo par de números do brinquedo (brief §4.12: o quadrado anda 30 quadros e, travado, fica no quadro 1). O texto não fala do brinquedo; se os dois se ligam, quem liga é a legenda.
@@ -168,7 +168,7 @@ Não impressos, de propósito: o "30 imagens" do aviso de 10/10 (`issue-8.txt:20
 - **A primeira imagem (11/10 00:29):** é da seção 18 e do pôster (D5, PQ6).
 - **O comentário de 11/10 13:24 da discussion 7** (`VER:95`): não é sobre este defeito e não traz palavra do Gus Dragon.
 - **A quem os avisos do bus se dirigiam:** as citações são trechos sem destinatário nem parentesco, e o texto atribui cada uma à sessão do GlintFx, com data e hora.
-- **A linha de IA do fim da Reportagem** ("Texto escrito com Claude..."): a Galeria da #7 não tinha. A peça diz em duas linhas que as citações são de "a sessão do GlintFX, a IA que trabalha na biblioteca", e o Expediente declara o resto.
+- **A linha de IA do fim da Reportagem** ("Texto escrito com Claude..."): a Galeria da #7 não tinha. A peça diz em duas linhas que as citações são de "a sessão do GlintFX, a IA que trabalha no framework", e o Expediente declara o resto.
 - **O convite ao contato:** a Galeria da #7 não tinha; fica com a Programação (brief §4.3).
 - **Hashes de commit e ids de comentário:** só nestas notas.
 - **Grafia:** "GlintFX" com X maiúsculo no texto publicável, "GlintFx" nestas notas (decisão M6 da #7). Horas no formato da #7 (15h55; 3:55 PM).

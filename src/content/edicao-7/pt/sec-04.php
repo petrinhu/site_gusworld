@@ -23,7 +23,7 @@
 
 <p>Na sexta, 21 de agosto, os arquivos antigos do GlintFX foram descartados. O root determinou o início do zero, e os arquivos descartados não servem de base, de referência nem de fonte oficial do repositório novo.</p>
 
-<p>No mesmo dia, o root fechou as primeiras decisões do projeto novo: uma biblioteca (um conjunto de código pronto que outros programas usam), escrita em C++23 (uma versão da linguagem de programação C++), com zero dependência além da biblioteca padrão da linguagem e da API do sistema operacional, isto é, das funções que o próprio sistema oferece aos programas. Essas decisões estão no arquivo do GlintFX, com a data de 21 de agosto.</p>
+<p>No mesmo dia, o root fechou as primeiras decisões do projeto novo: um framework (um conjunto de código pronto que outros programas usam), escrito em C++23 (uma versão da linguagem de programação C++), com zero dependência além da biblioteca padrão da linguagem e da API do sistema operacional, isto é, das funções que o próprio sistema oferece aos programas. Essas decisões estão no arquivo do GlintFX, com a data de 21 de agosto.</p>
 
 <p>O repositório do jogo recomeçou com um primeiro commit (registro de mudança do git, o programa que guarda o histórico do código) às 22h13 de 21 de agosto, no horário de Brasília. O histórico anterior do jogo ficou guardado num repositório privado, petrinhu/gusworld_legacy, com 1.361 registros de mudança no ramo principal.</p>
 

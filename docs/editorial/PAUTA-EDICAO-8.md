@@ -773,3 +773,6 @@ A terceira linha faz o Firefox usar só fontes do sistema, que já estão na má
 
 ### Decisão do líder, 22/12/2026 12:48 (card)
 - O card da #8 que está no ar: "Aprovar (Recomendada)". Falta só o post, que o líder faz.
+
+### Ordem do líder, 22/12/2026 ~12:55 (framework)
+- Verbatim: "glintfx é framework, nao biblioteca", "corrija, push e deploy", "em todas". A troca vale para todas as edições publicadas. As citações literais de outras sessões ficam como foram ditas.

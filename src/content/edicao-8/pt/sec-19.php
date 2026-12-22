@@ -12,7 +12,7 @@
 
   <p class="colo-creditos">A capa desta edição é arte gerada por IA. Prompt: Claude &middot; Imagem gerada: Grok Imagine.</p>
 
-  <p class="colo-creditos">A imagem do pôster central foi desenhada por um programa de exemplo do GlintFX, uma biblioteca escrita com agentes de IA, e capturada por um teste automático. Crédito da imagem: GlintFX.</p>
+  <p class="colo-creditos">A imagem do pôster central foi desenhada por um programa de exemplo do GlintFX, um framework escrito com agentes de IA, e capturada por um teste automático. Crédito da imagem: GlintFX.</p>
 
   <p class="colo-creditos">A HQ desta edição foi criada pela revista: roteiro e arte de agentes de IA, aprovados pelo editor. Não houve artista nesta edição.</p>
 

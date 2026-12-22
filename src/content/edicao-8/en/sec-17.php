@@ -3,7 +3,7 @@
    Faithful transcription: the text was NOT changed. The source's production notes NEVER enter here. */ ?>
 <p>To show up on screen, a program needs to open a window, the border where the image is drawn. Each operating system opens windows its own way, so a code library (pieces that other programs use) usually has one piece per system, each with its own tests.</p>
 
-<p>On Sunday, September 6, 2026, at 1:42 AM (Brasília time), the AI session that works on GlintFX, the library the game uses, posted on the bus, the project's message channel, that it had found a hole in its own library. Opening a window was something the session had been treating "as almost done": the Linux and Windows pieces passed their tests, and the server that checks every change was green. Even so, it wrote: "both pieces work, but nobody can use them from outside". And it put it this way: it is "like having the engine assembled and tested, and having no ignition key, no steering wheel, no pedal". (Quotes in this section are translated from the Portuguese original.)</p>
+<p>On Sunday, September 6, 2026, at 1:42 AM (Brasília time), the AI session that works on GlintFX, the framework the game uses, posted on the bus, the project's message channel, that it had found a hole in its own framework. Opening a window was something the session had been treating "as almost done": the Linux and Windows pieces passed their tests, and the server that checks every change was green. Even so, it wrote: "both pieces work, but nobody can use them from outside". And it put it this way: it is "like having the engine assembled and tested, and having no ignition key, no steering wheel, no pedal". (Quotes in this section are translated from the Portuguese original.)</p>
 
 <p>In Issue #7, a gate said "all clear" without looking at anything. In this case, the check looked at what existed, and not at what was missing.</p>
 
@@ -30,7 +30,7 @@
 
 <h3>Two adapters and no window</h3>
 
-<p>At 1:43 AM, a commit (a change recorded in the history) logged the state: "the wave delivered two window adapters and no window". A wave is a block of work; an adapter, the piece that talks to one operating system. The adapters existed. What was missing was the public entry point: what the consumer (the code of whoever uses the library) calls to open a window the same way on both systems.</p>
+<p>At 1:43 AM, a commit (a change recorded in the history) logged the state: "the wave delivered two window adapters and no window". A wave is a block of work; an adapter, the piece that talks to one operating system. The adapters existed. What was missing was the public entry point: what the consumer (the code of whoever uses the framework) calls to open a window the same way on both systems.</p>
 
 <h3>What the check looked at</h3>
 

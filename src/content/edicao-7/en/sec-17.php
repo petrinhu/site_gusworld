@@ -5,7 +5,7 @@
    The source's production notes NEVER enter here. */ ?>
 <p>A gate is a program that checks work before it is accepted. It follows a written rule, for example "only libraries (ready-made code sets written by others) from this list may be used", and answers in one of two ways: "all clear" or "rejected". The question almost nobody asks is a different one: did the gate look at anything?</p>
 
-<p>On August 21, 2026, the AI session that works on GlintFX, the library, set up a gate that said "all clear" after looking at zero files. The cover story tells why the project was starting over. This section keeps the check.</p>
+<p>On August 21, 2026, the AI session that works on GlintFX, the framework, set up a gate that said "all clear" after looking at zero files. The cover story tells why the project was starting over. This section keeps the check.</p>
 
 <?php /* the EXCUSE, in a terminal block. The voice of gus@glyfesse: the reader reads it. So it has no aria-hidden. */ ?>
 <div class="crt-scr desculpa">
@@ -139,7 +139,7 @@
 <p>There were 45 items marked as done, checked one by one with evidence. Nineteen were reopened. Three findings stood out:</p>
 
 <ul>
-  <li>The library reaches Windows without any platform layer (the part of the code that talks to each system). Even the tests that do not depend on the system were locked behind a Linux-only condition.</li>
+  <li>The framework reaches Windows without any platform layer (the part of the code that talks to each system). Even the tests that do not depend on the system were locked behind a Linux-only condition.</li>
   <li>No internal check of the code had ever run in Microsoft's compiler (the program that turns code into something the computer runs), because Windows was only compiled in release mode (the optimized version given to users). The record sums it up: "half of the code's safety net never existed there."</li>
   <li>Eleven quality gates never ran on Windows: license, zero dependencies, layer violation and public name collision (zero dependencies: no third-party code; layer violation: one part of the code using another it should not; public name collision: two identical names visible from outside).</li>
 </ul>

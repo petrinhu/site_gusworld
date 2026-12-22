@@ -12,7 +12,7 @@
 
   <p class="colo-creditos">This issue's cover is AI-generated art. Prompt: Claude &middot; Image generated: Grok Imagine.</p>
 
-  <p class="colo-creditos">The centerfold poster image was drawn by an example program from GlintFX, a library written with AI agents, and captured by an automated test. Image credit: GlintFX.</p>
+  <p class="colo-creditos">The centerfold poster image was drawn by an example program from GlintFX, a framework written with AI agents, and captured by an automated test. Image credit: GlintFX.</p>
 
   <p class="colo-creditos">The comic in this issue was made by the magazine itself: script and art by AI agents, approved by the editor. There was no artist in this issue.</p>
 

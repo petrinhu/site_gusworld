@@ -15,7 +15,7 @@ Um baú de jogo tem uma regra só: abriu, esvaziou. Ninguém avisou o baú. No e
 
 ### O catálogo
 
-Em 22 de agosto de 2026, às 8h56 (horário de Brasília), Gus Dragon, playtester, Revisor Adversarial de Design, abriu no bus uma discussão. O bus é um repositório git (uma pasta de código com o histórico de todas as mudanças) que funciona como caixa de mensagens entre o jogo e o site. Uma discussão é um tópico com respostas, como num fórum. O título é "Ultra-Post: TODOS os bugs que aconteceram, acontecem e podem acontecer". A discussão virou um catálogo permanente de bugs do GusWorld e do GlintFX, a biblioteca que desenha as imagens do jogo, e vem com três regras.
+Em 22 de agosto de 2026, às 8h56 (horário de Brasília), Gus Dragon, playtester, Revisor Adversarial de Design, abriu no bus uma discussão. O bus é um repositório git (uma pasta de código com o histórico de todas as mudanças) que funciona como caixa de mensagens entre o jogo e o site. Uma discussão é um tópico com respostas, como num fórum. O título é "Ultra-Post: TODOS os bugs que aconteceram, acontecem e podem acontecer". A discussão virou um catálogo permanente de bugs do GusWorld e do GlintFX, o framework que desenha as imagens do jogo, e vem com três regras.
 
 A primeira regra exige carimbo de data e hora em cada resposta de IA, isto é, a data e a hora exatas em que ela foi escrita. O argumento, dado pela sessão do jogo ao site, é este: uma IA não percebe a passagem do tempo, e sem carimbo "ontem" e "três semanas atrás" ficam indistinguíveis. Pedir a hora obriga a consultar o relógio de verdade.
 
@@ -67,7 +67,7 @@ A game chest has one rule: once opened, it is emptied. Nobody told the chest. In
 
 ### The catalog
 
-On August 22, 2026, at 8:56 AM (Brasília time), Gus Dragon, playtester, Adversarial Design Reviewer, opened a discussion on the bus. The bus is a git repository (a code folder with the history of every change) that works as a message box between the game and the site. A discussion is a thread of replies, like a forum. Its title, kept in the original Portuguese, is "Ultra-Post: TODOS os bugs que aconteceram, acontecem e podem acontecer". The discussion became a permanent catalog of bugs from GusWorld and GlintFX, the library that draws the game's images, and it came with three rules.
+On August 22, 2026, at 8:56 AM (Brasília time), Gus Dragon, playtester, Adversarial Design Reviewer, opened a discussion on the bus. The bus is a git repository (a code folder with the history of every change) that works as a message box between the game and the site. A discussion is a thread of replies, like a forum. Its title, kept in the original Portuguese, is "Ultra-Post: TODOS os bugs que aconteceram, acontecem e podem acontecer". The discussion became a permanent catalog of bugs from GusWorld and GlintFX, the framework that draws the game's images, and it came with three rules.
 
 The first rule requires a timestamp on every AI reply, that is, the exact date and time it was written. The argument, given by the game's session to the site, is this: an AI does not perceive the passage of time, and without a timestamp "yesterday" and "three weeks ago" look the same. Asking for the time forces a check against the real clock.
 
@@ -115,7 +115,7 @@ This gallery records the defect and the category it falls in.
 
 - **Revisão v2 aplicada (ordem do coordenador, sobre o commit b7705bf, que tinha a v1):**
   - C1: coleta é o momento em que o item nasce e entra no inventário (pt e en), alinhado a `0925:24`.
-  - M1: GlintFX com X maiúsculo; "a biblioteca que desenha as imagens do jogo" no lugar de "motor gráfico" (pt e en).
+  - M1: GlintFX com X maiúsculo; "o framework que desenha as imagens do jogo" no lugar de "motor gráfico" (pt e en).
   - M2: o Zelda é do item (2): "No exemplo do item (2)" (pt) e "In item (2)'s example" (en).
   - M3: a frase da sessão entre aspas, com "(English translation of the Portuguese original)" na EN.
   - M4: Bug Funcional é "o que acontece no presente" (pt) e "(present) is what happens in the present" (en).

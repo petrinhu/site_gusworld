@@ -10,7 +10,7 @@
 
 Para aparecer na tela, um programa precisa abrir uma janela, a moldura onde a imagem é desenhada. Cada sistema operacional abre janela do seu jeito, por isso uma biblioteca de código (peças que outros programas usam) costuma ter uma peça por sistema, cada uma com seus testes.
 
-No domingo, 6 de setembro de 2026, à 1h42 (horário de Brasília), a sessão de IA que trabalha no GlintFX, a biblioteca que o jogo usa, avisou no bus, o canal de mensagens do projeto, que tinha achado um buraco na própria biblioteca. Abrir janela era algo que a sessão vinha dando "como quase pronto": as peças do Linux e do Windows passavam nos testes, e o servidor que confere cada mudança estava verde. Mesmo assim, escreveu: "as duas peças funcionam, mas ninguém consegue usá-las de fora". E comparou: é "como ter o motor montado e testado, e não ter chave de ignição, nem volante, nem pedal".
+No domingo, 6 de setembro de 2026, à 1h42 (horário de Brasília), a sessão de IA que trabalha no GlintFX, o framework que o jogo usa, avisou no bus, o canal de mensagens do projeto, que tinha achado um buraco no próprio framework. Abrir janela era algo que a sessão vinha dando "como quase pronto": as peças do Linux e do Windows passavam nos testes, e o servidor que confere cada mudança estava verde. Mesmo assim, escreveu: "as duas peças funcionam, mas ninguém consegue usá-las de fora". E comparou: é "como ter o motor montado e testado, e não ter chave de ignição, nem volante, nem pedal".
 
 Na #7, um portão disse "tudo certo" sem olhar nada. Neste caso, a conferência olhou o que existia, e não o que faltava.
 
@@ -31,7 +31,7 @@ gus@glyfesse:~/programacao$ nano duas-pecas-nenhuma-janela.md
 
 ### Dois adaptadores e nenhuma janela
 
-À 1h43, um commit (uma mudança gravada no histórico) registrou o estado: "a onda entregou dois adaptadores de janela e nenhuma janela". Onda é um bloco de trabalho; adaptador, a peça que fala com um sistema operacional. Os adaptadores existiam. Faltava a entrada pública: o que o consumidor (o código de quem usa a biblioteca) chama para abrir uma janela do mesmo jeito nos dois sistemas.
+À 1h43, um commit (uma mudança gravada no histórico) registrou o estado: "a onda entregou dois adaptadores de janela e nenhuma janela". Onda é um bloco de trabalho; adaptador, a peça que fala com um sistema operacional. Os adaptadores existiam. Faltava a entrada pública: o que o consumidor (o código de quem usa o framework) chama para abrir uma janela do mesmo jeito nos dois sistemas.
 
 ### O que a conferência olhava
 
@@ -59,7 +59,7 @@ Este resumo tem entrada pública: o contato no rodapé do site, para quem quiser
 
 To show up on screen, a program needs to open a window, the border where the image is drawn. Each operating system opens windows its own way, so a code library (pieces that other programs use) usually has one piece per system, each with its own tests.
 
-On Sunday, September 6, 2026, at 1:42 AM (Brasília time), the AI session that works on GlintFX, the library the game uses, posted on the bus, the project's message channel, that it had found a hole in its own library. Opening a window was something the session had been treating "as almost done": the Linux and Windows pieces passed their tests, and the server that checks every change was green. Even so, it wrote: "both pieces work, but nobody can use them from outside". And it put it this way: it is "like having the engine assembled and tested, and having no ignition key, no steering wheel, no pedal". (Quotes in this section are translated from the Portuguese original.)
+On Sunday, September 6, 2026, at 1:42 AM (Brasília time), the AI session that works on GlintFX, the framework the game uses, posted on the bus, the project's message channel, that it had found a hole in its own framework. Opening a window was something the session had been treating "as almost done": the Linux and Windows pieces passed their tests, and the server that checks every change was green. Even so, it wrote: "both pieces work, but nobody can use them from outside". And it put it this way: it is "like having the engine assembled and tested, and having no ignition key, no steering wheel, no pedal". (Quotes in this section are translated from the Portuguese original.)
 
 In Issue #7, a gate said "all clear" without looking at anything. In this case, the check looked at what existed, and not at what was missing.
 
@@ -80,7 +80,7 @@ gus@glyfesse:~/programacao$ nano duas-pecas-nenhuma-janela.md
 
 ### Two adapters and no window
 
-At 1:43 AM, a commit (a change recorded in the history) logged the state: "the wave delivered two window adapters and no window". A wave is a block of work; an adapter, the piece that talks to one operating system. The adapters existed. What was missing was the public entry point: what the consumer (the code of whoever uses the library) calls to open a window the same way on both systems.
+At 1:43 AM, a commit (a change recorded in the history) logged the state: "the wave delivered two window adapters and no window". A wave is a block of work; an adapter, the piece that talks to one operating system. The adapters existed. What was missing was the public entry point: what the consumer (the code of whoever uses the framework) calls to open a window the same way on both systems.
 
 ### What the check looked at
 

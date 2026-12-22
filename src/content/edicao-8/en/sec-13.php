@@ -1,6 +1,6 @@
 <?php
 /* Centrefold poster (#8), en. Image drawn by an example program from GlintFX, a
-   library written with AI agents, and captured by an automated test. File:
+   framework written with AI agents, and captured by an automated test. File:
    public_html/assets/edicao-8/glintfx-primeira-imagem.png (640 x 480 px, landscape).
    Texts: docs/content/edicao-8-copies-curtas.md, "## Seção 13, Pôster central",
    block "## EN", approved by the lead on 2026-12-22 (title, strip and credit;

@@ -52,7 +52,7 @@ Em 21 de junho, a engine do jogo passou a rodar sobre SDL3 (a história dessa tr
 
 O RmlUi resolve a interface, mas não fala SDL3/OpenGL sozinho: alguém precisa escrever a ponte entre o que o RmlUi decide desenhar e a chamada real de vídeo que coloca aquilo na tela. Essa ponte, no jogo, foi escrita à mão: um arquivo próprio do projeto, chamado `RmlUi_Renderer_SDL`.
 
-Sete dias depois, em 1º de julho, o ADR-010 trocou de novo. Entra o glintfx: uma biblioteca de interface sendo construída em paralelo, num projeto irmão, que já envelopa o RmlUi por dentro do próprio modo de uso ("embed mode": o jogo hospeda o glintfx, o glintfx cuida do resto). A ponte que o jogo tinha escrito à mão deixou de ser necessária, porque o glintfx já trazia a sua. Cinco dias depois, em 6 de julho, um commit removeu o arquivo órfão: o `RmlUi_Renderer_SDL` que ninguém mais chamava.
+Sete dias depois, em 1º de julho, o ADR-010 trocou de novo. Entra o glintfx: um framework de interface sendo construído em paralelo, num projeto irmão, que já envelopa o RmlUi por dentro do próprio modo de uso ("embed mode": o jogo hospeda o glintfx, o glintfx cuida do resto). A ponte que o jogo tinha escrito à mão deixou de ser necessária, porque o glintfx já trazia a sua. Cinco dias depois, em 6 de julho, um commit removeu o arquivo órfão: o `RmlUi_Renderer_SDL` que ninguém mais chamava.
 
 ### Onde a ponte mudou de mãos
 
@@ -64,7 +64,7 @@ Sete dias depois, em 1º de julho, o ADR-010 trocou de novo. Entra o glintfx: um
 
 ### Por que custou tão pouco
 
-A parte do jogo que decide o que aparece na tela de batalha (quanto de vida sobrou, qual botão está disponível) nunca soube o nome de nenhuma das duas bibliotecas de interface. Ela manda a decisão pronta pra quem estiver do outro lado, do mesmo jeito que a lógica de combate, meses antes, nunca soube se estava rodando sobre Qt6 ou sobre SDL3. Por isso a segunda troca, mesmo vindo sete dias depois da primeira, não pediu reescrever regra nenhuma de jogo: pediu trocar a ponte, e apagar a que ficou sem uso. O commit de 6 de julho que tira o `RmlUi_Renderer_SDL` do repositório é o registro desse apagar: não uma correção de erro, uma limpeza de código que parou de ter dono.
+A parte do jogo que decide o que aparece na tela de batalha (quanto de vida sobrou, qual botão está disponível) nunca soube o nome de nenhum dos dois componentes de interface. Ela manda a decisão pronta pra quem estiver do outro lado, do mesmo jeito que a lógica de combate, meses antes, nunca soube se estava rodando sobre Qt6 ou sobre SDL3. Por isso a segunda troca, mesmo vindo sete dias depois da primeira, não pediu reescrever regra nenhuma de jogo: pediu trocar a ponte, e apagar a que ficou sem uso. O commit de 6 de julho que tira o `RmlUi_Renderer_SDL` do repositório é o registro desse apagar: não uma correção de erro, uma limpeza de código que parou de ter dono.
 
 ### O custo que foi aceito
 
@@ -103,7 +103,7 @@ On June 21st, the game's engine moved onto SDL3 (that swap's story is in Issue #
 
 RmlUi solves the interface, but it doesn't speak SDL3/OpenGL on its own: somebody has to write the bridge between what RmlUi decides to draw and the actual video call that puts it on screen. That bridge, in the game, was hand-written: a file of the project's own, called `RmlUi_Renderer_SDL`.
 
-Seven days later, on July 1st, ADR-010 switched again. In comes glintfx: an interface library being built in parallel, in a sibling project, which already wraps RmlUi inside its own way of being used ("embed mode": the game hosts glintfx, glintfx handles the rest). The bridge the game had hand-written stopped being needed, because glintfx already brought its own. Five days later, on July 6th, a commit removed the orphaned file: the `RmlUi_Renderer_SDL` nobody was calling anymore.
+Seven days later, on July 1st, ADR-010 switched again. In comes glintfx: an interface framework being built in parallel, in a sibling project, which already wraps RmlUi inside its own way of being used ("embed mode": the game hosts glintfx, glintfx handles the rest). The bridge the game had hand-written stopped being needed, because glintfx already brought its own. Five days later, on July 6th, a commit removed the orphaned file: the `RmlUi_Renderer_SDL` nobody was calling anymore.
 
 ### Where the bridge changed hands
 
@@ -115,7 +115,7 @@ Seven days later, on July 1st, ADR-010 switched again. In comes glintfx: an inte
 
 ### Why it cost so little
 
-The part of the game that decides what shows up on the battle screen, how much health is left, which button is available, never learned the name of either interface library. It hands the finished decision to whoever's on the other side, the same way the combat logic, months earlier, never knew whether it was running on Qt6 or SDL3. That's why the second swap, even landing seven days after the first, never asked for a single rule of the game to be rewritten: it asked for the bridge to be swapped, and the one left unused to be deleted. The July 6th commit that removes `RmlUi_Renderer_SDL` from the repository is the record of that deletion: not a bug fix, a piece of code cleaned up once it stopped having an owner.
+The part of the game that decides what shows up on the battle screen, how much health is left, which button is available, never learned the name of either interface component. It hands the finished decision to whoever's on the other side, the same way the combat logic, months earlier, never knew whether it was running on Qt6 or SDL3. That's why the second swap, even landing seven days after the first, never asked for a single rule of the game to be rewritten: it asked for the bridge to be swapped, and the one left unused to be deleted. The July 6th commit that removes `RmlUi_Renderer_SDL` from the repository is the record of that deletion: not a bug fix, a piece of code cleaned up once it stopped having an owner.
 
 ### The cost that was accepted
 

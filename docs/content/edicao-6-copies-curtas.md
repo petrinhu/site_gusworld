@@ -61,7 +61,7 @@ How do you grade a game that still runs on borrowed parts? Like this:
 
 `gus@glyfesse:~/detonado$ detonado`
 
-Esta edição não tem detonado. Não há o que detonar: em 20 de agosto o jogo e a biblioteca pararam de compilar, de propósito, e um passo a passo de código que não compila seria ficção. Volta quando houver o que seguir.
+Esta edição não tem detonado. Não há o que detonar: em 20 de agosto o jogo e o framework pararam de compilar, de propósito, e um passo a passo de código que não compila seria ficção. Volta quando houver o que seguir.
 
 `// na #1 o detonado vazio era piada... nesta edição é só fato`
 
@@ -71,7 +71,7 @@ Esta edição não tem detonado. Não há o que detonar: em 20 de agosto o jogo 
 
 `gus@glyfesse:~/detonado$ walkthrough`
 
-This issue has no walkthrough. There is nothing to walk through: on August 20th the game and the library stopped compiling, on purpose, and a step-by-step guide to code that does not compile would be fiction. It returns when there is something to follow.
+This issue has no walkthrough. There is nothing to walk through: on August 20th the game and the framework stopped compiling, on purpose, and a step-by-step guide to code that does not compile would be fiction. It returns when there is something to follow.
 
 `// in #1 the empty walkthrough was a joke... this time its just fact`
 
@@ -132,7 +132,7 @@ Letters: none from readers, once more.
 
 A intenção é semanal. Mais ou menos... 'devezenquandal' fica mais fácil de afirmar.
 
-Desta vez não haverá versão nova da biblioteca até ela cobrir janela, entrada, contexto gráfico e texto.
+Desta vez não haverá versão nova do framework até ele cobrir janela, entrada, contexto gráfico e texto.
 
 ---
 
@@ -142,7 +142,7 @@ Desta vez não haverá versão nova da biblioteca até ela cobrir janela, entrad
 
 The intention is weekly. More or less... 'every-so-oftenly' is easier to promise.
 
-This time there will be no new version of the library until it covers window, input, graphics context and text.
+This time there will be no new version of the framework until it covers window, input, graphics context and text.
 
 ---
 
@@ -465,7 +465,7 @@ As escolhas de Próximos, Pôster e da linha da Entrevista foram decididas no GA
 
 **Associados à HQ (iguais à #5, sem copy nova):** `aria-label` do link da arte `Visitar vidadesuporte.com.br`; legenda `→ vidadesuporte.com.br`.
 
-**Ressalva interna do partial de Próximos (comentário PHP, não é texto ao leitor):** a janela fecha em 20/08; o vazio não pode afirmar lançamento algum, nem do jogo nem da biblioteca, além do que a linha já diz.
+**Ressalva interna do partial de Próximos (comentário PHP, não é texto ao leitor):** a janela fecha em 20/08; o vazio não pode afirmar lançamento algum, nem do jogo nem do framework, além do que a linha já diz.
 
 ### Conferências feitas (L-18: FATO separado de inferência)
 

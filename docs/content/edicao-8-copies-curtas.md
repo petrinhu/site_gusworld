@@ -297,13 +297,13 @@ REUSO-EDICAO-1-BRINDE
 > **Status: aprovado pelo líder em 22/12/2026.** Escrito pelo `ux-writer` em 22/12/2026, pela ordem do brief §4.13, peça 10, itens (a) a (f), e pelo pedido do main (capa gerada pelo líder no Grok, HQ, declaração de IA, crédito do Gus Dragon). Ocorrência 11. Montado à mão, no molde de `src/content/edicao-7/pt/sec-19.php:11-29`: cada parágrafo vira um `<p class="colo-creditos">`, e o último, `colo-direitos`. O "Escrito por / Editado por" e o cabeçalho que sai dos dados continuam como na #7 e não estão aqui.
 > **Ordem proposta:** capa, pôster, HQ, crédito do Gus Dragon, entrevista (marcador), texto, traduções, direitos.
 > **Capa (f):** a linha do brief, "Prompt: Claude · Imagem gerada: Grok Imagine" (PQ10; `PAUTA-EDICAO-8.md:285` e `:579`). Não fala em C2PA. Justificativa em PRIV/expediente-fora.md. A linha declara a ferramenta e o prompt, sem defesa por pessoa nem por intenção (memória de disclosure).
-> **Pôster (a):** desenhado por um programa de exemplo de uma biblioteca escrita com agentes de IA (L-09; `PAUTA-EDICAO-8.md:292`), capturado por um teste automático (`BUS/archive/20261011-0029-glintfx-primeira-imagem.md:15`), com só o crédito ao GlintFX (PQ7). O rodapé de toda página diz "exceto obras de terceiros creditadas no Expediente" (`src/i18n/pt.php:264`); esta é a linha que credita.
+> **Pôster (a):** desenhado por um programa de exemplo de um framework escrito com agentes de IA (L-09; `PAUTA-EDICAO-8.md:292`), capturado por um teste automático (`BUS/archive/20261011-0029-glintfx-primeira-imagem.md:15`), com só o crédito ao GlintFX (PQ7). O rodapé de toda página diz "exceto obras de terceiros creditadas no Expediente" (`src/i18n/pt.php:264`); esta é a linha que credita.
 > **HQ (b):** a linha da #7, igual (`src/content/edicao-7/pt/sec-19.php:20`); a HQ da #8 também é só CSS, sem personagem (`docs/content/edicao-8-hq-roteiro.md`). "Não houve artista nesta edição" continua verdadeiro com a capa gerada e o pôster desenhado por programa.
 > **Gus Dragon (d):** a forma da T3, com vírgulas, nas duas línguas. Os dois créditos são o que a edição usa dele: a issue 11, de onde a reportagem de capa parte (`docs/content/edicao-8-reportagem.md:22`), e o catálogo de bugs cujas casas a Galeria usa (`docs/content/edicao-8-galeria-bugs.md:39`). Nenhuma palavra dele.
 > **Entrevista:** a seção 16 espera o perfil do Bento (ordem do líder de 21/12/2026 22:11), e a linha da entrevista se escreve com ela. O marcador `ENTREVISTA-BENTO-PENDENTE` não está na lista de varredura da M8b (`BRIEFS-EDICAO-8.md:893-894`, que traz `ENTREVISTA-PENDENTE`): o main acrescenta.
 > **Texto, traduções e direitos (c):** as linhas da #7 (`sec-19.php:24`, `:26` e `:28`). "Todos os direitos reservados" fica como está: a fronteira de licença segue aberta (`FRONTEIRA-REPO`), e o rodapé já excetua as obras creditadas.
 > **Brinquedo (e):** sem linha própria, porque o rodapé declara o código.
-> **Rodapé (para o main e o `compliance-legal`; este agente não edita o i18n):** a capa é arte gerada nova, então a linha do rodapé cresce (M6; `BRIEFS-EDICAO-8.md:889`). Proposta, só no trecho do Grok: pt "Grok Imagine (logo, tratado; pôster da #7 e capa da #8, gerados)"; en "Grok Imagine (logo, refined; #7 poster and #8 cover, generated)". Sem os números, "pôster e capa, gerados" seria lido como se o pôster da #8 também fosse do Grok, e não é. Se o compliance quiser declarar no rodapé também o pôster da #8, um trecho possível: pt "o pôster da #8 desenhado por programa de exemplo de uma biblioteca escrita com agentes de IA"; en "the #8 poster drawn by an example program of a library written with AI agents".
+> **Rodapé (para o main e o `compliance-legal`; este agente não edita o i18n):** a capa é arte gerada nova, então a linha do rodapé cresce (M6; `BRIEFS-EDICAO-8.md:889`). Proposta, só no trecho do Grok: pt "Grok Imagine (logo, tratado; pôster da #7 e capa da #8, gerados)"; en "Grok Imagine (logo, refined; #7 poster and #8 cover, generated)". Sem os números, "pôster e capa, gerados" seria lido como se o pôster da #8 também fosse do Grok, e não é. Se o compliance quiser declarar no rodapé também o pôster da #8, um trecho possível: pt "o pôster da #8 desenhado por programa de exemplo de um framework escrito com agentes de IA"; en "the #8 poster drawn by an example program of a framework written with AI agents".
 > **Não diz:** o que o GATE-SPOILER fixar; a lista fica fora do versionamento (L-09).
 > **FATO x INFERÊNCIA:** FATO: as fontes citadas em cada item. INFERÊNCIA minha: que "pôster e capa", sem os números, confundiria o leitor.
 
@@ -311,7 +311,7 @@ REUSO-EDICAO-1-BRINDE
 
 A capa desta edição é arte gerada por IA. Prompt: Claude · Imagem gerada: Grok Imagine.
 
-A imagem do pôster central foi desenhada por um programa de exemplo do GlintFX, uma biblioteca escrita com agentes de IA, e capturada por um teste automático. Crédito da imagem: GlintFX.
+A imagem do pôster central foi desenhada por um programa de exemplo do GlintFX, um framework escrito com agentes de IA, e capturada por um teste automático. Crédito da imagem: GlintFX.
 
 A HQ desta edição foi criada pela revista: roteiro e arte de agentes de IA, aprovados pelo editor. Não houve artista nesta edição.
 
@@ -331,7 +331,7 @@ Todos os direitos reservados.
 
 This issue's cover is AI-generated art. Prompt: Claude · Image generated: Grok Imagine.
 
-The centerfold poster image was drawn by an example program from GlintFX, a library written with AI agents, and captured by an automated test. Image credit: GlintFX.
+The centerfold poster image was drawn by an example program from GlintFX, a framework written with AI agents, and captured by an automated test. Image credit: GlintFX.
 
 The comic in this issue was made by the magazine itself: script and art by AI agents, approved by the editor. There was no artist in this issue.
 

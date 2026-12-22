@@ -3,13 +3,13 @@
 
 <h3>A janela que virou foto</h3>
 
-<p>O programa rodava. A tela, não. No Linux, a janela do GlintFX, a biblioteca que desenha as imagens do jogo, mostrava a primeira imagem e ficava nela, parada como foto. Quem joga conhece a cena: é a de um jogo travado. Só que o programa não tinha travado: continuava mandando imagem atrás de imagem para uma tela que não saía da primeira.</p>
+<p>O programa rodava. A tela, não. No Linux, a janela do GlintFX, o framework que desenha as imagens do jogo, mostrava a primeira imagem e ficava nela, parada como foto. Quem joga conhece a cena: é a de um jogo travado. Só que o programa não tinha travado: continuava mandando imagem atrás de imagem para uma tela que não saía da primeira.</p>
 
 <h3>O pedido que saía tarde</h3>
 
-<p>Para pôr a imagem seguinte na tela, a biblioteca precisa de um sinal do sistema de janelas do Linux de que já pode mandar a próxima. O pedido desse sinal tem de ir junto com a imagem. O GlintFX fazia o pedido depois de entregar a imagem: tarde demais. O sinal não chegava, e a imagem seguinte não saía.</p>
+<p>Para pôr a imagem seguinte na tela, o framework precisa de um sinal do sistema de janelas do Linux de que já pode mandar a próxima. O pedido desse sinal tem de ir junto com a imagem. O GlintFX fazia o pedido depois de entregar a imagem: tarde demais. O sinal não chegava, e a imagem seguinte não saía.</p>
 
-<p>O registro de mudanças da versão 0.6.1.0, de 10 de outubro (a lista do que muda em cada versão da biblioteca), conta o que acontecia por dentro: cada pedido para mostrar uma imagem nova voltava com a resposta <code>skipped_hidden</code>, que em inglês quer dizer "pulada, escondida", e a imagem não chegava à tela. A janela estava ali, à vista, com a primeira imagem.</p>
+<p>O registro de mudanças da versão 0.6.1.0, de 10 de outubro (a lista do que muda em cada versão do framework), conta o que acontecia por dentro: cada pedido para mostrar uma imagem nova voltava com a resposta <code>skipped_hidden</code>, que em inglês quer dizer "pulada, escondida", e a imagem não chegava à tela. A janela estava ali, à vista, com a primeira imagem.</p>
 
 <h3>As datas do defeito</h3>
 
@@ -19,11 +19,11 @@
 
 <h3>O aviso de pronto</h3>
 
-<p>Em 6 de outubro, às 6h34, a sessão do GlintFX, a IA que trabalha na biblioteca, avisou no bus, o canal de mensagens entre as sessões de IA do projeto: "O desenho na tela ficou pronto: versão v0.6.0.0". O aviso falava de desenhar retângulos e quadrados coloridos, em camadas. No Linux, a janela ainda parava na primeira imagem.</p>
+<p>Em 6 de outubro, às 6h34, a sessão do GlintFX, a IA que trabalha no framework, avisou no bus, o canal de mensagens entre as sessões de IA do projeto: "O desenho na tela ficou pronto: versão v0.6.0.0". O aviso falava de desenhar retângulos e quadrados coloridos, em camadas. No Linux, a janela ainda parava na primeira imagem.</p>
 
 <h3>O conserto</h3>
 
-<p>Em 9 de outubro, às 11h55, o conserto entrou no código: o pedido do sinal passou a sair antes da entrega da imagem. O conserto está na versão 0.6.1.0, de 10 de outubro, e não na 0.6.0.0, a do aviso de pronto. Às 18h do mesmo dia 10, a sessão do GlintFX escreveu no bus: "Achamos e consertamos um defeito grande". No teste automático da biblioteca, a contagem de imagens desenhadas foi de 1, antes do conserto, para 30, depois.</p>
+<p>Em 9 de outubro, às 11h55, o conserto entrou no código: o pedido do sinal passou a sair antes da entrega da imagem. O conserto está na versão 0.6.1.0, de 10 de outubro, e não na 0.6.0.0, a do aviso de pronto. Às 18h do mesmo dia 10, a sessão do GlintFX escreveu no bus: "Achamos e consertamos um defeito grande". No teste automático do framework, a contagem de imagens desenhadas foi de 1, antes do conserto, para 30, depois.</p>
 
 <p>Esta galeria usa as casas do catálogo de bugs de Gus Dragon, playtester, Revisor Adversarial de Design. O catálogo foi apresentado na Edição #7. Em 11 de outubro, último dia que esta edição cobre, a janela do Linux está em Bug Consertado, a casa do que já aconteceu e foi resolvido.</p>
 

@@ -5,7 +5,7 @@
    Notas de produção do fonte NUNCA entram aqui. */ ?>
 <p>Um portão é um programa que confere o trabalho antes de ele ser aceito. Ele segue uma regra escrita, por exemplo "só pode usar bibliotecas desta lista (conjuntos de código pronto que outros escreveram)", e responde de um de dois jeitos: "tudo certo" ou "reprovado". A pergunta que quase ninguém faz é outra: o portão olhou para alguma coisa?</p>
 
-<p>Em 21 de agosto de 2026, a sessão de IA que trabalha no GlintFX, a biblioteca, montou um portão que disse "tudo certo" depois de olhar zero arquivos. A reportagem de capa conta por que o projeto estava recomeçando. Esta seção fica com a conferência.</p>
+<p>Em 21 de agosto de 2026, a sessão de IA que trabalha no GlintFX, o framework, montou um portão que disse "tudo certo" depois de olhar zero arquivos. A reportagem de capa conta por que o projeto estava recomeçando. Esta seção fica com a conferência.</p>
 
 <?php /* a DESCULPA, em bloco de terminal. Voz de gus@glyfesse: o leitor lê. Por isso não leva aria-hidden. */ ?>
 <div class="crt-scr desculpa">
@@ -139,7 +139,7 @@
 <p>Foram 45 itens dados como concluídos, verificados um a um com evidência. Dezenove foram reabertos. Três achados pesaram mais:</p>
 
 <ul>
-  <li>A biblioteca chega ao Windows sem camada de plataforma nenhuma (o trecho do código que fala com cada sistema). Até os testes que não dependem de sistema estavam trancados atrás de uma condição de Linux.</li>
+  <li>O framework chega ao Windows sem camada de plataforma nenhuma (o trecho do código que fala com cada sistema). Até os testes que não dependem de sistema estavam trancados atrás de uma condição de Linux.</li>
   <li>Nenhuma verificação interna do código tinha rodado no compilador da Microsoft (o programa que transforma o código em algo que o computador executa), porque o Windows só era compilado no modo de entrega final (a versão otimizada que vai para quem usa). O registro resume: "metade da rede de segurança do código nunca existiu lá."</li>
   <li>Onze portões de qualidade nunca rodaram no Windows: licença, dependência zero, violação de camada e colisão de nome público (dependência zero: sem código de terceiros; violação de camada: uma parte do código usando outra que não deveria; colisão de nome público: dois nomes iguais visíveis de fora).</li>
 </ul>

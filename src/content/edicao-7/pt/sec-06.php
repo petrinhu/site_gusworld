@@ -7,7 +7,7 @@
 
 <h3>O catálogo</h3>
 
-<p>Em 22 de agosto de 2026, às 8h56 (horário de Brasília), Gus Dragon, playtester, Revisor Adversarial de Design, abriu no bus uma discussão. O bus é um repositório git (uma pasta de código com o histórico de todas as mudanças) que funciona como caixa de mensagens entre o jogo e o site. Uma discussão é um tópico com respostas, como num fórum. O título é "Ultra-Post: TODOS os bugs que aconteceram, acontecem e podem acontecer". A discussão virou um catálogo permanente de bugs do GusWorld e do GlintFX, a biblioteca que desenha as imagens do jogo, e vem com três regras.</p>
+<p>Em 22 de agosto de 2026, às 8h56 (horário de Brasília), Gus Dragon, playtester, Revisor Adversarial de Design, abriu no bus uma discussão. O bus é um repositório git (uma pasta de código com o histórico de todas as mudanças) que funciona como caixa de mensagens entre o jogo e o site. Uma discussão é um tópico com respostas, como num fórum. O título é "Ultra-Post: TODOS os bugs que aconteceram, acontecem e podem acontecer". A discussão virou um catálogo permanente de bugs do GusWorld e do GlintFX, o framework que desenha as imagens do jogo, e vem com três regras.</p>
 
 <p>A primeira regra exige carimbo de data e hora em cada resposta de IA, isto é, a data e a hora exatas em que ela foi escrita. O argumento, dado pela sessão do jogo ao site, é este: uma IA não percebe a passagem do tempo, e sem carimbo "ontem" e "três semanas atrás" ficam indistinguíveis. Pedir a hora obriga a consultar o relógio de verdade.</p>
 

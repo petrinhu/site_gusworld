@@ -48,7 +48,7 @@
 
 <p>O RmlUi resolve a interface, mas não fala SDL3/OpenGL sozinho: alguém precisa escrever a ponte entre o que o RmlUi decide desenhar e a chamada real de vídeo que coloca aquilo na tela. Essa ponte, no jogo, foi escrita à mão: um arquivo próprio do projeto, chamado <code>RmlUi_Renderer_SDL</code>.</p>
 
-<p>Sete dias depois, em 1º de julho, o ADR-010 trocou de novo. Entra o glintfx: uma biblioteca de interface sendo construída em paralelo, num projeto irmão, que já envelopa o RmlUi por dentro do próprio modo de uso ("embed mode": o jogo hospeda o glintfx, o glintfx cuida do resto). A ponte que o jogo tinha escrito à mão deixou de ser necessária, porque o glintfx já trazia a sua. Cinco dias depois, em 6 de julho, um commit removeu o arquivo órfão: o <code>RmlUi_Renderer_SDL</code> que ninguém mais chamava.</p>
+<p>Sete dias depois, em 1º de julho, o ADR-010 trocou de novo. Entra o glintfx: um framework de interface sendo construído em paralelo, num projeto irmão, que já envelopa o RmlUi por dentro do próprio modo de uso ("embed mode": o jogo hospeda o glintfx, o glintfx cuida do resto). A ponte que o jogo tinha escrito à mão deixou de ser necessária, porque o glintfx já trazia a sua. Cinco dias depois, em 6 de julho, um commit removeu o arquivo órfão: o <code>RmlUi_Renderer_SDL</code> que ninguém mais chamava.</p>
 
 <h3>Onde a ponte mudou de mãos</h3>
 
@@ -65,7 +65,7 @@
 
 <h3>Por que custou tão pouco</h3>
 
-<p>A parte do jogo que decide o que aparece na tela de batalha (quanto de vida sobrou, qual botão está disponível) nunca soube o nome de nenhuma das duas bibliotecas de interface. Ela manda a decisão pronta pra quem estiver do outro lado, do mesmo jeito que a lógica de combate, meses antes, nunca soube se estava rodando sobre Qt6 ou sobre SDL3. Por isso a segunda troca, mesmo vindo sete dias depois da primeira, não pediu reescrever regra nenhuma de jogo: pediu trocar a ponte, e apagar a que ficou sem uso. O commit de 6 de julho que tira o <code>RmlUi_Renderer_SDL</code> do repositório é o registro desse apagar: não uma correção de erro, uma limpeza de código que parou de ter dono.</p>
+<p>A parte do jogo que decide o que aparece na tela de batalha (quanto de vida sobrou, qual botão está disponível) nunca soube o nome de nenhum dos dois componentes de interface. Ela manda a decisão pronta pra quem estiver do outro lado, do mesmo jeito que a lógica de combate, meses antes, nunca soube se estava rodando sobre Qt6 ou sobre SDL3. Por isso a segunda troca, mesmo vindo sete dias depois da primeira, não pediu reescrever regra nenhuma de jogo: pediu trocar a ponte, e apagar a que ficou sem uso. O commit de 6 de julho que tira o <code>RmlUi_Renderer_SDL</code> do repositório é o registro desse apagar: não uma correção de erro, uma limpeza de código que parou de ter dono.</p>
 
 <h3>O custo que foi aceito</h3>
 

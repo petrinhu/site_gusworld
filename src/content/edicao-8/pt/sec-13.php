@@ -1,6 +1,6 @@
 <?php
 /* Pôster central (#8), pt. Imagem desenhada por um programa de exemplo do GlintFX,
-   uma biblioteca escrita com agentes de IA, e capturada por um teste automático.
+   um framework escrito com agentes de IA, e capturada por um teste automático.
    Arquivo: public_html/assets/edicao-8/glintfx-primeira-imagem.png (640 x 480 px,
    paisagem). Textos: docs/content/edicao-8-copies-curtas.md, "## Seção 13, Pôster
    central", bloco "## pt-BR", aprovados pelo líder em 22/12/2026 (título, tarja e

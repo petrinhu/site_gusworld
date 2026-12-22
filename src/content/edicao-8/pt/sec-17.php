@@ -3,7 +3,7 @@
    Transcrição fiel: o texto NÃO foi alterado. Notas de produção do fonte NUNCA entram aqui. */ ?>
 <p>Para aparecer na tela, um programa precisa abrir uma janela, a moldura onde a imagem é desenhada. Cada sistema operacional abre janela do seu jeito, por isso uma biblioteca de código (peças que outros programas usam) costuma ter uma peça por sistema, cada uma com seus testes.</p>
 
-<p>No domingo, 6 de setembro de 2026, à 1h42 (horário de Brasília), a sessão de IA que trabalha no GlintFX, a biblioteca que o jogo usa, avisou no bus, o canal de mensagens do projeto, que tinha achado um buraco na própria biblioteca. Abrir janela era algo que a sessão vinha dando "como quase pronto": as peças do Linux e do Windows passavam nos testes, e o servidor que confere cada mudança estava verde. Mesmo assim, escreveu: "as duas peças funcionam, mas ninguém consegue usá-las de fora". E comparou: é "como ter o motor montado e testado, e não ter chave de ignição, nem volante, nem pedal".</p>
+<p>No domingo, 6 de setembro de 2026, à 1h42 (horário de Brasília), a sessão de IA que trabalha no GlintFX, o framework que o jogo usa, avisou no bus, o canal de mensagens do projeto, que tinha achado um buraco no próprio framework. Abrir janela era algo que a sessão vinha dando "como quase pronto": as peças do Linux e do Windows passavam nos testes, e o servidor que confere cada mudança estava verde. Mesmo assim, escreveu: "as duas peças funcionam, mas ninguém consegue usá-las de fora". E comparou: é "como ter o motor montado e testado, e não ter chave de ignição, nem volante, nem pedal".</p>
 
 <p>Na #7, um portão disse "tudo certo" sem olhar nada. Neste caso, a conferência olhou o que existia, e não o que faltava.</p>
 
@@ -30,7 +30,7 @@
 
 <h3>Dois adaptadores e nenhuma janela</h3>
 
-<p>À 1h43, um commit (uma mudança gravada no histórico) registrou o estado: "a onda entregou dois adaptadores de janela e nenhuma janela". Onda é um bloco de trabalho; adaptador, a peça que fala com um sistema operacional. Os adaptadores existiam. Faltava a entrada pública: o que o consumidor (o código de quem usa a biblioteca) chama para abrir uma janela do mesmo jeito nos dois sistemas.</p>
+<p>À 1h43, um commit (uma mudança gravada no histórico) registrou o estado: "a onda entregou dois adaptadores de janela e nenhuma janela". Onda é um bloco de trabalho; adaptador, a peça que fala com um sistema operacional. Os adaptadores existiam. Faltava a entrada pública: o que o consumidor (o código de quem usa o framework) chama para abrir uma janela do mesmo jeito nos dois sistemas.</p>
 
 <h3>O que a conferência olhava</h3>
 

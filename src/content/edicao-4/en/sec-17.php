@@ -48,7 +48,7 @@
 
 <p>RmlUi solves the interface, but it doesn't speak SDL3/OpenGL on its own: somebody has to write the bridge between what RmlUi decides to draw and the actual video call that puts it on screen. That bridge, in the game, was hand-written: a file of the project's own, called <code>RmlUi_Renderer_SDL</code>.</p>
 
-<p>Seven days later, on July 1st, ADR-010 switched again. In comes glintfx: an interface library being built in parallel, in a sibling project, which already wraps RmlUi inside its own way of being used ("embed mode": the game hosts glintfx, glintfx handles the rest). The bridge the game had hand-written stopped being needed, because glintfx already brought its own. Five days later, on July 6th, a commit removed the orphaned file: the <code>RmlUi_Renderer_SDL</code> nobody was calling anymore.</p>
+<p>Seven days later, on July 1st, ADR-010 switched again. In comes glintfx: an interface framework being built in parallel, in a sibling project, which already wraps RmlUi inside its own way of being used ("embed mode": the game hosts glintfx, glintfx handles the rest). The bridge the game had hand-written stopped being needed, because glintfx already brought its own. Five days later, on July 6th, a commit removed the orphaned file: the <code>RmlUi_Renderer_SDL</code> nobody was calling anymore.</p>
 
 <h3>Where the bridge changed hands</h3>
 
@@ -65,7 +65,7 @@
 
 <h3>Why it cost so little</h3>
 
-<p>The part of the game that decides what shows up on the battle screen, how much health is left, which button is available, never learned the name of either interface library. It hands the finished decision to whoever's on the other side, the same way the combat logic, months earlier, never knew whether it was running on Qt6 or SDL3. That's why the second swap, even landing seven days after the first, never asked for a single rule of the game to be rewritten: it asked for the bridge to be swapped, and the one left unused to be deleted. The July 6th commit that removes <code>RmlUi_Renderer_SDL</code> from the repository is the record of that deletion: not a bug fix, a piece of code cleaned up once it stopped having an owner.</p>
+<p>The part of the game that decides what shows up on the battle screen, how much health is left, which button is available, never learned the name of either interface component. It hands the finished decision to whoever's on the other side, the same way the combat logic, months earlier, never knew whether it was running on Qt6 or SDL3. That's why the second swap, even landing seven days after the first, never asked for a single rule of the game to be rewritten: it asked for the bridge to be swapped, and the one left unused to be deleted. The July 6th commit that removes <code>RmlUi_Renderer_SDL</code> from the repository is the record of that deletion: not a bug fix, a piece of code cleaned up once it stopped having an owner.</p>
 
 <h3>The cost that was accepted</h3>
 
