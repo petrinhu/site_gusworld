@@ -1,8 +1,6 @@
 # Edição #8 · Seção 16 · A Entrevista: perguntas do Gus ao Bento "Requiem" Chevalier
 
-> **Status: RASCUNHO v1, submeter ao líder (L-08).** Produzido em 2026-12-21. São 18 perguntas, e o arquivo
-> tem só o lado do Gus: nenhuma resposta do Bento foi escrita aqui. Só pt-BR; o EN se faz depois que o líder
-> aprovar este texto.
+> **Status: Aprovado pelo líder em 22/12/2026 (pt); EN tradução de agente, aprovada pelo líder em 22/12/2026.** Produzido em 2026-12-21. São 18 perguntas. As respostas do Bento estão em `docs/content/edicao-8-entrevista-bento-respostas.md`.
 >
 > **L-08:** toda fala e todo pensamento do Gus abaixo é rascunho e vai ao líder antes de qualquer uso. Nenhum
 > agente aprova fala do Gus.
@@ -150,9 +148,7 @@ gus@glyfesse:~/entrevista$ out of today's questions, was there one asmódico wou
 Lidas na árvore de trabalho da branch de trabalho do jogo em 21/12/2026, já com o alinhamento de canon que o
 líder decidiu nesse dia.
 
-- **Perfil de personalidade:** `docs/narrative/characters/bfp/bento-requiem.md`, voz (linhas 120-126) e
-  diretrizes para quem escreve as falas (136-142). O perfil é ferramenta de escrita: nenhum número, fator,
-  faceta ou rótulo dele aparece aqui ou na revista.
+- **Ficha de voz** (caminho fora do versionamento): voz e diretrizes para quem escreve as falas. Ferramenta de escrita: nenhum número, traço medido ou rótulo dele aparece aqui ou na revista.
 - **Ficha:** `docs/narrative/characters/bento-requiem.md`, Externo (15-23), Interno (27-34) e Não fazer (85-89).
 - **Ficha profunda:** `docs/narrative/deep/characters/bento-requiem.md`, voz (31), o olhar (49), a armadura e
   o escudo (53) e a linguagem (63).
@@ -162,7 +158,7 @@ líder decidiu nesse dia.
   `cena-08-comentarios-em-latim.md` (perguntas 2, 3 e 9).
 - **Gus:** `docs/narrative/characters/gus.md`:18 (a pausa), 106 (na entrevista a fala começa longa e encurta),
   127 (dentro do círculo de confiança do grupo ele é direto, sem a escada), 191 (sentimento só por metáfora
-  técnica) e 205 (a origem da pausa, usada no pensamento da pergunta 6).
+  técnica).
 - **Revista publicada:** `src/content/edicao-5/pt/sec-16.php`:143 e 145 (a Jaci e o Bento emburrado), base da
   pergunta 9 e do pensamento dela.
 - **Correções de canon do líder (21/12/2026):** conferidas no material privado da edição; nada foi copiado para
@@ -171,47 +167,22 @@ líder decidiu nesse dia.
 **Fato novo para a revista:** a busca em `src/content` não acha nem o nome Asmódico nem o lema dele. Se esta
 entrevista sair, é a primeira vez que os dois aparecem impressos.
 
-### O que ficou de fora de propósito (GATE-SPOILER)
+### Exclusões de spoiler
 
-Conferir por ponteiro; o conteúdo não se enumera num arquivo versionado. Nenhuma pergunta toca:
-
-- a ficha além do eixo de linguagem: Hero's Journey, as duas mini-quests e os conflitos com o resto do grupo
-  (38-71), e as memórias formativas (93-115);
-- a ficha profunda nos drives (33-45), na aparência além do que a ficha mostra (49-57), na rotina (69, 75), nas
-  relações (77-97) e nas seções 6 a 8;
-- `vozes-party.md`:25-38;
-- as cenas cômicas fora da 1, da 2 e da 8.
-
-### Perguntas com conferência extra no GATE-SPOILER
-
-Nenhuma nomeia o arco, mas estas são as que mais se aproximam de território fechado, porque quem responde
-conhece o canon inteiro:
-
-- **1, 13 e 14:** o lema do Asmódico tem origem contada na ficha (memórias formativas). A resposta defende o
-  lema sem contar de onde ele veio. Na 13, a palavra "pronto" pesa também noutro ponto da ficha (115).
-- **2:** é a Cena 8; se a entrevista acontece antes dela, o Bento não cede.
-- **7:** o gesto e o objeto têm história na ficha profunda (53, 55 e 75); a pergunta trata só de quando o gesto
-  acontece.
-- **9:** a Jaci só na discussão de linguagem, sem romance (`ROTEIRO-ENTREVISTAS.md`, regra 6) e sem a ficha
-  profunda (89).
-- **12:** a resposta tem de ser uma coisa pequena, nunca uma mudança de posição; o arco dele não se antecipa
-  (ficha 31 e 111).
-- **14 e 16:** a resposta fica no ofício e não sai dele (ficha 45; ficha profunda 37, 63 e 135).
-- **15:** a leitura que ele faz do Gus não narra a evolução da relação (ficha profunda 43 e 79).
-- **17:** vestir a armadura, não o que ele veste em cerimônia (ficha profunda 51).
+Exclusões e conferência extra de spoiler: fora do versionamento, com o líder.
 
 ### Mapa da escada (18 perguntas)
 
 | Fase | Perguntas | Nota |
 |---|:--:|---|
-| **A (Fachada)** | 1-3 | O eixo, os comentários em latim e a tabulação, encurtando |
-| **B (A quebra)** | 4 (`hã?`) | Depois da resposta mais cheia de oração subordinada, que é o que a voz dele promete |
-| **C (Descida)** | 5-7 | O "garoto", a pausa e o sinal do compilador |
-| **D (O meio)** | 8-12 | Feio contra bonito, a Jaci, o riso, o latim por dentro e a coisa nova |
-| **E (Volta ao sério)** | 13-14 | Quando uma coisa está pronta, e o silêncio que não diz o que é |
-| **F (Clímax)** | 15 | O olhar demorado, **sem nenhum erro de digitação** |
-| **G (Fuga)** | 16-17 | O latão e o tempo de vestir a armadura; a fala volta a crescer |
-| **H (Fecho)** | 18 | Aberta, e devolve ao Bento a recusa como resposta possível |
+| **Fase 1** | 1-3 | O eixo, os comentários em latim e a tabulação, encurtando |
+| **Fase 2** | 4 (`hã?`) | Depois da resposta mais cheia de oração subordinada, que é o que a voz dele promete |
+| **Fase 3** | 5-7 | O "garoto", a pausa e o sinal do compilador |
+| **Fase 4** | 8-12 | Feio contra bonito, a Jaci, o riso, o latim por dentro e a coisa nova |
+| **Fase 5** | 13-14 | Quando uma coisa está pronta, e o silêncio que não diz o que é |
+| **Fase 6** | 15 | O olhar demorado, **sem nenhum erro de digitação** |
+| **Fase 7** | 16-17 | O latão e o tempo de vestir a armadura; a fala volta a crescer |
+| **Fase 8** | 18 | Aberta, e devolve ao Bento a recusa como resposta possível |
 
 ### Erros de digitação (só da mão)
 
@@ -235,14 +206,12 @@ repetir.
 ### Fato e inferência
 
 As leituras internas do Gus sobre o Bento (a pausa medida, o olhar que lê, o pensar em C-Arcane) são inferência
-deste rascunho a partir da ficha profunda (49) e do perfil (122-126). Nenhuma vira canon antes de o líder aprovar.
+deste rascunho a partir da ficha profunda (49) e da ficha de voz (caminho fora do versionamento). Nenhuma vira canon antes de o líder aprovar.
 
 ### Pendências
 
-- **GATE-CONTEUDO:** toda fala e todo pensamento do Gus (L-08), em especial o pensamento da pergunta 6, que conta
-  por que o Gus pausa (`gus.md`:205).
-- **GATE-SPOILER:** obrigatório, com conferência extra nas perguntas listadas acima.
+- **GATE-CONTEUDO:** toda fala e todo pensamento do Gus, peça a peça.
 - **Antes de despachar ao agente do Bento:** extrair só o bloco pt-BR (da cerca de abertura à de fechamento),
   tirar os pensamentos com `grep -vE '^(//|/\*)'` e confirmar 0 em `grep -cE '^(//|/\*)'` e em `grep -c '\*/'`
   sobre esse extrato. O agente do Bento não recebe o cabeçalho nem estas notas.
-- **EN:** depois da aprovação do pt-BR.
+
