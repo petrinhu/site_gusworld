@@ -1,6 +1,5 @@
-<?php /* RASCUNHO, pendente do líder (GATE-COPY, GATE-RENDER). Brinquedo da Galeria: D14, PQ2 e PQ3 (BRIEFS-EDICAO-8 §4.12).
-   Janela de 30 quadros em CSS puro, sem JS. Legenda: docs/content/edicao-8-copies-curtas.md, bloco "Brinquedo, legenda" (EN, tradução de agente).
-   Rótulo do interruptor: marcador, escrito por outro agente. Ainda não ligado às páginas da #8 (M1 liga). */ ?>
+<?php /* Approved by the leader (PAUTA-EDICAO-8.md, D14 and PQ2/PQ3; switch label on 2026-12-22). Galeria toy, linked from sec-06.php. (BRIEFS-EDICAO-8 §4.12.)
+   30-frame window in pure CSS, no JS. Caption: docs/content/edicao-8-copies-curtas.md, block "Brinquedo, legenda" (EN, agent translation). */ ?>
 <figure class="ed8-janela30">
   <input type="checkbox" id="ed8-j30-interruptor" class="ed8-janela30-chk" autocomplete="off" aria-describedby="ed8-j30-legenda">
   <label for="ed8-j30-interruptor" class="ed8-janela30-rotulo">Switch: show only the first image</label>

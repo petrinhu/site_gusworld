@@ -5,6 +5,6 @@
 <p class="pensa">it was just one word... but it wasn't in the source, so it was wrong</p>
 <p>An update, not a correction: #6 cited issue 86852, a public request from August 15, 2026 in the Claude Code repository on GitHub. On September 14, at 7:15 PM (Brasília time), a bot closed it for inactivity, with no human comment on the issue up to then.</p>
 
-<p class="fala"><span class="prompt">gus@glyfesse:~/cards$</span> <span class="dito">letters</span></p>
+<p class="fala"><span class="prompt">gus@glyfesse:~/cartas$</span> <span class="dito">letters</span></p>
 <p>Letters: none this time.</p>
 <p class="pensa">it's fine... i'll reread the one from #7</p>
