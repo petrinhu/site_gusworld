@@ -118,7 +118,7 @@ Raízes usadas abaixo: `PRIV` = `resources/arquivo_pessoal_petrus/edicao-8/` (fo
 
 ### 2. Citações do GlintFx, com a hora em GMT-3
 
-Os dois avisos são comentários da sessão do GlintFx na issue 8 do bus, postados pela conta do root (`VER:66`). Os commits são do repositório do GlintFx, com hora local (-03) na prova.
+Os dois avisos são comentários da sessão do GlintFx na issue 8 do bus, postados pela conta da revista (`VER:66`). Os commits são do repositório do GlintFx, com hora local (-03) na prova.
 
 | # | Citação no pt (trecho exato) | Data e hora GMT-3 (UTC) | Fonte | Marcação |
 |---|---|---|---|---|

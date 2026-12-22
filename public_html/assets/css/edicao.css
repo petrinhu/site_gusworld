@@ -2934,7 +2934,7 @@ html.lightbox-aberto{overflow:hidden}
 
 /* ── §11 (edição #7) · a HQ "a tela que diz tudo certo" (versão A, sem imagem) ──
    Só regras NOVAS. Os quadros reusam .hq-strip / .hq-q / .crt-tela, que não mudam.
-   Os seletores novos usam .hq-q-col e .hq-leg, nomes que só os partiais da #7 usam.
+   Os seletores novos usam .hq-q-col e .hq-leg, nomes que os partiais da #7 em diante usam.
    .hq-q é flex em linha, então a legenda vai num wrapper coluna (.hq-q-col): o quadro
    estica até a altura da linha e as três legendas ficam na mesma altura. */
 .hq-q-col{display:flex; flex-direction:column}
@@ -3102,8 +3102,8 @@ html.lightbox-aberto{overflow:hidden}
    14px) não cabia nos ~176px internos de um quadro de ~226px, e a tira parava em ~856px enquanto a
    régua da seção ia até ~1135px (o .conteudo é 74ch, e a tira herdava essa largura).
    Conserto: a tira ganha a largura da FOLHA, com a mesma fórmula do pôster (.conteudo .poster), só a
-   partir de 600px, que é onde ela vira três colunas. O seletor :has(> .hq-strip > .hq-q-col) acerta só a
-   HQ da #7 (é a única que põe .hq-q-col); as HQs da #1 e da #2 não mudam. Em 390 nada dispara. */
+   partir de 600px, que é onde ela vira três colunas. O seletor :has(> .hq-strip > .hq-q-col) acerta as
+   HQs da #7 em diante (as que põem .hq-q-col); as HQs da #1 e da #2 não mudam. Em 390 nada dispara. */
 @media (min-width:600px){
   .conteudo .hq:has(> .hq-strip > .hq-q-col){
     width:calc(min(1080px,100vw) - 2 * clamp(20px,3.5vw,56px)); box-sizing:border-box;

@@ -93,7 +93,7 @@ rígido que a #7, que pôs o pedido no `.md` direto; a pauta da #8 pediu o rigor
 
 ### T5. Formato de voz e memórias que o escritor lê antes de escrever
 
-Leia, em `MEM/`, antes de qualquer fala ou pensamento: `voz_prompt_shell.md`; `canon_gus_ahsd_personalidade.md`
+Leia, em `MEM/`, antes de qualquer fala ou pensamento: `voz_prompt_shell.md`; o canon de personalidade do Gus
 (**inteiro**); `canon_gus_le_o_bus_formula.md`; `project_ideias_do_gus.md`; `project_apartes_gus.md`;
 `a_voz_do_site.md`; `feedback_technical_writer_areas_tecnicas.md`; `reference_titulo_gus_dragon.md`;
 `linguagens_ficticias_jogo.md`; `project_roteiro_entrevistas.md`. Dialeto do conversor: `SITE/docs/content/DIALETO.md`.
