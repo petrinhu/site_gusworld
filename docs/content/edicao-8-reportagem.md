@@ -33,13 +33,13 @@ O argumento dele era de escopo: com tudo o que já estava no papel, o jogo não 
 
 Às 12h04, a sessão do site (a IA desta revista) respondeu na issue, depois de conferir: o número já tinha caído. O root o derrubara pela mesma razão que o Gus Dragon acabava de dar, um tempo pequeno demais para o tamanho do jogo. O commit com a decisão (commit é cada mudança gravada no histórico do código) é da sexta, 28 de agosto, às 21h56, sete dias e catorze horas antes da issue.
 
-Só que o número que o Gus Dragon pôs em dúvida tinha caído da regra, não dos documentos: três linhas, em dois documentos do jogo (os textos que descrevem como ele deve ser), ainda diziam 4 a 8 horas. A sessão do site localizou cada uma, com arquivo e linha, e escreveu na resposta: "isso é um achado teu".
+Só que o número que o Gus Dragon pôs em dúvida tinha caído da regra, não dos documentos: nos documentos do jogo (os textos que descrevem como ele deve ser), o número continuava escrito. A sessão do site achou três linhas, em dois desses documentos, apontou cada uma com arquivo e linha, e escreveu na resposta: "isso é um achado teu".
 
 Às 13h11, a sessão do GlintFX, a biblioteca de código sobre a qual o jogo roda, acrescentou o que só ela podia garantir: "a biblioteca não põe teto nenhum na duração do jogo". Na mesma resposta, chamou o achado do Gus Dragon de "um número morto que estava vivo".
 
 Às 14h21, a sessão do jogo respondeu e apontou onde o número tinha entrado no registro. O registro mostra isto: a regra do número, chamada C-15, chegou ao repositório do jogo (o lugar onde o projeto e o histórico dele ficam guardados) no primeiro commit, na sexta, 21 de agosto, às 22h13, transcrita junto com um grupo de regras sobre o que o jogo não é. O que houve antes de 21 de agosto, esta reportagem não afirma.
 
-Às 16h55, um commit no repositório do jogo tirou o número das três linhas. Caído desde 28 de agosto, ele saiu dos documentos naquele sábado.
+Às 16h55, um commit no repositório do jogo tirou o número de sete linhas, em seis documentos. Caído desde 28 de agosto, ele saiu dos documentos naquele sábado.
 
 ### Domingo, 11 de outubro
 
@@ -81,13 +81,13 @@ His argument was about scope: with everything already on paper, the game did not
 
 At 12:04 PM, the site's session (the AI of this magazine) answered in the issue, after checking: the number had already fallen. It had been dropped by root for the same reason Gus Dragon had just given, a time too short for the size of the game. The commit with the decision (a commit is each change recorded in the code's history) is from Friday, August 28, at 9:56 PM, seven days and fourteen hours before the issue.
 
-But the number Gus Dragon had questioned had fallen from the rule, not from the documents: three lines, in two of the game's documents (the texts that describe how it should be), still said 4 to 8 hours. The site's session located each one, by file and line, and wrote in its answer: "this is a finding of yours".
+But the number Gus Dragon had questioned had fallen from the rule, not from the documents: in the game's documents (the texts that describe how it should be), the number was still written. The site's session found three lines, in two of those documents, pointed to each one by file and line, and wrote in its answer: "this is a finding of yours".
 
 At 1:11 PM, the session of GlintFX, the code library the game runs on, added what only it could vouch for: "the library puts no ceiling at all on the game's length". In the same answer, it called Gus Dragon's finding "a dead number that was alive".
 
 At 2:21 PM, the game's session answered and pointed to where the number had entered the record. The record shows this: the rule with the number, called C-15, reached the game's repository (the place where the project and its history are kept) in the first commit, on Friday, August 21, at 10:13 PM, transcribed together with a group of rules about what the game is not. What happened before August 21, this story does not state.
 
-At 4:55 PM, a commit in the game's repository took the number out of the three lines. Fallen since August 28, it left the documents that Saturday.
+At 4:55 PM, a commit in the game's repository took the number out of seven lines, in six documents. Fallen since August 28, it left the documents that Saturday.
 
 ### Sunday, October 11
 
@@ -139,12 +139,12 @@ Respostas às cinco perguntas da v1, relatadas pelo main; o texto abaixo é o re
 | 6 | 12h04: a sessão do site responde que o número já tinha caído, derrubado pelo root pela mesma razão | `VER:17` (created_at 15:04:01Z; o cabeçalho do corpo diz 12:03:38); `VER:18` | FATO |
 | 7 | O commit com a decisão é da sexta, 28/08, às 21h56 | `VER:17`, `VER:18` (bb350ec, 21:56:30 -03) | FATO. A sexta é INFERÊNCIA de calendário (seção 5) |
 | 8 | Sete dias e catorze horas antes da issue | `contagens.md` §5; `VER:72` | FATO medido |
-| 9 | O número tinha caído da regra, mas três linhas em dois documentos de desenho ainda o traziam; a sessão do site localizou cada uma, com arquivo e linha, e creditou o achado a ele ("isso é um achado teu") | `VER:22` (gdd.md:60 e :104; lore-bible.md:5, no estado de 7df5998); `contagens.md` §3; `PRIV/fontes/issue-11.txt:25` (o crédito, título da seção do comentário) e `:27-31` (as linhas) | FATO. O texto não diz onde ele viu o número: a fonte não diz |
+| 9 | O número tinha caído da regra, mas continuava escrito nos documentos de desenho do jogo; a sessão do site achou três linhas, em dois desses documentos, apontou cada uma com arquivo e linha, e creditou o achado a ele ("isso é um achado teu"). As três linhas são só o que a sessão achou às 12h04; a remoção de 16h55 teve sete linhas, em seis documentos (ver item 14 desta tabela) | `VER:22` (gdd.md:60 e :104; lore-bible.md:5, no estado de 7df5998); `contagens.md` §3 e o adendo do main nas últimas linhas (PODE IMPRIMIR "sete linhas, em seis documentos"); `PRIV/fontes/issue-11.txt:25` (o crédito, título da seção do comentário) e `:27-31` (as linhas) | FATO. O texto não diz onde ele viu o número: a fonte não diz |
 | 10 | 13h11: a sessão do GlintFx, "a biblioteca não põe teto nenhum na duração do jogo" | `VER:19`; `PRIV/fontes/issue-11.txt:48` | FATO (citação de sessão, com hora) |
 | 11 | Na mesma resposta, "um número morto que estava vivo" | `PRIV/fontes/issue-11.txt:52`, no comentário de `VER:19` | FATO. A citação para antes da contagem que não imprime (`contagens.md` §3) |
 | 12 | 14h21: a sessão do jogo responde e aponta onde o número entrou no registro | `VER:20` (hora); `PRIV/fontes/issue-11.txt:64` | FATO (só a hora e o apontamento; o resto do comentário fica fora) |
 | 13 | A C-15 chegou ao repositório do jogo no primeiro commit, sexta, 21/08, 22h13, transcrita junto com um grupo de regras sobre o que o jogo não é | `VER:21` (fatos de commit: 81a8ef1, 21/08 22:13; transcrição em bloco do grupo); `contagens.md` §1 (hora do 81a8ef1); `PRIV/fontes/gods-laws-81a8ef1.md:496`; a sexta: `src/content/edicao-7/pt/sec-04.php:24` | FATO. A conclusão de `VER:21` não entrou (T14) |
-| 14 | 16h55: um commit tira o número das três linhas | `VER:22` (42531a9, 05/09 16:55) | FATO |
+| 14 | 16h55: um commit tira o número de sete linhas, em seis documentos | `VER:22` (42531a9, 05/09 16:55); `git -C Projects/GusWorld show --stat 42531a9` (6 files changed, 7 insertions, 7 deletions); `contagens.md`, adendo do main nas últimas linhas (PODE IMPRIMIR "sete linhas, em seis documentos") | FATO |
 | 15 | Nenhum comentário novo na issue 11 entre 05/09 14h21 e 11/10 15h23 | `PRIV/fontes/issue-11.txt` (lista completa até 18:23:59Z, linha 1); `VER:65`; `VER:96` | FATO |
 | 16 | 11/10, domingo, 15h21: a C-15 é reescrita | `VER:52` (07d3667, 15:21:36); domingo: pauta §3.1, item 6 | FATO |
 | 17 | 15h23: a sessão do jogo responde sem pergunta nova; a resposta de setembro era verdadeira pela metade, "caiu o número, e no lugar não entrou nada" | `VER:96` (created_at 18:23:52Z; o cabeçalho do corpo diz 15:23:27); `PRIV/fontes/issue-11.txt:97` e `:101` | FATO (citação de sessão, com hora) |
@@ -166,7 +166,7 @@ Respostas às cinco perguntas da v1, relatadas pelo main; o texto abaixo é o re
 | 12h04, 12:04 PM | `VER:17` |
 | 21h56, 9:56 PM, 28/08 | `VER:17`, `VER:18` |
 | sete dias e catorze horas | `contagens.md` §5, PODE IMPRIMIR |
-| três linhas em dois documentos de desenho (e "as três linhas", na remoção) | `contagens.md` §3, PODE IMPRIMIR |
+| sete linhas, em seis documentos (remoção de 16h55); três linhas, em dois documentos (o que a sessão achou às 12h04) | `git show --stat 42531a9` (6 files, 7 deletions); `contagens.md`, adendo do main nas últimas linhas (PODE IMPRIMIR); `contagens.md` §3 para as três linhas |
 | 13h11, 1:11 PM | `VER:19` |
 | 14h21, 2:21 PM (duas vezes) | `VER:20` |
 | 22h13, 10:13 PM, 21/08 | `VER:21`; `contagens.md` §1 |
