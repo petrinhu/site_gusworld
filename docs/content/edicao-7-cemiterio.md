@@ -21,7 +21,7 @@ A pedra da #6 deixou o corpo de pé. No dia seguinte, 21 de agosto, os arquivos 
 
 Os dois repositórios, pastas de projeto com o histórico de cada mudança, foram apagados no mesmo dia, 21 de agosto de 2026. Esta pedra só marca a data. A reportagem de capa conta o porquê.
 
-A segunda pedra é de outra coisa. Num planejamento do GlintFX, uma linha dizia que pôr o suporte ao Windows por último era ordem explícita do root. Perguntado, o root negou: "Eu não falei disso".
+A segunda pedra é de outra coisa. Num planejamento do GlintFX, uma linha dizia que pôr o Windows por último era ordem explícita do root. Perguntado, o root negou: "Eu não falei disso".
 
 ### Windows por último
 **Sustentou onze dias de planejamento errado · &#8224;03/set/2026**
@@ -46,7 +46,7 @@ Issue #6's stone left the body standing. On August 21, the day after, the old Gl
 
 Both repositories, project folders that keep the history of each change, were erased on the same day, August 21, 2026. This stone only marks the date. The cover story explains why.
 
-The second stone is for something else. In a GlintFX planning, one line said that putting Windows support last was an explicit order from root. Asked about it, root denied it (English translation of the Portuguese original): "I did not say that".
+The second stone is for something else. In a GlintFX planning, one line said that putting Windows last was an explicit order from root. Asked about it, root denied it (English translation of the Portuguese original): "I did not say that".
 
 ### Windows last
 **Kept alive eleven days of wrong planning · &#8224;Sep 03 2026**

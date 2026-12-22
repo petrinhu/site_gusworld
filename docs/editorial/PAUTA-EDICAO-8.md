@@ -706,3 +706,11 @@ A terceira linha faz o Firefox usar só fontes do sistema, que já estão na má
 - Respostas 1 a 6, 7 a 12 e 13 a 18: "Aprovar as 6 (Recomendada)", nos três blocos.
 - Fatos novos do Bento: "Revista + propor ao jogo (Recomendada)". Os fatos saem na revista, vão à sessão do jogo como sugestão de canon e o tamanho fica como está.
 - Conferência do main: a resposta 18 lê o "deixa pra lá" da pergunta 17 como uma recusa do próprio Gus. Isso casa com o pensamento escondido do Gus na 17, que o agente não viu. A resposta fica.
+
+### Decisões do líder, 22/12/2026 ~10:10 (rodapé, C-15 e spoiler da entrevista)
+- Rodapé de IA: "Aprovar (Recomendada)". A proposta está em PRIV/rodape-proposta.md e entra no ar junto com a #8.
+- C-15 na Reportagem: "Manter o C-15 (Recomendada)".
+- O nome Asmódico na entrevista: "Liberar o nome (Recomendada)".
+- Os cortes nas respostas 12, 14, 16 e 17: o líder marcou os quatro.
+- O pensamento do Gus na pergunta 6: "Trocar (Recomendada)", pelo texto "/* eu também paro antes de responder, um segundo. a dele é mais comprida. eu medi. não vou dizer quanto */".
+- M1: o terminal usa crt-v7 (decisão do agente, conferida pelo main).

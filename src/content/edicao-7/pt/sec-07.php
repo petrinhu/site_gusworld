@@ -17,7 +17,7 @@
 
 <p>Os dois repositórios, pastas de projeto com o histórico de cada mudança, foram apagados no mesmo dia, 21 de agosto de 2026. Esta pedra só marca a data. A reportagem de capa conta o porquê.</p>
 
-<p>A segunda pedra é de outra coisa. Num planejamento do GlintFX, uma linha dizia que pôr o suporte ao Windows por último era ordem explícita do root. Perguntado, o root negou: "Eu não falei disso".</p>
+<p>A segunda pedra é de outra coisa. Num planejamento do GlintFX, uma linha dizia que pôr o Windows por último era ordem explícita do root. Perguntado, o root negou: "Eu não falei disso".</p>
 
 <figure class="lapide">
   <div class="lapide-pedra">

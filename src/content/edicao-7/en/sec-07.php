@@ -17,7 +17,7 @@
 
 <p>Both repositories, project folders that keep the history of each change, were erased on the same day, August 21, 2026. This stone only marks the date. The cover story explains why.</p>
 
-<p>The second stone is for something else. In a GlintFX planning, one line said that putting Windows support last was an explicit order from root. Asked about it, root denied it (English translation of the Portuguese original): "I did not say that".</p>
+<p>The second stone is for something else. In a GlintFX planning, one line said that putting Windows last was an explicit order from root. Asked about it, root denied it (English translation of the Portuguese original): "I did not say that".</p>
 
 <figure class="lapide">
   <div class="lapide-pedra">
