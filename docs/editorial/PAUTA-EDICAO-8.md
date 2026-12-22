@@ -766,3 +766,7 @@ A terceira linha faz o Firefox usar só fontes do sistema, que já estão na má
 
 ### Ordem do líder, 22/12/2026 11:31 (GATE-GO)
 - Verbatim: "autorizo push/merge/tag/deploy". A ordem de serviço segue a §1.5 do PIPELINE-EDICAO: render final, prova final, virada da ficha com o uptime, deploy e, depois do deploy, o post do X, que vai ao líder para aprovar e que só ele posta.
+
+### Decisões do líder, 22/12/2026 ~12:00 (lançamento)
+- Post do X: "A, sem o nome (Recomendada)". Link EN: "/pt/?ed=8 (Recomendada)". Quem posta é o líder.
+- Login do Gus Dragon no LANCAMENTO-EDICAO-5.md: "Tirar e reescrever o histórico (Recomendada)".
