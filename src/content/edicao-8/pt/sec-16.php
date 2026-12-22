@@ -1,4 +1,4 @@
-<?php /* Entrevista do Bento (#8), pt, a partir de docs/content/edicao-8-entrevista-bento-perguntas.md e -respostas.md (
+<?php /* GERADO por scripts/gerar-secoes.php a partir de docs/content/edicao-8-entrevista-bento-perguntas.md, edicao-8-entrevista-bento-respostas.md. Não edite à mão: corrija a fonte e gere de novo. */ ?>
 <div class="entrev">
 
   <div class="troca">
@@ -34,7 +34,7 @@
 
   <div class="troca">
     <p class="fala"><span class="prompt">gus@glyfesse:~/entrevista$</span> <span class="dito">você sempre para um tempão antes de responder. é pra pensar, ou é pra quem perguntou ficar esperando?</span></p>
-    <p class="pensa longo">eu também paro antes de responder, um segundo, pra ver se a resposta vai assustar quem ouve. a dele é mais comprida. eu medi. não vou dizer quanto</p>
+    <p class="pensa longo">eu também paro antes de responder, um segundo. a dele é mais comprida. eu medi. não vou dizer quanto</p>
     <p class="fala"><span class="prompt">bento@glyfesse:~/entrevista$</span> <span class="dito">Nem uma coisa nem outra. A pausa é para a resposta chegar inteira: frase que sai antes de estar montada sai torta, e frase torta, depois de dita, não se desdiz. Quanto a quem perguntou, ninguém espera à toa. Se a pergunta merecia resposta, merecia também a espera</span></p>
   </div>
 
@@ -72,7 +72,7 @@
   <div class="troca">
     <p class="fala"><span class="prompt">gus@glyfesse:~/entrevista$</span> <span class="dito">tem alguma coisa nova, nova mesmmo, que você gosta sem precisar de um motivo antigo pra gostar?</span></p>
     <p class="pensa longo">se ele disser nenhuma, eu acredito. se ele demorar pra dizer nenhuma, eu não acredito</p>
-    <p class="fala"><span class="prompt">bento@glyfesse:~/entrevista$</span> <span class="dito">Procurei enquanto você perguntava, e todas as que encontrei traziam um motivo antigo escondido dentro, às vezes tão bem escondido que nem eu sabia que estava lá. Então a resposta honesta é não. E sei que a tua pergunta foi feita justamente para que eu não tivesse onde me esconder</span></p>
+    <p class="fala"><span class="prompt">bento@glyfesse:~/entrevista$</span> <span class="dito">Procurei enquanto você perguntava, e todas as que encontrei traziam um motivo antigo escondido dentro. Então a resposta honesta é não. E sei que a tua pergunta foi feita justamente para que eu não tivesse onde me esconder</span></p>
   </div>
 
   <div class="troca">
@@ -84,7 +84,7 @@
   <div class="troca">
     <p class="fala"><span class="prompt">gus@glyfesse:~/entrevista$</span> <span class="dito">e quando um conjuro asmódico para em silêncio, como você sabe se ele recusou ou se só emperrou?</span></p>
     <p class="pensa longo">em c-arcane, travar e recusar dão mensagens diferentes. no asmódico os dois chegam como o mesmo silêncio... eu não sei ler esse silêncio, e ele sabe</p>
-    <p class="fala"><span class="prompt">bento@glyfesse:~/entrevista$</span> <span class="dito">Pelo lugar onde parou. Uma recusa para no dente exato da instrução errada: você volta um dente, corrige o que estava escrito, e ela gira. Um emperro para onde quer, e não há o que corrigir no que foi escrito, porque o erro não está na instrução, está no metal. Quem confunde os dois passa a noite reescrevendo um conjuro que estava certo</span></p>
+    <p class="fala"><span class="prompt">bento@glyfesse:~/entrevista$</span> <span class="dito">Pelo lugar onde parou. Uma recusa para no dente exato da instrução errada: você volta um dente, corrige o que estava escrito, e ela gira. Um emperro para onde quer, e não há o que corrigir no que foi escrito. Quem confunde os dois passa a noite reescrevendo um conjuro que estava certo</span></p>
   </div>
 
   <div class="troca">
@@ -96,13 +96,13 @@
   <div class="troca">
     <p class="fala"><span class="prompt">gus@glyfesse:~/entrevista$</span> <span class="dito">mudando de assnuto: o latão da sua armadura pesa quase o dobro do titânio e, pelo mesmo peso, aguenta bem menos. por que ele tá lá?</span></p>
     <p class="pensa">densidade eu sei calcular. o resto dessa conversa, não</p>
-    <p class="fala"><span class="prompt">bento@glyfesse:~/entrevista$</span> <span class="dito">Teus números estão certos, garoto, e eu não discuto com números certos. O titânio está lá para aguentar. O latão não está lá para aguentar nada, e é por isso que a tua conta não o encontra. No dia em que eu reclamar do peso, eu te explico por que ele está lá</span></p>
+    <p class="fala"><span class="prompt">bento@glyfesse:~/entrevista$</span> <span class="dito">Teus números estão certos, garoto, e eu não discuto com números certos. O titânio está lá para aguentar. O latão tem outro motivo, e é por isso que a tua conta não o encontra. No dia em que eu reclamar do peso, eu te explico por que ele está lá</span></p>
   </div>
 
   <div class="troca">
     <p class="fala"><span class="prompt">gus@glyfesse:~/entrevista$</span> <span class="dito">...deixa pra la. quanto tempo você leva pra vestir a armadura inteira?</span></p>
     <p class="pensa">essa é só sobre armadura. juro que é só sobre armadura</p>
-    <p class="fala"><span class="prompt">bento@glyfesse:~/entrevista$</span> <span class="dito">Dezoito minutos, sozinho, peça por peça, sempre na mesma ordem, de baixo para cima. Vinte e seis, se o Cauã estiver por perto e resolver ajudar. Quem veste fora de ordem termina com a armadura inteira no corpo e uma fivela, por dentro, que já não se alcança</span></p>
+    <p class="fala"><span class="prompt">bento@glyfesse:~/entrevista$</span> <span class="dito">Dezoito minutos, sozinho, peça por peça, sempre na mesma ordem, de baixo para cima. Vinte e seis, se o Cauã estiver por perto e resolver ajudar. Quem veste fora de ordem termina com a armadura inteira no corpo e precisa começar de novo</span></p>
   </div>
 
   <div class="troca">

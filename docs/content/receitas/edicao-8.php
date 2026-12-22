@@ -7,8 +7,7 @@ declare(strict_types=1);
  * Editorial (3, sem fonte ainda), Galeria (6, com o brinquedo janela-30-quadros.php), Errata + Cartas (9, papel pautado),
  * Classificados (10), HQ (11, ja existente), Proximos (12), Poster (13), Brinde (14), Cupom (15),
  * Programacao (17), Bus (18), Expediente (19) e Cemiterio (7): o dialeto nao converte enfase inline nem a entidade &#8224;.
- * Entrevista (16) fica fora desta receita: o conversor exige os dois idiomas por parte e o bloco EN ainda nao existe.
- * Entra aqui quando o bloco "## EN" existir (sec-16 en hoje e so o marcador ENTREVISTA-BENTO-PENDENTE).
+ * Entrevista (16): entra nesta receita com os dois idiomas por parte (blocos "## pt-BR" e "## EN" das perguntas e das respostas do Bento).
  */
 
 return [
@@ -26,5 +25,15 @@ return [
             'pt' => ['fonte' => 'edicao-8-copies-curtas.md', 'inicio' => '## pt-BR', 'ocorrencia' => 5],
             'en' => ['fonte' => 'edicao-8-copies-curtas.md', 'inicio' => '## EN', 'ocorrencia' => 5],
         ]]],
+        16 => ['tipo' => 'entrevista', 'partes' => [
+            [
+                'pt' => ['fonte' => 'edicao-8-entrevista-bento-perguntas.md', 'inicio' => '## pt-BR'],
+                'en' => ['fonte' => 'edicao-8-entrevista-bento-perguntas.md', 'inicio' => '## EN'],
+            ],
+            [
+                'pt' => ['fonte' => 'edicao-8-entrevista-bento-respostas.md', 'inicio' => '## pt-BR'],
+                'en' => ['fonte' => 'edicao-8-entrevista-bento-respostas.md', 'inicio' => '## EN'],
+            ],
+        ]],
     ],
 ];

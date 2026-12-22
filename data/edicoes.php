@@ -355,11 +355,13 @@ return [
         'titulo_en'      => 'Done Is Not Done',
         'dek_pt'         => '',
         'dek_en'         => '',
-        'frame'          => null,
-        'frame_alt_pt'   => null,
-        'frame_alt_en'   => null,
-        'og_image'       => null,
-        'capa_en'        => null,
+        'frame'          => '/assets/edicao-8/capa-pronto.jpg',
+        'frame_alt_pt'   => 'Fichas de papel pautado e formulários com caixas vazias, uma delas circulada à mão em rosa; '
+                          . 'à direita, a tela de um monitor antigo com um visto ciano.',
+        'frame_alt_en'   => 'Sheets of ruled paper and forms with empty boxes, one box circled by hand in pink; '
+                          . 'on the right, the screen of an old monitor with a cyan check mark.',
+        'og_image'       => '/assets/edicao-8/og-edicao-8.jpg',
+        'capa_en'        => '/assets/edicao-8/og-edicao-8-en.jpg',
         'na_linha_tempo' => true, // era visual: entrará no scrubber quando publicar
     ],
 

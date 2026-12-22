@@ -714,3 +714,9 @@ A terceira linha faz o Firefox usar só fontes do sistema, que já estão na má
 - Os cortes nas respostas 12, 14, 16 e 17: o líder marcou os quatro.
 - O pensamento do Gus na pergunta 6: "Trocar (Recomendada)", pelo texto "/* eu também paro antes de responder, um segundo. a dele é mais comprida. eu medi. não vou dizer quanto */".
 - M1: o terminal usa crt-v7 (decisão do agente, conferida pelo main).
+
+### Decisões do líder, 22/12/2026 ~10:40 (capa, card e tradução da entrevista)
+- Capa: "Original com assinatura (Recomendada)". O frame público é o JPG original, idêntico byte a byte, com sha256 cca19f60... e o manifesto C2PA válido.
+- Voz do card: "Ainda não chama de pronto (Recomendada)". Em pt: "// por Gus, que ainda não chama nada disso de pronto". Em en: "// by Gus, who still doesn't call any of this done".
+- "garoto" no inglês: "lad (Recomendada)".
+- As outras sete escolhas da tradução da entrevista: "Aprovar as sete (Recomendada)". Com isso, a entrevista em inglês está aprovada.
