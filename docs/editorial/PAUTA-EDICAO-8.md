@@ -756,3 +756,7 @@ A terceira linha faz o Firefox usar só fontes do sistema, que já estão na má
 
 ### Decisões do líder, 22/12/2026 ~11:00 (M7)
 - Método e resultado do M7: "Ratificar (Recomendada)". A conferência se repete depois do conserto do pôster e da HQ (bloco ED8 QA-RENDER).
+
+### Resultado do M7, segunda rodada (22/12/2026, 11:09, GMT-3, rodado pelo Caetano)
+
+**Veredito: PASSA.** Com o CSS do HEAD 6f16caf, que já inclui o bloco ED8 QA-RENDER, os 8 pares da #6 e da #7 saíram com hash igual, e o par #5 en 1280 também. Nos outros três pares da #5, as únicas diferenças são faixas de 4 px nas barras de rolagem das caixas de código, dentro do adendo da #5. O limite declarado continua o mesmo, e as fotos ficam em /var/tmp/qa-ed8m7b/.
