@@ -1,7 +1,7 @@
 # Briefs de produção da Edição #8 (item de board: ED8-PAUTA), rev. 0
 
 > Artefato de saída do **E2** do `PIPELINE-EDICAO.md` (§3), conforme `docs/editorial/PAUTA-EDICAO-8.md`, revisão 1
-> (**GATE-PAUTA FECHADO em 21/12/2026, 21:17**, decisões D1 a D14, verbatim na §16 da pauta). Escrito em 21/12/2026
+> (**GATE-PAUTA FECHADO em 21/12/2026, 21:17**, decisões D1 a D14, verbatim na §16 da pauta). PQ1 a PQ11 respondidas em 21/12/2026, entre 22:00 e 22:20 (§5 deste documento; pauta §16); a D5 foi alterada na PQ6. Escrito em 21/12/2026
 > pelo planejador editorial (agente). **Nada aqui é copy final.** Todo trecho marcado PROPOSTA vai ao gate do líder; o
 > documento propõe, o líder decide (L-03 do site).
 >
@@ -45,13 +45,13 @@
 | Reportagem de capa | O achado do Gus Dragon de 05/09 (D2) | §4.1 |
 | Origem do "4 a 8 horas" | Só o que o registro mostra (D3) | §4.1, §4.7, §4.13 |
 | Entrevista | Bento "Requiem" Chevalier; espera o perfil; o resto se produz e segurar ou não se decide no GATE-GO (D4) | §4.15 |
-| Primeira imagem do GlintFx | Só no "Gus lê o bus" (D5) | §4.5, §4.14 |
+| Primeira imagem do GlintFx | No pôster central (seção 13), alterada pelo líder na PQ6; o "Gus lê o bus" só a cita em texto (D5) | §4.5, §4.13, §4.14, M5, M6 |
 | Bateria pirata | Só no mundo do jogo, num classificado novo (D6) | §4.9 |
 | Medidor de risco | Só se as duas conferências passarem (D7) | §4.4, O5 |
 | Cemitério | Uma lápide, "4 a 8 horas"; epitáfio do líder (D8) | §4.7 |
 | Pedido de 15/08 | Nota seca na seção 9 (D9) | §4.8 |
 | Promessa da #6 e as 19 versões | Linha datada nos Próximos (D10) | §4.11 |
-| Título | "Pronto Não É Pronto", ainda a medir em 390px (D11) | §4.14, O6 |
+| Título | "Pronto Não É Pronto" (pt) e "Done Is Not Done" (en, PQ1), ainda a medir em 390px (D11) | §4.14, O6 |
 | HQ | Nova, da revista; roteiro ao líder (D12) | §4.10 |
 | Editorial | O roteiro propõe a conta; o líder escolhe no GATE-CONTEUDO (D13) | §4.6 |
 | Brinquedo | A janela em CSS do quadrado verde de 30 quadros que trava no primeiro, com legenda que explica que o travamento é de propósito (D14) | §4.12 |
@@ -171,9 +171,9 @@ as ressalvas de `VER:55-60`.
 | A4 | O comentário de 11/10 13:24 da discussion #7 está dentro da janela pela D1 | `VER:67` (16:24Z) | Se for do Gus Dragon, é material dele (L-24): vai ao líder e não vira linha da Galeria (O3) |
 | A5 | O quadradinho verde da cena da primeira imagem é justamente a peça que se move e prova os 30 quadros | `BUS/archive/20261011-0029-glintfx-primeira-imagem.md:22` | O brinquedo da D14 rima com a imagem sem repeti-la; o quadrado é do exemplo do GlintFx, não o quadrado do jogo, que é azul (`MEM/feedback_print_antes_de_entregar.md`) |
 | A6 | A própria mensagem da imagem propõe uma legenda curta | mesmo arquivo, linha 28 | Ponto de partida da legenda da seção 18, ao GATE-COPY |
-| A7 | O GlintFx é AGPL-3.0 | `GLINTFX/LICENSE:1-2` | A licença da imagem, saída de um programa feito com ele, é PQ7 (`FRONTEIRA-REPO`) |
+| A7 | O GlintFx é AGPL-3.0 | `GLINTFX/LICENSE:1-2` | A licença da imagem, saída de um programa feito com ele, foi respondida na PQ7 com só o crédito ao GlintFx, sem parecer de licença (`FRONTEIRA-REPO` segue aberta) |
 | A8 | O CDN recomprime as imagens servidas e tira o manifesto C2PA | `PRIV/cdn-c2pa.md`, §1.1 e §3; `SITE/TODO.md`, item `CDN-TIRA-C2PA` | O `sha256` da imagem se confere entre a cópia do repositório e o PNG do bus, nunca contra a produção; a declaração de IA no texto é a defesa |
-| A9 | A #7 gerou a seção 6 pelo conversor | `SITE/docs/content/receitas/edicao-7.php:33` | Se o brinquedo entrar na Galeria (PQ2), a seção 6 da #8 vira feita à mão ou ganha marcador |
+| A9 | A #7 gerou a seção 6 pelo conversor | `SITE/docs/content/receitas/edicao-7.php:33` | O brinquedo entrou na Galeria (PQ2, 21/12/2026): a seção 6 da #8 é feita à mão |
 | A10 | Todas as linhas publicadas da #7 que a pauta §6 cita conferem | `SITE/src/content/edicao-7/pt/sec-03.php:16`, `sec-04.php:40`, `sec-05.php:7`, `sec-07.php:26`, `sec-08.php:4`, `sec-09.php:10-11`, `sec-10.php:19`, `sec-11.php:44`, `sec-12.php:9`, `sec-19.php:35`; `edicao-6/pt/sec-12.php:12` | As pontes da pauta §6 podem ser citadas como estão |
 | A11 | O pedido de 15/08 já foi contado assim na #6 | `SITE/src/content/edicao-6/pt/sec-04.php:16` | A nota da D9 segue o modo de citar de lá, sem repetir a história |
 | A12 | Tamanho real das peças da #7, em palavras do bloco `## pt-BR` | contagem por `wc -w` nos `.md` de `SITE/docs/content/edicao-7-*` | Reportagem 645; Galeria 869; Programação 1.296; Cartas 118; Cemitério 175; bus 535; Editorial 218. Os portes abaixo usam isso de régua |
@@ -190,22 +190,22 @@ as ressalvas de `VER:55-60`.
 | 6 | Galeria de Bugs (a janela que parava) | `technical-writer` | `revisor-textual` | `SITE/docs/content/edicao-8-galeria-bugs.md` |
 | 17 | Programação (a janela que ninguém abria) | `technical-writer` (outra instância) | `revisor-textual` | `SITE/docs/content/edicao-8-programacao.md` |
 | 9 | Cartas (o medidor do Gus Dragon), só se a D7 passar | `ux-writer` | `revisor-textual`; `compliance-legal` (spoiler) | `SITE/docs/content/edicao-8-cartas.md` |
-| 9 | Errata: revisão da #7 publicada (se a PQ5 for sim) | `revisor-textual` (só leitura, relatório) | o main reconfere cada achado na fonte | relatório em `/var/tmp/ed8-errata/RELATORIO.md` |
+| 9 | Errata: revisão da #7 publicada (PQ5: sim, respondida em 21/12/2026) | `revisor-textual` (só leitura, relatório) | o main reconfere cada achado na fonte | relatório em `/var/tmp/ed8-errata/RELATORIO.md` |
 | 18 | O Gus lê o bus | `technical-writer` | `revisor-textual` | `SITE/docs/content/edicao-8-gus-le-o-bus.md` |
 | 3 | Editorial | `narrative-writer` | `revisor-textual` | `SITE/docs/content/edicao-8-editorial.md` |
 | 7 | Cemitério (uma lápide) | `technical-writer` | `revisor-textual` | `SITE/docs/content/edicao-8-cemiterio.md` |
 | 10 | Classificado novo (a bateria, no mundo) | `ux-writer` | `revisor-textual`; `compliance-legal` (spoiler) | bloco nas copies curtas |
 | 11 | HQ (roteiro) | `narrative-designer` | `revisor-textual`; o líder (L-08) | `SITE/docs/content/edicao-8-hq-roteiro.md` |
 | 11 | HQ (arte em CSS) | `frontend-engineer` | `qa-engineer` | partial `SITE/src/content/edicao-8/{pt,en}/sec-11.php` e CSS escopado |
-| PQ2 | Brinquedo (a janela de 30 quadros) | `frontend-engineer` | `qa-engineer` | partial da seção da PQ2, CSS escopado, teste de estrutura |
-| PQ2 | Legenda e rótulos do brinquedo | `ux-writer` | `revisor-textual` | bloco nas copies curtas |
+| 6 | Brinquedo (a janela de 30 quadros), na Galeria (PQ2) | `frontend-engineer` | `qa-engineer` | partial da seção 6 (Galeria), CSS escopado, teste de estrutura |
+| 6 | Legenda e rótulos do brinquedo (PQ2) | `ux-writer` | `revisor-textual` | bloco nas copies curtas |
 | 5, 8, 9 (Errata, nota da D9), 10, 12, 13, 14, 15, 19, dek | Copies curtas e Expediente | `ux-writer` | `revisor-textual`; `compliance-legal` (declaração de IA) | `SITE/docs/content/edicao-8-copies-curtas.md` |
 | 1, 2 | Capa, índice, card social | `visual-design-director` (arte), `frontend-engineer` (montagem), `backend-engineer` (ficha, uptime) | `qa-engineer` | `SITE/public_html/assets/edicao-8/` |
 | 16 | A Entrevista | **BLOQUEADA**: só o marcador (§4.15) | n/a | n/a |
 
 **Ordem:** (1) onda 0 inteira (§6); (2) **Reportagem sozinha primeiro**, porque as divisórias cortam contra ela; (3)
 com a Reportagem v1 como insumo (caminho do arquivo, nunca resumo), em paralelo, **no máximo 4 agentes vivos**:
-Galeria, Programação, Cemitério e a revisão da #7 (se a PQ5 for sim); o `revisor-textual` de cada peça só começa
+Galeria, Programação, Cemitério e a revisão da #7 (PQ5: sim); o `revisor-textual` de cada peça só começa
 depois que o escritor dela devolveu e foi parado, para o teto de 4 vivos valer contando os revisores; (4) Cartas (se a D7 passar), bus, classificado,
 roteiro da HQ, legenda do brinquedo; (5) Editorial por último; (6) copies curtas; (7) arte, brinquedo e montagem (§8,
 render serial, **um trabalho pesado por vez**).
@@ -368,7 +368,7 @@ e cada brief só diz o que muda:
 ### 4.2 Seção 6, Galeria de Bugs: a janela que mostrava um quadro e parava
 
 - **Decisão:** D2 (a janela do GlintFx se divide entre Programação e Galeria); D14 (o brinquedo rima com este item;
-  o lugar dele é a PQ2).
+  o lugar dele é a Galeria, logo depois deste item (PQ2, respondida).
 - **Ângulo (PROPOSTA):** nesta galeria, sobre a janela que no Linux mostrava o primeiro quadro e parava, pelo núcleo
   do tema (o aviso de "pronto" enquanto ela ainda congelava), piada nerd primeiro, técnica depois, cortando a janela
   que ninguém abria (Programação).
@@ -393,7 +393,7 @@ e cada brief só diz o que muda:
 - **Trava de onda 0:** O3 (o comentário de 11/10 13:24; se for do Gus Dragon, o main leva ao líder antes de este
   brief sair) e O4 (o "1 para 30" e as datas).
 - **Aceite:** crédito duplo nas duas línguas, se as etiquetas dele aparecerem; zero `de vez`, `definitivo`,
-  `for good`; nenhuma data depois de 11/10; passo 5 comum. Se o brinquedo entrar aqui (PQ2), o `.md` marca o ponto
+  `for good`; nenhuma data depois de 11/10; passo 5 comum. O brinquedo entra aqui (PQ2, respondida), e o `.md` marca o ponto
   com uma linha só, `BRINQUEDO-JANELA-30`, que o `frontend-engineer` troca pela peça na montagem.
 - **Travas:** T1, T2, T3, T6, T7, T9, T10, T11, T13.
 
@@ -443,26 +443,24 @@ e cada brief só diz o que muda:
 
 ### 4.5 Seção 18, O Gus lê o bus: a primeira imagem
 
-- **Decisão:** D5 (a imagem aparece só aqui).
-- **Ângulo (PROPOSTA):** a única mensagem para o site na janela, a primeira imagem desenhada de ponta a ponta pelo
+- **Decisão:** D5, **alterada pelo líder na PQ6 (21/12/2026)**: a primeira imagem vai no pôster central (seção 13); esta seção só a cita em texto, sem a imagem.
+- **Ângulo (PROPOSTA):** a única mensagem para o site na janela, a mensagem que cita a primeira imagem desenhada de ponta a ponta pelo
   GlintFx (11/10 00:29), no primeiro grau da fórmula, que paga o silêncio de 03/09 a 11/10.
 - **Fatos que pode usar:** `BUS/archive/20261011-0029-glintfx-primeira-imagem.md` (o que é, o que cada parte mostra,
-  linhas 11 a 22; a legenda proposta, linha 28); `VER:46` (hora real 00:29, 640 por 480, md5). **N = 1**, a reconferir
+  linhas 11 a 22; a legenda proposta, linha 28, que segue a imagem para o pôster); `VER:46` (hora real 00:29, 640 por 480, md5). **N = 1**, a reconferir
   em O2.
 - **Não diz (ponteiros):** o conserto de 09/10 e a causa do congelamento (Galeria; a mensagem fala dele nas linhas 24
-  a 26, e isso fica fora); a imagem repetida em qualquer outra seção (D5); a contagem dos dias de silêncio, se o
-  Editorial usar o silêncio (PQ8).
+  a 26, e isso fica fora); a imagem em qualquer seção que não seja o pôster (D5, alterada na PQ6); a contagem dos dias de silêncio, que o Editorial não faz (PQ8).
 - **Fórmula:** o comentário vem **antes** de ler; primeiro grau, *"hmmm, algo aqui, finalmente..."* e variações do
   canon (`MEM/canon_gus_le_o_bus_formula.md`). O "finalmente" aqui paga cinco semanas sem mensagem.
 - **Porte:** **S**. Régua: o bus da #7, com N = 15, tinha 535 palavras; com N = 1, teto proposto 200.
 - **Voz:** `gus@glyfesse:~/bus$`, de dentro (T8): a imagem é "a primeira janela que desenhou tudo", nunca "o
   renderizador" nem "o commit". Molde: `SITE/docs/content/edicao-7-gus-le-o-bus.md`.
 - **Quem escreve:** `technical-writer`. **Quem revisa:** `revisor-textual`.
-- **Vai ao líder:** falas, pensamentos e a legenda da imagem.
+- **Vai ao líder:** falas e pensamentos. A legenda da imagem vai com ela ao pôster (GATE-COPY).
 - **Trava de onda 0:** O2 (N medido).
 - **Aceite:** a listagem tem exatamente o N medido em O2; zero `@` seguido de nome de usuário
-  (`/usr/bin/grep -nE '@[A-Za-z]' <arquivo> || true`, revisado linha a linha: só os prompts da casa); a imagem aparece
-  uma vez, com o marcador `PRIMEIRA-IMAGEM` (a montagem a troca, M5); passo 5 comum.
+  (`/usr/bin/grep -nE '@[A-Za-z]' <arquivo> || true`, revisado linha a linha: só os prompts da casa); esta seção não tem imagem nem `<img>`; a imagem aparece uma vez, no pôster, com o marcador `PRIMEIRA-IMAGEM` (a montagem a troca, M5); passo 5 comum.
 - **Travas:** T5, T6, T7, T8, T9.
 
 ### 4.6 Seção 3, Editorial (Carta do Gus)
@@ -470,14 +468,13 @@ e cada brief só diz o que muda:
 - **Decisão:** D13, "O roteiro propõe": o rascunho traz **duas ou três contas candidatas**, cada uma num bloco
   alternativo, e o líder escolhe no GATE-CONTEUDO.
 - **Ângulo (PROPOSTA):** a carta paga o último pensamento publicado da #7
-  (`SITE/src/content/edicao-7/pt/sec-03.php:16`) e apresenta a edição sem usar o tema como slogan; o Bento só se a
-  PQ9 deixar.
+  (`SITE/src/content/edicao-7/pt/sec-03.php:16`) e apresenta a edição sem usar o tema como slogan; o Bento num parágrafo removível, que só fica se a entrevista entrar (PQ9, respondida: removível).
 - **Regras para as contas candidatas:** nenhuma gasta o fecho de outra seção (pauta §5.1); se uma delas usar o silêncio
-  do bus, aponta o silêncio sem contar os dias (o "finalmente" é da seção 18); se uma usar a duração do jogo, crédito
+  do bus, aponta o silêncio sem contar os dias (PQ8, respondida: sem contar; o "finalmente" é da seção 18); se uma usar a duração do jogo, crédito
   explícito do Gus Dragon e cuidado com a L-25; se uma usar os quadros, de dentro, sem "frame" nem "quadro de
   animação". As notas do Editorial da #7 dizem que o gancho é genérico de propósito
   (`SITE/docs/content/edicao-7-editorial.md`, Notas).
-- **Não diz:** palavra de produção (T8); frase de outra peça; qualquer coisa do perfil do Bento (T6).
+- **Não diz:** palavra de produção (T8); frase de outra peça; qualquer coisa do perfil do Bento (T6). O parágrafo do Bento é removível (PQ9): se a entrevista não entrar no GATE-GO, sai sem deixar ponta.
 - **Porte:** **S**. Régua: Editorial da #7, 218 palavras; teto proposto 250 por conta candidata.
 - **Voz:** `gus@glyfesse:~/editorial$`; tudo ao líder. **Escreve por último**, com a edição inteira como insumo.
 - **Quem escreve:** `narrative-writer`. **Quem revisa:** `revisor-textual`.
@@ -491,21 +488,21 @@ e cada brief só diz o que muda:
 - **Decisão:** D8 (uma lápide; epitáfio do líder) e D3 (a pedra não afirma a origem).
 - **Ângulo (PROPOSTA):** uma pedra, curta, que rima com a da ordem que nunca foi dada
   (`SITE/src/content/edicao-7/pt/sec-07.php:26`), sem repeti-la.
-- **Entra:** a pedra com o nome do número, as datas da PQ4 e o epitáfio **em branco**, com o marcador
+- **Entra:** a pedra com o nome do número, as datas da PQ4 (sem data de nascimento; morte em 05/09) e o epitáfio **em branco**, com o marcador
   `EPITAFIO-DO-LIDER`; uma linha de ponte para a pedra da #7.
 - **Fatos:** a saída dos documentos, 05/09 16:55 (42531a9): `VER:22`; a reescrita da regra, 11/10 15:21 (07d3667):
   `VER:52`; a primeira aparição no registro, 21/08 22:13 (81a8ef1): `VER:21`, só o fato de commit.
-- **Não diz:** quem pôs o número lá (T14); "nascido em 15/05" ou qualquer data anterior a 21/08 (`VER:58`).
+- **Não diz:** quem pôs o número lá (T14); "nascido em 15/05" ou qualquer data anterior a 21/08 (`VER:58`); data de nascimento (PQ4: a pedra diz "no registro desde 21/08").
 - **Porte:** **S**. Régua: Cemitério da #7, 175 palavras para duas pedras; teto proposto 100.
 - **Voz:** revista, voz meta do editor; se houver fala do Gus, `gus@glyfesse:~/cemiterio$`, ao líder.
 - **Quem escreve:** `technical-writer`. **Quem revisa:** `revisor-textual`.
-- **Vai ao líder:** o epitáfio (ele escreve); as datas (PQ4); a peça.
+- **Vai ao líder:** o epitáfio (ele escreve); a peça.
 - **Aceite:** `EPITAFIO-DO-LIDER` aparece uma vez por língua e nenhum epitáfio foi escrito; passo 5 comum.
 - **Travas:** T1, T6, T9, T14.
 
 ### 4.8 Seção 9, Errata: a revisão de verdade da #7 e a nota seca da D9
 
-**(a) A revisão (só se a PQ5 for sim), `revisor-textual`, só leitura:**
+**(a) A revisão (PQ5 respondida: sim, revisar a #7), `revisor-textual`, só leitura:**
 
 1. Ler `SITE/src/content/edicao-7/pt/*.php` e `SITE/src/content/edicao-7/en/*.php`, seção a seção, contra as fontes
    citadas nas Notas de produção de cada `SITE/docs/content/edicao-7-*.md` e contra `SITE/docs/editorial/PAUTA-EDICAO-7.md`.
@@ -581,7 +578,7 @@ humano; adjetivo; ironia. **Não se chama de erro** (pauta §3.1).
 - **Aceite:** o número 19 e as duas datas iguais a `VER:28` e a `contagens.md`; zero `erro`, `errata`, `mistake`
   (grep `-w`); passo 5 comum.
 
-### 4.12 Brinquedo: a janela de 30 quadros que trava no primeiro (D14)
+### 4.12 Brinquedo, na Galeria: a janela de 30 quadros que trava no primeiro (D14, PQ2)
 
 - **Decisão:** D14, texto livre do líder: a opção 1, com explicação na legenda para o leitor não escrever ao suporte
   dizendo que está quebrado.
@@ -595,15 +592,14 @@ humano; adjetivo; ironia. **Não se chama de erro** (pauta §3.1).
   quadrado do jogo (azul) e não é o Gus.
 - **A legenda (obrigatória, `ux-writer`, ao GATE-COPY):** voz da revista, curta, nas duas línguas. Tem de dizer, sem
   jargão: que o quadrado parado é de propósito; que é assim que a janela do GlintFx ficava no Linux até o conserto de
-  09/10; que não é defeito da página e não precisa ser avisado. Se a PQ3 deixar o quadrado parado para quem pede menos
-  movimento, a legenda diz isso também.
-- **Menos movimento:** com `prefers-reduced-motion: reduce`, nada se anima; o que aparece é a PQ3.
+  09/10; que não é defeito da página e não precisa ser avisado. Para quem pede menos movimento (PQ3, respondida), a legenda diz que os 30 quadros aparecem lado a lado, parados.
+- **Menos movimento:** com `prefers-reduced-motion: reduce`, nada se anima; o que aparece é, pela PQ3 (respondida): os 30 quadros lado a lado, parados, como uma tira, e o interruptor apaga os 29 últimos.
 - **Ordem de serviço, `frontend-engineer`, onda 4 (M3), TDD (L-13 do site; L-35 global):**
   1. Ler o bloco do CRT desligável no `SITE/public_html/assets/css/edicao.css` (achar por `/usr/bin/grep -n 'has(' ...`)
      e o molde de partial à mão `SITE/src/content/edicao-7/pt/sec-17.php`.
   2. **Não há lógica em JavaScript** a extrair, porque a peça não tem JS. O teste é **de estrutura**, criado
      **primeiro**: `SITE/tests/janela-30-quadros.test.php` (molde de asserção: `SITE/tests/apoio/afirmar.php`), que lê o
-     partial da seção da PQ2, pt e en, e o bloco de CSS escopado, e exige: (a) um `input type="checkbox"` com `id` e um
+     partial da seção 6 (Galeria, PQ2), pt e en, e o bloco de CSS escopado, e exige: (a) um `input type="checkbox"` com `id` e um
      `<label for>` com o mesmo `id`; (b) o elemento da legenda presente e não vazio; (c) zero `<script` no bloco do
      brinquedo; (d) no CSS, `steps(30` sob o escopo do brinquedo; (e) um bloco `prefers-reduced-motion` sob o mesmo
      escopo; (f) a regra do estado ligado tira a animação (`animation: none` ou equivalente) sob o escopo.
@@ -640,14 +636,14 @@ humano; adjetivo; ironia. **Não se chama de erro** (pauta §3.1).
 4. **Cartas, vazio com graça**, só se a D7 não passar.
 5. **Classificados (seção 10):** o anúncio novo da §4.9 e o reuso do literal de sempre.
 6. **Próximos (seção 12):** §4.11.
-7. **Pôster (seção 13):** conforme a PQ6 (imagem do líder, declarada como na #7, ou vazio do pool).
+7. **Pôster (seção 13):** a primeira imagem do GlintFx, com a legenda aprovada e o crédito ao GlintFx (PQ6, que altera a D5; PQ7, só o crédito).
 8. **Brinde e Cupom (seções 14 e 15):** reuso, como na #7.
 9. **Legenda e rótulos do brinquedo:** §4.12.
 10. **Expediente, linhas novas:** (a) a primeira imagem, desenhada por código do programa de exemplo de uma biblioteca
-    escrita com agentes de IA, e a linha de licença que sair da PQ7 (L-09 e L-10 do site); (b) a HQ: roteiro e arte de
+    escrita com agentes de IA, e a linha de crédito ao GlintFx (PQ7: só o crédito, sem parecer de licença; L-09 e L-10 do site); (b) a HQ: roteiro e arte de
     agente de IA, aprovados pelo editor; (c) as traduções para o inglês, de agente de IA, aprovadas pelo editor; (d) o
     crédito do Gus Dragon nos dois papéis (T3), como pede a linha da seção 19 no mapa da pauta §3; (e) o brinquedo não ganha linha
-    própria, porque o rodapé de toda página já declara que o código é feito com Claude (precedente da Q2 da #7).
+    própria, porque o rodapé de toda página já declara que o código é feito com Claude (precedente da Q2 da #7). (f) A capa é arte gerada no Grok (PQ10), com a linha "Prompt: Claude · Imagem gerada: Grok Imagine", como o pôster da #7.
 11. **Nota do editor (voz do root):** responde à da #7 (`SITE/src/content/edicao-7/pt/sec-19.php:35`). O texto é do
     líder (pauta §6, item 3): o bloco traz o marcador `NOTA-DO-EDITOR-PENDENTE` e até três opções marcadas PROPOSTA,
     para ele escolher ou ditar. Pela D3, nenhuma opção afirma a origem do número.
@@ -660,7 +656,7 @@ pendência listados nas Notas; passo 5 comum.
 ### 4.14 Capa, índice, card social e o título
 
 **`visual-design-director`** (arte) e **`frontend-engineer`** (montagem), onda 4 (M4). Manchete **"Pronto Não É
-Pronto"** (D11), en conforme a PQ1, **as duas medidas em 390 na O6 antes da arte**. Capa conforme a PQ10: pela D5, a
+Pronto"** (D11), en "Done Is Not Done" (PQ1, respondida), **as duas medidas em 390 na O6 antes da arte**. Capa: arte gerada no Grok (PQ10, respondida), a partir de um prompt completo que o `visual-design-director` escreve e o líder gera; crédito "Prompt: Claude · Imagem gerada: Grok Imagine", como no pôster da #7. Pela D5, a
 primeira imagem não entra na capa nem no card. Card social pt e en, 1200 por 630, com a linha `voz` no marcador
 `CARD-VOZ-PENDENTE` (voz do Gus, ao GATE-CAPA, opções do `ux-writer`). Índice com `↩ a banca` primeiro e os três links
 fixos no fim.
@@ -675,8 +671,8 @@ nesta revisão, e nenhum agente é despachado para ela. O que existe é só o lu
 
 - Na receita da montagem (M1), a seção 16 fica com o marcador `ENTREVISTA-PENDENTE`, sem texto.
 - Quando a sessão do jogo avisar pelo bus que o perfil do Bento fechou, o planejador escreve o brief de verdade (método
-  da pauta §9: dois agentes de persona; o entrevistado nunca vê os `//`; GATE-SPOILER), e o prefixo do entrevistado
-  vai ao líder como PQ11.
+  da pauta §9: dois agentes de persona; o entrevistado nunca vê os `//`; GATE-SPOILER), e o prefixo do entrevistado já está
+  definido (PQ11, respondida: `bento@`).
 - No GATE-GO, pela D4, o líder decide se a edição espera ou sai sem a Entrevista.
 
 ### 4.16 O que este documento NÃO cobre
@@ -691,20 +687,20 @@ A ficha em `data/edicoes.php`, o uptime, as auditorias e o release seguem a paut
 Vão pelo AskUserQuestion, até quatro por rodada, a recomendada primeiro, com o termo técnico explicado na hora (L-03 e
 L-07 do site). O texto que fica de fora daqui por spoiler ou por ser do Gus Dragon vai dentro da pergunta.
 
-| # | Pergunta | Opções (recomendada primeiro) | Quando |
-|---|---|---|---|
-| **PQ1** | **Qual é o título em inglês?** | **(a) "Done Is Not Done"** (mesma forma do português, quatro palavras). (b) "Done Isn't Done". (c) "Ready Is Not Ready". Todas medidas em 390 na O6 antes da escolha | antes da O6 terminar |
-| **PQ2** | **Onde mora o brinquedo?** | **(a) Na Galeria, logo depois do item da janela que parava** (é o mesmo defeito; a seção 6 passa a ser feita à mão nesta edição, A9). (b) Na Programação, como o da #7 (mas o caso de lá é outro defeito). (c) Peça própria entre a Galeria e o Cemitério | antes do brief da Galeria |
-| **PQ3** | **O que vê quem pediu ao aparelho menos movimento?** Para essa pessoa nada se anima, então ela veria o quadrado sempre parado, que é justo o "está quebrado" que a D14 quer evitar | **(a) Os 30 quadros lado a lado, parados, como uma tira, e o interruptor apaga os 29 últimos.** (b) Só o quadro 1, com a legenda explicando por que está parado | antes do M3 |
-| **PQ4** | **Que datas vão na lápide do "4 a 8 horas"?** A D3 proíbe afirmar a origem | **(a) Nascimento sem data ("no registro desde 21/08"); morte em 05/09, quando saiu dos documentos.** (b) Morte em 28/08, quando o senhor o derrubou. (c) Morte em 11/10, quando a regra foi reescrita | GATE-LENTE do Cemitério |
-| **PQ5** | **A Errata da #8 faz uma revisão de verdade da #7 publicada, pt e en, contra as fontes?** Paga o pensamento da #7 ("nenhum erro achado também sai quando ninguém olhou direito"); custo só de leitura | **(a) Sim, revisão só de leitura, achados conferidos pelo main.** (b) Não; Errata vazia com graça | antes da onda 2 |
-| **PQ6** | **O pôster da #8:** pela D5 a primeira imagem não vai ali | **(a) Uma imagem que o senhor entregar, declarada no Expediente como na #7.** (b) Vazio do pool | antes do M6 |
-| **PQ7** | **Licença e crédito da primeira imagem:** ela é saída de um programa feito com o GlintFx, que é AGPL-3.0, e a fronteira de licença entre os repositórios segue aberta (`FRONTEIRA-REPO`) | **(a) Parecer do `compliance-legal` antes da montagem, e a linha pronta vem ao senhor.** (b) Só o crédito como saída do GlintFx, sem linha de licença | antes do M5 |
-| **PQ8** | **Se uma das contas do Editorial for o silêncio do bus**, ela conta os dias? | **(a) Não: aponta o silêncio sem contar, e o "finalmente" fica com a seção 18.** (b) Conta os dias, e a seção 18 muda de fecho | GATE-CONTEUDO do Editorial |
-| **PQ9** | **O Editorial fala do Bento?** A entrevista pode não chegar a tempo (D4) | **(a) Um parágrafo removível sobre ele, que só fica se a entrevista entrar.** (b) Não fala dele | antes do brief do Editorial |
-| **PQ10** | **A capa:** pela D5 a primeira imagem não é capa, e a janela parada saiu da lista por repetir o brinquedo | **(a) Arte tipográfica em CSS do número que caiu, que é a reportagem de capa.** (b) Arte que o senhor entregar | GATE-CAPA |
-| **PQ11** | **Prefixo do Bento na entrevista** (não bloqueia; só quando houver perguntas) | **(a) `bento@glyfesse:~/entrevista$`** (precedente `jaci@`, primeiro nome). (b) `requiem@glyfesse:~/entrevista$` (precedente `volt@`, apelido) | GATE-CONTEUDO das perguntas |
-| **PQ12** | **Só se a O5 achar que o Gus Dragon não foi avisado da mudança no medidor:** quem avisa? A revista não pode ser o primeiro aviso (L-15 do site) | **(a) O main pede pelo bus à sessão do jogo, que fez a mudança, e a peça vai para a #9.** (b) O site comenta na issue dele. (c) O senhor conta a ele | depois da O5 |
+| # | Pergunta | Opções (recomendada primeiro) | Quando | Resposta do líder (21/12/2026) |
+|---|---|---|---|---|
+| **PQ1** | **Qual é o título em inglês?** | **(a) "Done Is Not Done"** (mesma forma do português, quatro palavras). (b) "Done Isn't Done". (c) "Ready Is Not Ready". Todas medidas em 390 na O6 antes da escolha | antes da O6 terminar | "Done Is Not Done" (Recomendada) |
+| **PQ2** | **Onde mora o brinquedo?** | **(a) Na Galeria, logo depois do item da janela que parava** (é o mesmo defeito; a seção 6 passa a ser feita à mão nesta edição, A9). (b) Na Programação, como o da #7 (mas o caso de lá é outro defeito). (c) Peça própria entre a Galeria e o Cemitério | antes do brief da Galeria | Na Galeria (Recomendada) |
+| **PQ3** | **O que vê quem pediu ao aparelho menos movimento?** Para essa pessoa nada se anima, então ela veria o quadrado sempre parado, que é justo o "está quebrado" que a D14 quer evitar | **(a) Os 30 quadros lado a lado, parados, como uma tira, e o interruptor apaga os 29 últimos.** (b) Só o quadro 1, com a legenda explicando por que está parado | antes do M3 | Os 30 quadros lado a lado (Recomendada) |
+| **PQ4** | **Que datas vão na lápide do "4 a 8 horas"?** A D3 proíbe afirmar a origem | **(a) Nascimento sem data ("no registro desde 21/08"); morte em 05/09, quando saiu dos documentos.** (b) Morte em 28/08, quando o senhor o derrubou. (c) Morte em 11/10, quando a regra foi reescrita | GATE-LENTE do Cemitério | Sem nascimento, morte 05/09 (Recomendada) |
+| **PQ5** | **A Errata da #8 faz uma revisão de verdade da #7 publicada, pt e en, contra as fontes?** Paga o pensamento da #7 ("nenhum erro achado também sai quando ninguém olhou direito"); custo só de leitura | **(a) Sim, revisão só de leitura, achados conferidos pelo main.** (b) Não; Errata vazia com graça | antes da onda 2 | Sim, revisar a #7 (Recomendada) |
+| **PQ6** | **O pôster da #8:** pela D5 a primeira imagem não vai ali | **(a) Uma imagem que o senhor entregar, declarada no Expediente como na #7.** (b) Vazio do pool | antes do M6 | "no gus lê o bus é apenas uma referência textual. A imagem vai no poster central" (texto livre, verbatim; altera a D5) |
+| **PQ7** | **Licença e crédito da primeira imagem:** ela é saída de um programa feito com o GlintFx, que é AGPL-3.0, e a fronteira de licença entre os repositórios segue aberta (`FRONTEIRA-REPO`) | **(a) Parecer do `compliance-legal` antes da montagem, e a linha pronta vem ao senhor.** (b) Só o crédito como saída do GlintFx, sem linha de licença | antes do M5 | Só o crédito |
+| **PQ8** | **Se uma das contas do Editorial for o silêncio do bus**, ela conta os dias? | **(a) Não: aponta o silêncio sem contar, e o "finalmente" fica com a seção 18.** (b) Conta os dias, e a seção 18 muda de fecho | GATE-CONTEUDO do Editorial | Sem contar; Bento removível (Recomendada) |
+| **PQ9** | **O Editorial fala do Bento?** A entrevista pode não chegar a tempo (D4) | **(a) Um parágrafo removível sobre ele, que só fica se a entrevista entrar.** (b) Não fala dele | antes do brief do Editorial | Sem contar; Bento removível (Recomendada) (resposta conjunta com a PQ8) |
+| **PQ10** | **A capa:** pela D5 a primeira imagem não é capa, e a janela parada saiu da lista por repetir o brinquedo | **(a) Arte tipográfica em CSS do número que caiu, que é a reportagem de capa.** (b) Arte que o senhor entregar | GATE-CAPA | "me de um prompt completo que gero no grok" (texto livre, verbatim) |
+| **PQ11** | **Prefixo do Bento na entrevista** (não bloqueia; só quando houver perguntas) | **(a) `bento@glyfesse:~/entrevista$`** (precedente `jaci@`, primeiro nome). (b) `requiem@glyfesse:~/entrevista$` (precedente `volt@`, apelido) | GATE-CONTEUDO das perguntas | bento@ |
+| **PQ12** | **Só se a O5 achar que o Gus Dragon não foi avisado da mudança no medidor:** quem avisa? A revista não pode ser o primeiro aviso (L-15 do site) | **(a) O main pede pelo bus à sessão do jogo, que fez a mudança, e a peça vai para a #9.** (b) O site comenta na issue dele. (c) O senhor conta a ele | depois da O5 | Não perguntada. Só se aplica se a O5 achar que o Gus Dragon não foi avisado; nesse caso, é perguntada depois da O5 |
 
 ---
 
@@ -723,8 +719,8 @@ versionamento), com o comando e a hora, para virar fonte dos escritores.
 | C | O10 (primeiro despacho: a Reportagem) | main | n/a | não |
 
 **Dependências:** a O2 vem antes de tudo, porque o que for do Gus Dragon se responde primeiro (L-24 do site). A O6
-depende da PQ1 para medir o inglês. A O10 depende de O2, O3, O4, O7 (lacuna 8) e O9. O brief das Cartas depende da
-O5; o da Galeria, da O3 e da PQ2; o do classificado, da O7 (lacuna 4); as copies 1 e 2, da O3 (lacuna 5).
+mede o inglês escolhido na PQ1 ("Done Is Not Done"), e só esse par. A O10 depende de O2, O3, O4, O7 (lacuna 8) e O9. O brief das Cartas depende da
+O5; o da Galeria, só da O3 (a PQ2 está respondida); o do classificado, da O7 (lacuna 4); as copies 1 e 2, da O3 (lacuna 5).
 
 ### O1. A tabela verificada no lugar durável (FEITA)
 
@@ -803,7 +799,7 @@ Para cada caso, medir por comando, gravar em `PRIV/fontes/contagens.md` o comand
    põe `estado` publicada **e** `titulo_pt` e `titulo_en` com o candidato lido de uma variável de ambiente. Nunca gravar
    em `data/edicoes.php`. Se a banca (a página inicial) não renderizar pela mesma injeção, medir só a página da edição
    e relatar.
-3. Para cada candidato (pt "Pronto Não É Pronto"; en, os três da PQ1), larguras 390 e 1280: capturar com o Firefox
+3. Para cada candidato (pt "Pronto Não É Pronto"; en "Done Is Not Done", escolhido na PQ1), larguras 390 e 1280: capturar com o Firefox
    headless (`--new-instance --profile /var/tmp/qa-ed8/perfil`, `--screenshot` absoluto), um por vez.
 4. Medir rolagem horizontal e o número de linhas do título pela técnica da M9 da #7 (`BRIEFS-EDICAO-7.md` §8, M9,
    passo 3): `curl` da página, script injetado fora do repo que escreve `scrollWidth`, `clientWidth` e a altura do
@@ -849,7 +845,7 @@ Depois de O2, O3, O4, O7 (lacuna 8) e O9: despachar a Reportagem (§4.1) sozinha
 
 ## 7. Respostas do líder às perguntas de produção
 
-(A preencher, com a hora e o rótulo da opção escolhida, verbatim, quando as PQ forem feitas.)
+(Respondidas em 21/12/2026, entre 22:00 e 22:20. O rótulo da opção escolhida, verbatim, está na coluna "Resposta do líder" da §5 e na pauta §16.)
 
 ---
 
@@ -868,8 +864,8 @@ texto aprovado.** O main commita ao fim de cada M, citando `ED8-PAUTA`, depois d
 | 1 | **M1** receita, conversor e seções à mão | `frontend-engineer` | M0 | não |
 | 2 | **Cadeia do `edicao.css`, EM SÉRIE: M2 (HQ), depois M3 (brinquedo)**, e o papel das Cartas se a D7 passar | um agente por vez | M4, M5 | não |
 | 2 | **M4** capa e cards | `visual-design-director` | a cadeia, M5 | **sim**, só nos renders |
-| 2 | **M5** a primeira imagem na seção 18 | `frontend-engineer` (outra instância) | a cadeia, M4 | não |
-| 3 | **M6** pôster (se a PQ6 for (a)) e as linhas do Expediente | `frontend-engineer` | nada pesado | não |
+| 2 | **M5** a primeira imagem no pôster (seção 13) | `frontend-engineer` (outra instância) | a cadeia, M4 | não |
+| 3 | **M6** pôster com a primeira imagem (PQ6) e as linhas do Expediente | `frontend-engineer` | nada pesado | não |
 | 4 | **M7** comparação de hash da #5, da #6 e da #7 | `qa-engineer` | nada | **sim** |
 | 5 | **M8a** ficha, ainda em rascunho | `backend-engineer` | nada | **sim**, na suíte |
 | 6 | **M9** QA da edição inteira | `qa-engineer` | nada | **sim** |
@@ -882,15 +878,15 @@ texto aprovado.** O main commita ao fim de cada M, citando `ED8-PAUTA`, depois d
   capturando-a, pelo método da M0 da #7, duas vezes, e só segue com os pares iguais. Depois: três edições já publicadas
   (#5, #6 e #7), pt e en, 390 e 1280: 12 pares
   de hash iguais antes de qualquer CSS novo.
-- **M1:** receita `SITE/docs/content/receitas/edicao-8.php`; a seção 6 sai da receita se a PQ2 for (a); a seção 16 fica
+- **M1:** receita `SITE/docs/content/receitas/edicao-8.php`; a seção 6 é feita à mão, fora do conversor (PQ2, A9); a seção 16 fica
   com `ENTREVISTA-PENDENTE`; o escopo de classe do terminal da #8 se decide aqui (a #7 usou `crt-v7`).
 - **M2:** a HQ em CSS, no molde da M2 da #7, sem imagem.
 - **M3:** o brinquedo, §4.12, com o teste de estrutura primeiro.
-- **M4:** capa da PQ10 e cards; a manchete pela medida da O6; nada da primeira imagem.
+- **M4:** capa em arte gerada no Grok (PQ10: o líder gera a partir do prompt do `visual-design-director`) e cards; a manchete pela medida da O6; nada da primeira imagem.
 - **M5:** copiar o PNG do bus para `SITE/public_html/assets/edicao-8/`, conferir o `sha256` da cópia contra o do arquivo
   do bus (nunca contra a produção, A8), conferir 640 por 480, **abrir e olhar** (L-02 do site), trocar o marcador
-  `PRIMEIRA-IMAGEM`, com `alt` e a legenda aprovada, e o crédito da PQ7.
-- **M6:** pôster da PQ6; as linhas do Expediente (§4.13, peça 10); a linha do rodapé só muda se houver arte gerada nova.
+  `PRIMEIRA-IMAGEM`, que fica no pôster (seção 13, não na 18), com `alt` e a legenda aprovada, e o crédito ao GlintFx (PQ7: só o crédito).
+- **M6:** pôster com a primeira imagem (PQ6); as linhas do Expediente (§4.13, peça 10); a linha do rodapé muda, porque a capa é arte gerada nova (PQ10).
 - **M7:** os 12 hashes da M0 iguais depois da cadeia do CSS; sabotagem de estreia numa cópia fora da árvore.
 - **M8a/M8b:** ficha com `data` `'2026-09-04'` (pauta §2), título, dek, frame, `og_image`; na publicação, a #9 nasce em
   rascunho no mesmo molde e as fixtures dos testes de rascunho migram de #8 para #9; varredura dos marcadores
@@ -904,6 +900,6 @@ texto aprovado.** O main commita ao fim de cada M, citando `ED8-PAUTA`, depois d
 
 ## Nota final sobre o que este documento NÃO decide
 
-As PQ1 a PQ12 da §5 vão ao líder. O epitáfio, o dek, a nota do editor, as falas e os pensamentos de personagem, a
+As PQ1 a PQ11 da §5 foram respondidas em 21/12/2026, e a PQ12 segue condicional à O5. O epitáfio, o dek, a nota do editor, as falas e os pensamentos de personagem, a
 legenda do brinquedo, os textos da HQ, a tradução e tudo do Gus Dragon vão aos gates dele. Nenhum agente aprova nada
 disso.
