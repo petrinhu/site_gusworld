@@ -1,6 +1,9 @@
-# Pauta da Edição #8: rascunho (rev. 0, 21/12/2026), GATE-PAUTA aberto
+# Pauta da Edição #8 (rev. 1, 21/12/2026): GATE-PAUTA FECHADO em 21/12/2026, 21:17 (D1 a D14)
 
 > **Artefato da E1** (`docs/editorial/PIPELINE-EDICAO.md`). Nada aqui está decidido além do que a §16 registra.
+> **Revisão 1 (21/12/2026):** registra as D1 a D14, respondidas pelo líder por AskUserQuestion entre 20:53 e 21:17
+> (§12.1 e §16), e reduz cada condicional ao ramo escolhido. Os briefs de produção, o E2, estão em
+> `docs/editorial/BRIEFS-EDICAO-8.md`; as perguntas de produção que as decisões abriram moram lá (§5 de lá).
 > Nenhuma fala nem pensamento de personagem foi escrito aqui (L-08 e L-25): onde a pauta toca uma peça na voz do Gus,
 > ela descreve o recorte, nunca o texto.
 >
@@ -9,11 +12,12 @@
 > **[INF]** inferência, a conferir na E2; **[FONTE fora da tabela verificada]** fato lido na prova por este rascunho, mas
 > que não passou pela tabela verificada da #8 (a conferência dele é da onda 0).
 >
-> **Fontes lidas:** a tabela verificada da #8 (`/var/tmp/builds/claude-1000/s/950908350351/scratchpad/ed8-verificado.md`,
-> sempre na versão CORRIGIDA de cada linha); as linhas datadas na janela do ledger `HISTORICO_GUS_ECOSSISTEMA.md`;
-> `PAUTA-EDICAO-7.md`, `BRIEFS-EDICAO-7.md` e `ROTEIRO-ENTREVISTAS.md`; o publicado da #5 à #7
-> (`src/content/edicao-5..7/pt/`), para nada já publicado se repetir; o clone local do bus (sem pull; último commit
-> c3688f7, 21/12 19:43) e os comentários da issue 8 do bus.
+> **Fontes lidas:** a tabela verificada da #8, hoje em `resources/arquivo_pessoal_petrus/edicao-8/ed8-verificado.md`
+> (pasta fora do versionamento, pelo `.gitignore`; sempre na versão CORRIGIDA de cada linha; ela foi feita para 04/09 a
+> 10/10, e a extensão até 11/10 15:23 é tarefa da onda 0); as linhas datadas na janela do ledger
+> `HISTORICO_GUS_ECOSSISTEMA.md`; `PAUTA-EDICAO-7.md`, `BRIEFS-EDICAO-7.md` e `ROTEIRO-ENTREVISTAS.md`; o publicado da
+> #5 à #7 (`src/content/edicao-5..7/pt/`), para nada já publicado se repetir; o clone local do bus (sem pull; na rev. 1,
+> último commit 391d261, 21/12 20:52) e os comentários da issue 8 do bus.
 >
 > **Limites do método:** o bus não foi puxado, então a recontagem de mensagens é do clone local e se refaz na onda 0;
 > nenhum repositório do jogo, do GlintFx ou do mapeditor foi escrito (L-00); os itens do `TODO.md` vão por ID, porque
@@ -26,16 +30,17 @@
 
 ## 0. Recomendação em um parágrafo
 
-A #8 cobre de sexta, 04/09, a domingo, 11/10/2026, sob o tema **"Pronto não é pronto"** [LÍDER]: o que o painel
-mostra contra o que existe. Recomendo abrir pelo **achado do Gus Dragon de 05/09** (um número de duração de campanha
-que parecia decidido, estava escrito em vários documentos do jogo e ninguém tinha decidido), como pedem a D6 da #7
-[LÍDER] e a L-24; dividir a **janela do GlintFx** entre a Programação (a peça dada como quase pronta, com a conferência automática
-verde, que ninguém conseguia usar de fora, 06/09) e a Galeria (a janela que no Linux mostrava o primeiro quadro e
-parava, até o conserto de 09/10); e fechar no **"Gus lê o bus"** com a única mensagem da janela, a primeira imagem
-desenhada de ponta a ponta pelo GlintFx (11/10 00:29). A **bateria pirata** do tema (03/09, cerca de seis horas antes
-da janela) entra só no mundo do jogo, se o líder quiser (D6). A **Entrevista com o Bento** fica bloqueada à espera do
-perfil [LÍDER]; o resto se produz enquanto isso, e segurar ou não a edição se decide no GATE-GO (D4). **Quatro
-perguntas bloqueiam o GATE-PAUTA: D1 a D4.**
+A #8 cobre de sexta, 04/09, a domingo, 11/10/2026, às 15:23 (D1) [LÍDER], sob o tema **"Pronto não é pronto"**
+[LÍDER]: o que o painel mostra contra o que existe. A reportagem de capa é o **achado do Gus Dragon de 05/09** (um
+número de duração de campanha que parecia decidido, estava escrito em vários documentos do jogo e ninguém tinha
+decidido), pela D2 [LÍDER], como pediam a D6 da #7 e a L-24, e sobre a origem do número a revista afirma só o que o
+registro mostra (D3) [LÍDER]. A **janela do GlintFx** se divide entre a Programação (a peça dada como quase pronta, com
+a conferência automática verde, que ninguém conseguia usar de fora, 06/09) e a Galeria (a janela que no Linux mostrava
+o primeiro quadro e parava, até o conserto de 09/10). A edição fecha no **"Gus lê o bus"** com a única mensagem da
+janela, a primeira imagem desenhada de ponta a ponta pelo GlintFx (11/10 00:29), que só aparece ali (D5) [LÍDER]. A
+**bateria pirata** do tema (03/09, cerca de seis horas antes da janela) entra só no mundo do jogo (D6) [LÍDER]. A
+**Entrevista com o Bento** fica bloqueada à espera do perfil [LÍDER]; o resto se produz enquanto isso, e segurar ou
+não a edição se decide no GATE-GO (D4) [LÍDER]. **O GATE-PAUTA fechou em 21/12/2026, às 21:17 (D1 a D14).**
 
 ---
 
@@ -70,13 +75,16 @@ ponto em que a regra já estava escrita" (§6).
   aparece como número, fator ou rótulo.
 - **Contagens que as fontes não fecham não se imprimem** (risco 4).
 - **Horários em GMT-3:** a API do GitHub dá UTC (a issue 11 abre às 15:02Z, que são 12:02).
+- **Memórias de voz:** a lista do que cada escritor lê antes de escrever está na trava de voz de
+  `BRIEFS-EDICAO-8.md` (T5 de lá), para morar num lugar só.
 
 ---
 
 ## 2. Marco e data-âncora
 
 - **Janela [LÍDER]:** sexta, 04/09/2026, a domingo, 11/10/2026, esticada de 10/10 para 11/10 por causa da primeira
-  imagem (11/10 00:29). **O ponto de corte dentro do dia 11/10 é a D1.**
+  imagem (11/10 00:29). **O ponto de corte dentro do dia 11/10 é 15:23 (D1) [LÍDER]:** entra a resposta da sessão do
+  jogo à issue do Gus Dragon; a versão do jogo que compila (17:23) abre a #9.
 - **Antes da janela, por causa do tema:** a bateria pirata (03/09 18:13, comentário 5532222940 da issue 8,
   [FONTE fora da tabela verificada]), que a #7 guardou por spoiler
   (`PAUTA-EDICAO-7.md` §10.2). Como a #7 não a narrou, contá-la agora não quebra a ordem ascendente dos fatos, que é o
@@ -93,24 +101,24 @@ ponto em que a regra já estava escrita" (§6).
 
 | # | Seção | Estado | Recorte (uma frase) | Fonte primária |
 |---|---|---|---|---|
-| 1 | Capa | MONTAGEM (E3) | Arte do recorte da Reportagem, ou a primeira imagem se a D5 for (b) | §8 |
+| 1 | Capa | MONTAGEM (E3) | Arte do recorte da Reportagem; a primeira imagem não entra na capa (D5) | §8 |
 | 2 | Índice | MONTAGEM (E3) | Âncoras das seções e os três links fixos de sempre (PIPELINE, E3) | publicado da #7 |
-| 3 | Editorial (Carta do Gus) | CHEIA (S) | Paga o gancho genérico da #7 (D13), apresenta a edição sem usar o tema como slogan e, se houver entrevista, o Bento | `edicao-7/pt/sec-03.php:16`; notas do Editorial em `BRIEFS-EDICAO-7.md` |
+| 3 | Editorial (Carta do Gus) | CHEIA (S) | Paga o gancho genérico da #7 com a conta que o roteiro propõe e o líder escolhe (D13), apresenta a edição sem usar o tema como slogan e, se houver entrevista, o Bento | `edicao-7/pt/sec-03.php:16`; notas do Editorial em `BRIEFS-EDICAO-7.md` |
 | 4 | Reportagem de capa | CHEIA (L) | O número de duração de campanha que estava escrito em vários documentos e ninguém tinha decidido, da issue do Gus Dragon à regra reescrita (D1 a D3) | issue 11; 81a8ef1, bb350ec, 7df5998, 42531a9, 07d3667 |
 | 5 | A Nota do jogo inacabado | CHEIA (curta, data-driven) | O placar no fim da janela; sem código de jogo até lá, a nota segue em branco | `edicao-7/pt/sec-05.php:7`; lacuna 5 |
 | 6 | Galeria de Bugs | CHEIA (M) | A janela que no Linux parava no primeiro quadro (06/09 a 09/10) e a do Windows que não aparecia; piada nerd primeiro, técnica depois; etiquetas do catálogo do Gus Dragon, com crédito | dd763772, d4796048, 5aea8671, v0.6.1.0; issue 8, 6013456869, 6053343238, 6102124887; discussion #7 |
 | 7 | Cemitério das Ideias Mortas | CHEIA (S) pela D8 | A pedra do "4 a 8 horas" (†05/09, nascimento incerto); epitáfio do líder | 42531a9; D8 |
-| 8 | Detonado | VAZIO COM GRAÇA | Ainda não há por onde começar até 11/10 (a versão que compila é da #9 pela D1 (a)); copy co-decidida, regate | `edicao-7/pt/sec-08.php:4` |
-| 9 | Errata + Cartas | Errata: depende da revisão; Cartas: CONDICIONAL (M) | Errata: uma revisão de verdade da #7 publicada, mais as atualizações das D9 e D10 se o líder quiser; Cartas: o medidor de risco do Gus Dragon no formato "Gus no Bus", se as travas da D7 passarem | `edicao-7/pt/sec-09.php:10-11`; issue 8, 5559266256; b8eb85c |
-| 10 | Classificados in-world | REUSO ou CHEIA (S) pela D6 | Reuso do literal da #1, como da #5 à #7, ou um anúncio novo que rime com a bateria do tema, sem número nem regra | `edicao-7/pt/sec-10.php:19`; issue 8, 5532222940 [FONTE fora da tabela verificada] |
-| 11 | HQ | D12 | Continuação da tela da #7 que dizia "tudo certo", ou vazio do pool, ou tirinha do líder | `edicao-7/pt/sec-11.php:44` |
-| 12 | Próximos Lançamentos | CHEIA (S) | A linha do root sem prazo, e a linha datada da D10 se o líder quiser | `edicao-7/pt/sec-12.php:9`; `edicao-6/pt/sec-12.php:12` |
-| 13 | Pôster central | §8 | Imagem entregue pelo líder (declarada, como na #7), ou a primeira imagem se a D5 for (c), ou vazio | §8 |
+| 8 | Detonado | VAZIO COM GRAÇA | Ainda não há por onde começar até 11/10 15:23 (a versão que compila é da #9 pela D1); copy co-decidida, regate; depende da lacuna 5 | `edicao-7/pt/sec-08.php:4` |
+| 9 | Errata + Cartas | Errata: depende da revisão; Cartas: CONDICIONAL (M) pela D7 | Errata: uma revisão de verdade da #7 publicada [PROPOSTA, PQ dos briefs], mais a nota seca da D9; Cartas: o medidor de risco do Gus Dragon no formato "Gus no Bus", só se as duas conferências da D7 passarem | `edicao-7/pt/sec-09.php:10-11`; issue 8, 5559266256; b8eb85c; issue 86852 |
+| 10 | Classificados in-world | CHEIA (S) pela D6 | Um anúncio novo que rime com a bateria do tema, só no mundo do jogo, sem número nem regra; GATE-SPOILER | `edicao-7/pt/sec-10.php:19`; issue 8, 5532222940 [FONTE fora da tabela verificada] |
+| 11 | HQ | CHEIA (S) pela D12 | HQ nova da revista, continuação da tela da #7 que dizia "tudo certo"; roteiro ao líder | `edicao-7/pt/sec-11.php:44` |
+| 12 | Próximos Lançamentos | CHEIA (S) | A linha do root sem prazo e a linha datada da D10 | `edicao-7/pt/sec-12.php:9`; `edicao-6/pt/sec-12.php:12` |
+| 13 | Pôster central | §8 | Imagem entregue pelo líder (declarada, como na #7) ou vazio; a primeira imagem não entra aqui (D5) | §8 |
 | 14 | Brinde | REUSO | Fonte e papel de parede, como na #7 | publicado da #7 |
 | 15 | Cupom recortável | REUSO | O mini-app, como na #7 | publicado da #7 |
 | 16 | A Entrevista | BLOQUEADA [LÍDER] | Bento "Requiem" Chevalier, à espera do perfil; nenhuma pergunta escrita | §9; D4 |
 | 17 | Seção de Programação | CHEIA (M) | Duas peças de janela que funcionavam sozinhas e nenhuma janela que se abrisse de fora, com tudo verde (06/09, 01:42 a 07:51); resumo curto e convite ao contato | issue 8, 5556962677 e 5558727124; b8f3b8c6, 626f126b, 5191a953, 2be78939 |
-| 18 | O Gus lê o bus | CHEIA (S) | N = 1, a primeira imagem (11/10 00:29); primeiro grau da fórmula, que paga cinco semanas de silêncio | `archive/20261011-0029-glintfx-primeira-imagem.md`; canon da fórmula |
+| 18 | O Gus lê o bus | CHEIA (S) | N = 1, a primeira imagem (11/10 00:29), que só aparece aqui (D5); primeiro grau da fórmula, que paga cinco semanas de silêncio | `archive/20261011-0029-glintfx-primeira-imagem.md`; canon da fórmula |
 | 19 | Expediente | CHEIA (data-driven) | Uptime no publish, declarações de IA, créditos (Gus Dragon nos dois papéis; a imagem do GlintFx) e a nota do editor, que responde à da #7 | `edicao-7/pt/sec-19.php:35` |
 
 ### 3.1 Detalhe das seções que não são óbvias
@@ -128,12 +136,14 @@ ponto em que a regra já estava escrita" (§6).
    e nenhuma das que seguiam valendo tinha verbatim do líder (comentário de 17:21:16Z; bb350ec).
 5. 16:55: o número sai dos documentos de desenho em que vivia (`gdd.md`, em duas linhas, e `lore-bible.md`, no estado
    do commit 7df5998), pelo commit 42531a9. A decisão final sobre a C-15 é de 11/10 (item 6; `GODS_LAWS.md:231` do jogo).
-6. Domingo, 11/10, 15:23, só com a D1 (a) ou (c): a C-15 é reescrita (07d3667, 15:21) e a sessão do jogo responde na
-   issue 11 com a frase "Esse jogo é pra ser longo, para meses de jogo, não horas" (comentário de 18:23:52Z; quem disse
-   a frase se confere, lacuna 8). **A issue 11 segue aberta** (lista de issues abertas do bus em 21/12, [FONTE fora da tabela verificada]): a peça diz
+6. Domingo, 11/10, 15:23, o fim da janela (D1): a C-15 é reescrita (07d3667, 15:21) e a sessão do jogo responde na
+   issue 11 (comentário de 18:23:52Z). O comentário cita uma frase sobre a duração; quem a disse se confere (lacuna 8),
+   e até lá a frase não se transcreve aqui, porque pode ser do Gus Dragon (L-01 e cabeçalho desta pauta). **A issue 11 segue aberta** (lista de issues abertas do bus em 21/12, [FONTE fora da tabela verificada]): a peça diz
    "respondida", nunca "fechada".
 
-Ressalvas que a peça herda: a origem do número antes de 21/08 é a D3; a frase do líder de 28/08 vem de mensagem de
+Ressalvas que a peça herda: sobre a origem do número, a revista diz só o que o registro mostra (D3): chegou copiado
+na fundação, em 21/08, e o líder o derrubou em 28/08 com a mesma razão do Gus Dragon; antes de 21/08, nada se afirma,
+nem que foi, nem que não foi escolha dele. A frase do líder de 28/08 vem de mensagem de
 commit escrita por agente (bb350ec) e só vai entre aspas com o OK dele no GATE-CONTEUDO; a sessão do jogo escreveu
 "há oito dias", mas a distância real é de 7 dias e 14 horas, e isso não se imprime; a linha "corte C-15 reescrito,
 28/08" de `docs/decisoes-do-lider.md` do jogo entrou em 12/09 com data retroativa (6115e27) e não é fonte de 28/08;
@@ -147,7 +157,9 @@ do tema:** em 06/10 06:34 o GlintFx avisou "O desenho na tela ficou pronto" (v0.
 ainda congelava. Item menor: no Windows a janela nascia invisível e não aparecia (conserto 5aea8671, 06/10 23:01;
 aviso de 08/10, "No Windows, a janela agora aparece."). Etiquetas: as do catálogo que o Gus Dragon criou na
 discussion #7, como na #7, com crédito; a etiqueta de conserto vale até 11/10 e a peça não promete mais que isso.
-Antes de fechar, ler o comentário de 11/10 13:24 da discussion #7 (lacuna 7).
+Antes de fechar, ler o comentário de 11/10 13:24 da discussion #7 (lacuna 7): com o corte da D1 às 15:23, ele está
+**dentro** da janela, e, se for do Gus Dragon, é material dele, que vai ao líder e vira matéria (L-24), nunca linha
+da Galeria.
 
 **Seção 17, Programação (M).** Recorte: 06/09, das 01:42 às 07:51. A onda tinha entregado "dois adaptadores de janela
 e nenhuma janela" (b8f3b8c6, 01:43), com testes e CI verdes; nas palavras do GlintFx, "as duas peças funcionam, mas
@@ -159,12 +171,14 @@ a "desculpa furada" do root, nova, sem antagonista; se houver aparte do Gus, cad
 **Divisória:** a Programação para às 07:51 de 06/09; a ordem errada que entra às 15:55 do mesmo dia é da Galeria.
 
 **Seção 9, Errata e Cartas.** *Errata:* a #7 publicou que não achou erro e pensou que "nenhum erro achado também sai
-quando ninguém olhou direito" (`sec-09.php:10-11`). A #8 paga olhando de verdade [PROPOSTA]: uma revisão do texto
-publicado da #7, pt e en, contra as fontes, pelo revisor-textual, só leitura. Se achar erro, é a Errata no molde da
-#5; se não achar, vazio com graça, copy co-decidida. As atualizações das D9 e D10 moram aqui ou nos Próximos, sem se
-chamarem de erro.
+quando ninguém olhou direito" (`sec-09.php:10-11`). A #8 paga olhando de verdade [PROPOSTA, levada ao líder como PQ
+nos briefs]: uma revisão do texto publicado da #7, pt e en, contra as fontes, pelo revisor-textual, só leitura. Se
+achar erro, é a Errata no molde da #5; se não achar, vazio com graça, copy co-decidida. A nota seca da D9 (o pedido de
+15/08 fechado por robô em 14/09) mora aqui, e a linha datada da D10 mora nos Próximos; nenhuma das duas se chama de
+erro.
 *Cartas:* o medidor de risco, ideia do Gus Dragon aprovada pelo líder em 06/09 (comentário 5559266256, 09:38; commit
-b8eb85c, 09:47). Mecânica não anunciada: o detalhe fica na prova (L-09). Três travas antes de qualquer brief (D7):
+b8eb85c, 09:47). Mecânica não anunciada: o detalhe fica na prova (L-09). Pela D7 [LÍDER], a peça só entra se as
+travas (1) e (2) abaixo se confirmarem na onda 0; faltando uma, vai inteira para a #9. As três travas:
 (1) o comentário de 06/09 traz a proposta **reescrita** pela sessão do jogo, não o texto dele, e o formato "Gus no
 Bus" exige o pedido palavra por palavra, cujo paradeiro é a lacuna 1; (2) o commit de minutos depois **mudou** a ideia
 dele (reduziu o que ela dava), e nada mostra que ele foi avisado (L-15 do site: a revista não pode ser o primeiro
@@ -181,8 +195,10 @@ capturada por teste automático num contêiner isolado, não é tela de ninguém
 mensagem.
 
 **Seção 5, Nota.** A #7 parou em "Código do jogo: nenhum, até 3 de setembro". Em 03/09 a sessão do jogo ainda dizia
-que não existia código de jogo (comentário 5532222940, [FONTE fora da tabela verificada]); a versão que compila é de 11/10 17:23 (a #9, pela D1 (a)). Se
-entrou código de jogo entre 04/09 e 11/10, a nota muda; sem a conferência da lacuna 5, ela não se escreve.
+que não existia código de jogo (comentário 5532222940, [FONTE fora da tabela verificada]); a versão que compila é de 11/10 17:23 (a #9, pela D1). Como
+ela compila às 17:23, é provável que haja commits de código de jogo antes das 15:23 do mesmo dia [INF]. Se entrou
+código de jogo entre 04/09 e 11/10 15:23, a nota muda, e o vazio do Detonado também se relê; sem a conferência da
+lacuna 5, nenhum dos dois se escreve.
 
 ---
 
@@ -198,10 +214,11 @@ entrou código de jogo entre 04/09 e 11/10, a nota muda; sem a conferência da l
 | 6 | Editorial | S | Paga a ponte da #7 |
 | 7 | Cemitério | S | Uma pedra, epitáfio do líder |
 | 8 | Errata (revisão da #7) | S | Paga o pensamento da #7; custo só de leitura |
-| 9 | Classificados, HQ, Próximos, brinquedo | S cada | Rimas do tema; todos cortáveis |
+| 9 | Classificados, HQ, Próximos, brinquedo | S cada | Rimas do tema; nenhum se corta sem voltar ao líder |
 
-**Se a produção pesar [PROPOSTA]:** corta-se primeiro o brinquedo, depois a HQ nova (volta o vazio do pool), depois o
-classificado novo (volta o reuso). **As peças do Gus Dragon não encolhem:** se a das Cartas não passar nas travas, ela
+**Se a produção pesar [PROPOSTA]:** o brinquedo (D14), a HQ nova (D12) e o classificado novo (D6) são decisões do
+líder, então nenhum se corta sem voltar a ele; a ordem que este rascunho levaria é a mesma da rev. 0: brinquedo,
+depois HQ, depois classificado. **As peças do Gus Dragon não encolhem:** se a das Cartas não passar nas travas, ela
 vai inteira para a #9.
 
 ---
@@ -212,7 +229,7 @@ vai inteira para a #9.
 
 | Peça | Responde | Pode | Proibido |
 |---|---|---|---|
-| Reportagem | Como um número que ninguém decidiu ficou escrito em vários documentos, e como caiu | As três sessões e o Gus Dragon; o 28/08 como contexto | A janela do GlintFx; dizer quem inventou o número sem a D3; contagem de regras |
+| Reportagem | Como um número que ninguém decidiu ficou escrito em vários documentos, e como caiu | As três sessões e o Gus Dragon; o 28/08 como contexto | A janela do GlintFx; dizer quem inventou o número (D3); contagem de regras |
 | Programação | Por que testes verdes não provaram uma janela usável | Código e commits, em resumo | O congelamento (é da Galeria); "pronto" sem prova |
 | Galeria | A janela que parava e a que não aparecia | O aviso de 06/10 contra o estado real | "Consertado de vez"; a reabertura de 13/10 |
 | Cartas | A ideia do medidor e o destino dela | O pedido palavra por palavra, se achado | Detalhe da mecânica sem GATE-SPOILER; "está no jogo" |
@@ -228,8 +245,8 @@ consumida na #7 (`MATERIA-REFUNDACAO-DOS-REPOS`), não volta; a D10 só a cita.
 
 ### 5.3 A fronteira com a #9 (para a frente)
 
-Fica para a #9 ou depois [PROPOSTA]: o que vier depois do corte da D1 (pela D1 (a), a versão do jogo que compila, de
-11/10 17:23, e o aviso dela às 19:54); a reabertura de 13/10 da ordem de quadro (e119be83, aaa51036); tudo de 12/10 em
+Fica para a #9 ou depois [LÍDER, D1]: o que vier depois de 11/10 15:23 (a versão do jogo que compila, de 11/10
+17:23, e o aviso dela às 19:54); a reabertura de 13/10 da ordem de quadro (e119be83, aaa51036); tudo de 12/10 em
 diante. A #8 não pisca para a frente: nenhum "e depois se viu que".
 
 ---
@@ -238,17 +255,17 @@ diante. A #8 não pisca para a frente: nenhum "e depois se viu que".
 
 1. **Último pensamento do Editorial:** *"tem uma conta que eu ainda não mostrei, fica pra próxima"*
    (`edicao-7/pt/sec-03.php:16`). As notas do Editorial da #7 registram que o gancho é **genérico de propósito** e não
-   aponta peça da #8. O Editorial da #8 paga com uma conta à escolha (D13).
+   aponta peça da #8. O Editorial da #8 paga com uma conta que o roteiro propõe e o líder escolhe no GATE-CONTEUDO (D13).
 2. **Fim da Reportagem:** *"Esta reportagem não diz se o recomeço deu certo. Ela para no ponto em que a regra já
    estava escrita."* (`sec-04.php:40`). A Reportagem da #8 começa ali: uma das regras escritas ninguém tinha decidido.
 3. **Fim da nota do editor:** *"A decisão de apagar foi minha. A frase que a explica também. As duas estão aqui, com as
-   datas."* (`sec-19.php:35`). A nota da #8 responde; o texto é do líder, e a resposta natural depende da D3.
+   datas."* (`sec-19.php:35`). A nota da #8 responde; o texto é do líder, e pela D3 ela não afirma a origem do número.
 4. **Nota:** *"Código do jogo: nenhum, até 3 de setembro"* (`sec-05.php:7`). A da #8 continua a série.
-5. **Detonado:** *"Volta quando houver por onde começar."* (`sec-08.php:4`). Segue vazio, e o vazio é regateado.
+5. **Detonado:** *"Volta quando houver por onde começar."* (`sec-08.php:4`). Segue vazio, se a lacuna 5 não mudar o quadro, e o vazio é regateado.
 6. **Errata:** *"Seis edições no ar, e nenhum erro achado desta vez."* e o pensamento *"nenhum erro achado também sai
    quando ninguém olhou direito"* (`sec-09.php:10-11`). Paga com a revisão de verdade (§3.1).
 7. **Cemitério:** *"Aqui jaz uma ordem que nunca foi dada."* (`sec-07.php:26`). A pedra do número rima com ela (D8).
-8. **HQ:** a tela que termina em *"resultado: tudo certo"* (`sec-11.php:44`). A HQ da D12 (a) continua dela.
+8. **HQ:** a tela que termina em *"resultado: tudo certo"* (`sec-11.php:44`). A HQ nova da D12 continua dela.
 9. **Próximos:** *"Desta vez, nenhum prazo. Nem semanal, nem devezenquandal."* (`sec-12.php:9`).
 10. **Classificados:** o anúncio de compra de baterias que se repete da #5 à #7 (`sec-10.php:19`), que rima com a D6.
 
@@ -256,28 +273,35 @@ diante. A #8 não pisca para a frente: nenhum "e depois se viu que".
 
 ## 7. Título e dek
 
-O título é a D11. O dek fecha com a frase de janela no molde da #7 (*"Esta edição vai até 3 de setembro."*), por
-exemplo "Esta edição vai de 4 de setembro a 11 de outubro." [PROPOSTA]. Todo título se mede renderizado em 390px
-antes de ir ao líder.
+O título é **"Pronto Não É Pronto"** (D11) [LÍDER], ainda a medir renderizado em 390px, a largura de um celular, antes
+de virar final (onda 0); o título em inglês não foi decidido e é PQ dos briefs. Cuidado medido: o "N" maiúsculo vira
+"H" na fonte pixel abaixo de 15px (memória `reference_pixelfont_n_maiusculo`), então onde o título sair nessa fonte a
+medida confere também isso. O dek fecha com a frase de janela no molde da #7 (*"Esta edição vai até 3 de
+setembro."*), por exemplo "Esta edição vai de 4 de setembro a 11 de outubro." [PROPOSTA].
 
 ---
 
 ## 8. Capa, pôster e brinquedo
 
-**Capa** (o frame da banca e do cartão do post): depende da D5. Se a imagem não for capa, três caminhos para o
-GATE-CAPA [PROPOSTA]: (a) arte tipográfica em CSS do número que caiu; (b) uma janela em CSS parada no quadro 1 de 30;
-(c) arte entregue pelo líder. Nenhum tem copy aqui.
+**Capa** (o frame da banca e do cartão do post): pela D5 [LÍDER], a primeira imagem não é capa. Caminhos para o
+GATE-CAPA [PROPOSTA]: (a) arte tipográfica em CSS do número que caiu, que é a reportagem de capa; (b) arte entregue
+pelo líder. A janela em CSS parada no quadro 1 de 30, que a rev. 0 listava, sai da lista, porque repetiria o brinquedo
+da D14 na capa. Nenhum caminho tem copy aqui; a escolha é PQ dos briefs.
 
-**Pôster:** (a) imagem entregue pelo líder, declarada no Expediente como na #7; (b) a primeira imagem, se a D5 for (c);
-(c) vazio do pool.
+**Pôster:** pela D5, a primeira imagem não entra aqui. (a) Imagem entregue pelo líder, declarada no Expediente como na
+#7; (b) vazio do pool. Também PQ dos briefs.
 
-**A primeira imagem, onde quer que entre:** abrir e olhar antes de versionar (L-02 do site: é captura de tela, ainda
+**A primeira imagem, no "Gus lê o bus" (D5):** abrir e olhar antes de versionar (L-02 do site: é captura de tela, ainda
 que de um contêiner); copiar com `sha256` conferido (o md5 do arquivo do bus é ced46a048a6961b4d0a41c4550fa6094,
 640x480); declarar no Expediente que foi desenhada por código de uma biblioteca escrita com agentes de IA (L-09); a
 fronteira de licença entre os repositórios segue aberta (`FRONTEIRA-REPO`), então a imagem entra creditada como saída
 do GlintFx, e a licença se pergunta antes da montagem (L-10).
 
-**Brinquedo:** D14 (um por edição, no máximo; CSS primeiro).
+**Brinquedo (D14) [LÍDER]:** a janela em CSS puro em que um quadrado verde anda 30 quadros e, com um interruptor,
+trava no primeiro, com uma **legenda que explica que o travamento é de propósito**, para o leitor não escrever ao
+suporte dizendo que está quebrado (texto livre do líder na §16). Sem JavaScript. O quadrado verde é a mesma peça que
+se move na cena da primeira imagem e prova os 30 quadros (mensagem de 11/10 00:29 do bus) [FONTE]; não é o quadrado do
+jogo. Onde ele mora na edição e o que vê quem pede menos movimento ao aparelho são PQ dos briefs.
 
 ---
 
@@ -286,10 +310,13 @@ do GlintFx, e a licença se pergunta antes da montagem (L-10).
 - **Estado [LÍDER]:** o Bento "Requiem" Chevalier (14, tanque, Ordem Recursiva, Asmódico) é o entrevistado, e a
   entrevista espera o perfil de personalidade que a sessão do jogo está fazendo ("Espera o perfil"). Nenhuma pergunta
   foi escrita.
-- **O que o bus diz** (21/12 20:05, `inbox/site/`, ainda não arquivada): o primeiro perfil é o do Cauã, como piloto;
-  os outros vêm depois, em lotes, sem data; o site é avisado quando o do Cauã fechar. Logo, o do Bento vem depois do
-  piloto e sem data. A mesma mensagem diz que o perfil é ferramenta de escrita de personagem fictício, não avaliação
-  clínica.
+- **O que o bus diz** (21/12 20:05, já arquivada em `archive/20261221-2005-gusworld-perfis-big-five-combinado.md`,
+  commit 391d261, 20:52): o primeiro perfil é o do Cauã, como piloto; os outros vêm depois, em lotes, sem data; o site
+  é avisado quando o do Cauã fechar. Logo, o do Bento vem depois do piloto e sem data. O alcance é o núcleo jogável
+  mais os históricos, com os quatro excluídos de fora, sem nomeá-los. A mesma mensagem diz que o perfil é ferramenta
+  de escrita de personagem fictício, não avaliação clínica.
+- **O Bento no primeiro lote [MAIN]:** o main registra que a sessão do jogo faz o Cauã como piloto e o Bento no
+  primeiro lote. A mensagem de 20:05 não nomeia lote nenhum; a confirmação fica na onda 0 (lacuna 10).
 - **Quem pergunta:** o Gus, padrão da série na #4 e na #5 [INF]. O gancho do roteiro é "modernidade × tradição,
   Asmódico × C-Arcane", e cada um defende a própria linguagem.
 - **Prefixo do entrevistado** (escolha pequena do líder no GATE-CONTEUDO das perguntas; não bloqueia):
@@ -369,7 +396,9 @@ da frase pública não vai ao site; os perfis de personalidade (dezembro), que s
    o login dele nem o nome de batismo (L-01); nenhuma palavra dele em arquivo versionado antes do GATE.
 3. **A origem do número:** a única prova de que não foi escolha do líder é mensagem de commit escrita por agente
    (bb350ec), e o `lore-bible.md` no estado de 22/08 (7df5998) diz que aquela revisão foi feita em sessão com o líder
-   em 15/05 e já trazia o número. É a D3.
+   em 15/05 e já trazia o número. A D3 decidiu: a revista diz só o que o registro mostra. A linha 21 da tabela
+   verificada conclui "não foi decisão do líder", e essa conclusão **não** se publica; valem os fatos de commit e as
+   ressalvas da mesma tabela.
 4. **Contagens que não fecham:** 16 regras no total; "treze" sem verbatim numa frase da sessão do jogo (16 menos três
    revogadas); "catorze regras" no comentário de 06/09; e a bb350ec diz "seis dos dezesseis já falharam" mas lista
    quatro mais três. O "37%" (6 de 16) herda a dúvida. E o GlintFx fala em "três arquivos", mas a prova mostra três
@@ -382,7 +411,8 @@ da frase pública não vai ao site; os perfis de personalidade (dezembro), que s
    registra), então "ninguém leu" é falso; o certo é "nenhum comentário humano".
 8. **A primeira imagem:** inspeção, `sha256`, licença e declaração de IA (§8).
 9. **Perfil de personalidade:** nunca vira dado publicado (L-08).
-10. **Seção 16 sem data:** a edição pode esperar sem fim; é a D4.
+10. **Seção 16 sem data:** a edição pode esperar sem fim. A D4 decidiu: o resto se produz agora, e segurar ou não se
+    decide no GATE-GO, sem prazo inventado.
 11. **Linha velha do ledger:** a última linha do `HISTORICO_GUS_ECOSSISTEMA.md` (21/12) diz que a #8 espera a
     entrevista do Cauã; o líder fixou o Bento (o Cauã saiu na #4). Corrigir antes de qualquer agente ler o ledger como
     fonte.
@@ -392,6 +422,13 @@ da frase pública não vai ao site; os perfis de personalidade (dezembro), que s
 14. **Publicação:** `data` '2026-09-04'; a #9 em rascunho no mesmo commit; suíte antes do push; deploy só com
     autorização do líder (§1.5 do PIPELINE).
 15. **Livro:** nada além da frase pública; não há material dele na janela.
+16. **A tabela verificada parou em 10/10:** o título dela, as marcas "fora da janela", as contagens (19 versões, 118 e
+    1.650 commits) e a conferência "o Gus Dragon não comentou no recorte" valem para 04/09 a 10/10. De 11/10 00:00 a
+    15:23, tudo se confere de novo na onda 0 antes de virar fato de peça. O inventário `ed8-material.md`, na mesma
+    pasta, não é fonte: traz contagens erradas e a hora errada da primeira imagem.
+17. **CDN:** o CDN da Hostinger recomprime as imagens servidas (`CDN-TIRA-C2PA`; medida em
+    `resources/arquivo_pessoal_petrus/edicao-8/cdn-c2pa.md`). O `sha256` da primeira imagem se confere entre a cópia do
+    repositório e o PNG do bus, nunca contra o que a produção serve.
 
 ---
 
@@ -402,139 +439,59 @@ da frase pública não vai ao site; os perfis de personalidade (dezembro), que s
 - [LÍDER] 21/12/2026: abrir a #8; janela de 04/09 a 11/10; tema "Pronto não é pronto"; entrevistado Bento; "Espera o
   perfil" (§16).
 - [LÍDER] herdada da #7: a D6, *"Abre a #8 (Recomendado)"*, para o achado de 05/09 (`PAUTA-EDICAO-7.md` §12 e §16).
+- [LÍDER] **GATE-PAUTA, rodadas 1 a 4** (21/12/2026, entre 20:53 e 21:17, por AskUserQuestion; o rótulo da opção
+  escolhida, verbatim, está na §16):
+
+| # | Pergunta | Escolha do líder | Onde pesa |
+|---|---|---|---|
+| **D1** | Até que hora do dia 11/10 a #8 vai? | **Até 15:23 (Recomendada)**: entra a resposta da sessão do jogo à issue do Gus Dragon; a versão que compila (17:23) abre a #9 | §2, §3.1 (Reportagem, item 6), §5.3, Nota e Detonado |
+| **D2** | Qual é a reportagem de capa? | **Achado do Gus (Recomendada)**: a janela do GlintFx se divide entre a Programação e a Galeria | §3, §4 |
+| **D3** | O que a revista afirma sobre a origem do "4 a 8 horas"? | **Só o registro (Recomendada)**: chegou copiado na fundação, em 21/08, e o líder o derrubou em 28/08 pela mesma razão do Gus Dragon; antes disso, nada se afirma | Reportagem, Cemitério, nota do editor |
+| **D4** | A #8 espera a entrevista do Bento? | **Produzir o resto (Recomendada)**: segurar ou não se decide no GATE-GO, sem prazo inventado | §9, §13, GATE-GO |
+| **D5** | Onde aparece a primeira imagem, uma vez só? | **No "Gus lê o bus" (Recomendada)** | Seção 18; capa e pôster ficam sem ela (§8) |
+| **D6** | A bateria pirata entra? | **Só no mundo do jogo (Recomendada)**: um classificado novo, sem número nem regra, com GATE-SPOILER | Seção 10 |
+| **D7** | O medidor de risco do Gus Dragon entra nas Cartas? | **Só se confirmar (Recomendada)**: o pedido original dele, palavra por palavra, e a confirmação de que ele já sabe da mudança; faltando um, vai inteira para a #9 | Seção 9; onda 0 |
+| **D8** | Que lápide entra no Cemitério? | **"4 a 8 horas" (Recomendada)**; epitáfio do líder [MAIN] | Seção 7 |
+| **D9** | Onde entra o pedido de 15/08 fechado por robô? | **Nota seca na seção 9 (Recomendada)** | Seção 9 |
+| **D10** | Como a #8 trata a promessa da #6 e as 19 versões? | **Linha datada (Recomendada)**, nos Próximos Lançamentos | Seção 12 |
+| **D11** | Qual é o título? | **"Pronto Não É Pronto" (Recomendada)**; ainda se mede em 390px antes de virar final [MAIN] | §7, capa, card social |
+| **D12** | De onde vem a HQ? | **HQ nova da revista (Recomendada)**; o roteiro vai ao líder [MAIN] | Seção 11 |
+| **D13** | Qual conta o Editorial paga? | **O roteiro propõe (Recomendada)**: o líder escolhe no GATE-CONTEUDO | Seção 3 |
+| **D14** | Qual é o brinquedo? | Texto livre: **opcao 1 com explicacao na legenda para o leitor não mandar mensagem ao suporte dizendo que está quebrado** | §8; PQ dos briefs |
+
+**Leitura da D14 [MAIN]:** "opcao 1" é a opção (a) da rev. 0: a janela em CSS puro em que um quadrado verde anda 30
+quadros e, com um interruptor, trava no primeiro, sem JavaScript, respeitando quem pede menos movimento. O acréscimo
+dele é a legenda: ela explica que o travamento é de propósito, para o leitor não tomar a peça por defeito e escrever
+ao suporte.
 
 ### 12.2 Abertas
 
-Cada pergunta vai ao líder pelo AskUserQuestion, até quatro por rodada, a recomendada primeiro, com o termo técnico
-explicado na hora (L-03 e L-07). O texto que aqui fica de fora por spoiler ou por ser do Gus Dragon vai dentro da
-pergunta. **A rodada 1 bloqueia o GATE-PAUTA;** as outras bloqueiam só o brief da peça que tocam.
-
-**Rodada 1 (bloqueia o GATE-PAUTA)**
-
-**D1. Até que hora do dia 11/10 a edição vai?** A janela foi esticada até 11/10 por causa da primeira imagem, que é de
-00:29. No mesmo dia, às 15:23, a sessão do jogo respondeu à issue do Gus Dragon (o fio de conversa dele no GitHub)
-reescrevendo a regra da duração; às 17:23 saiu a primeira versão do jogo que compila (que vira programa).
-- (a) **Até 15:23 (Recomendada):** se a reportagem de capa for o achado do Gus Dragon (D2 (a)), ela ganha o seu fim,
-  a resposta formal; a versão que compila abre a #9. Com a D2 (b), a opção (b) abaixo basta.
-- (b) Até 00:29, só a imagem: a reportagem termina antes da resposta formal.
-- (c) O dia inteiro: entra também a versão que compila; a Nota muda, e a #9 perde o seu marco de abertura.
-
-**D2. Qual é a reportagem de capa?** Na #7 o líder decidiu que o achado de 05/09 "Abre a #8" (D6). Este rascunho lê
-isso, junto com a L-24, como reportagem de capa.
-- (a) **O achado do Gus Dragon (Recomendada):** a janela do GlintFx se divide entre a Programação (a peça que ninguém
-  abria) e a Galeria (a janela que congelava).
-- (b) A janela do GlintFx, de 06/09 a 10/10: o achado vira matéria própria na Galeria, e a D6 da #7 se relê.
-- (c) Reportagem em dois tempos, o número e a janela: maior e mais cara, e a fronteira com a Programação fica difícil.
-
-**D3. O que a revista afirma sobre a origem do "4 a 8 horas"?** O líder é a autoridade sobre os fatos internos. A
-prova de que o número não foi escolha dele é só uma mensagem de commit (o registro de uma mudança no código) escrita
-por um agente; um arquivo de 22/08 diz que aquela revisão foi feita numa sessão com o líder em 15/05 e já trazia o
-número; e a frase dele de 28/08 também vem dessa mensagem.
-- (a) **Só o que o registro mostra (Recomendada):** o número chegou copiado na fundação, em 21/08, e o líder o derrubou
-  em 28/08 com a mesma razão do Gus Dragon; a origem anterior fica sem afirmação.
-- (b) "Nunca escolhi isso": o líder confirma, e a revista afirma.
-- (c) "Pode ter saído de conversa minha": a revista diz que a origem é incerta.
-
-**D4. A edição espera a entrevista do Bento?** O perfil do Bento vem depois do piloto do Cauã, em lotes, sem data. Na
-#6 o líder segurou a publicação pela entrevista e depois mandou preparar uma alternativa (*"Quem fizer primeiro,
-colocamos no ar"*).
-- (a) **Produzir o resto agora e decidir no GATE-GO, a sua aprovação final antes de publicar (Recomendada):** nenhum
-  prazo inventado.
-- (b) Segurar tudo até o perfil chegar.
-- (c) Publicar sem a Entrevista: a seção 16 fica vazia com graça, e o Bento abre a #9.
-- (d) Fazer uma entrevista alternativa em paralelo e publicar a que fechar primeiro (precedente da #6).
-
-**Rodada 2 (antes dos briefs das peças que tocam)**
-
-**D5. Onde aparece a primeira imagem do GlintFx, uma vez só?** É a única mensagem do bus na janela.
-- (a) **No "Gus lê o bus" (Recomendada):** ela chegou por ali, e a capa fica com a reportagem.
-- (b) Na capa e no cartão do post (a imagem que aparece quando o link é compartilhado); o bus reage sem repetir a
-  imagem.
-- (c) No Pôster central; o bus reage sem repetir a imagem.
-
-**D6. A bateria pirata do tema entra?** É de 03/09, cerca de seis horas antes da janela (fonte fora da tabela
-verificada, a conferir na onda 0); a #7 a guardou por spoiler, e contá-la
-agora não quebra a ordem dos fatos. O detalhe da mecânica vai dentro da pergunta.
-- (a) **Só no mundo do jogo (Recomendada):** um classificado novo, sem número nem regra, com GATE-SPOILER.
-- (b) Também como mecânica, num quadro técnico, com os números: exige o OK de spoiler.
-- (c) Fica guardada, como na #7.
-
-**D7. O medidor de risco do Gus Dragon entra nas Cartas?** O líder aprovou a ideia em 06/09; minutos depois, a sessão
-do jogo mudou a ideia (reduziu o que ela dava); o texto que temos é a proposta reescrita pela sessão, não as palavras
-dele; e o documento da mecânica sumiu da versão atual do jogo.
-- (a) **Entra só se duas coisas se confirmarem antes do brief (Recomendada):** o pedido original dele, palavra por
-  palavra (achado no bus ou entregue pelo líder), e a confirmação de que ele já sabe da mudança; faltando uma, vai
-  inteira para a #9.
-- (b) Entra como nota curta de crédito, sem o pedido original: quebra o formato da seção.
-- (c) Vai direto para a #9.
-
-**D8. Cemitério: que pedra?**
-- (a) **Uma pedra para o "4 a 8 horas" (Recomendada):** morte em 05/09, quando saiu dos documentos de desenho;
-  nascimento incerto; epitáfio do líder.
-- (b) Duas pedras: essa e o pedido de 15/08 ao Claude Code (morte em 14/09, fechado por inatividade).
-- (c) Vazio com graça.
-
-**Rodada 3 (pode esperar a E2)**
-
-**D9. O pedido de 15/08 ao Claude Code** (a issue 86852, que a #6 e a #7 contaram) foi fechado em 14/09 por um robô de
-inatividade, sem comentário humano. Onde ele entra?
-- (a) **Atualização curta e seca na seção 9, só fatos datados (Recomendada).**
-- (b) Pedra no Cemitério (D8 (b)).
-- (c) Fica de fora.
-
-**D10. A promessa da #6 e as 19 versões.** A #6 publicou que não haveria versão nova da biblioteca até ela cobrir
-janela, entrada, contexto gráfico e texto (`edicao-6/pt/sec-12.php:12`). Isso valia em 20/08; a refundação, contada na
-#7, recomeçou a biblioteca do zero, e a nova publicou 19 versões de 05/09 a 10/10, a primeira por decisão do líder.
-Não é erro: é promessa atropelada (a cobertura da v0.6.1.0 se confere, lacuna 6).
-- (a) **Uma linha datada nos Próximos Lançamentos (Recomendada).**
-- (b) Errata formal, só se o líder chamar de erro.
-- (c) Silêncio.
-
-**D11. Título da edição** (todos medidos em 390px, a largura de um celular, antes da escolha final):
-- (a) **"Pronto Não É Pronto" (Recomendada):** o tema, que vale para todas as peças.
-- (b) O título da issue do Gus Dragon, em caixa de título: crédito dele (o texto exato vai dentro da pergunta).
-- (c) "Um de Trinta": o quadro em que a janela parava.
-
-**D12. HQ:**
-- (a) **HQ nova em CSS (o código que desenha a página), continuação da tela da #7 que dizia "tudo certo"
-  (Recomendada):** roteiro ao líder.
-- (b) Vazio do pool.
-- (c) Tirinha entregue pelo líder.
-
-**Rodada 4 (pode esperar a E2)**
-
-**D13. O Editorial paga "a conta" da #7 com qual conta?** O gancho foi deixado genérico de propósito.
-- (a) **O roteiro propõe, e o líder escolhe no GATE-CONTEUDO (Recomendada):** qualquer conta fixada agora corre o
-  risco de gastar o fecho de outra seção (§5.1).
-- (b) Os dias de silêncio do bus, de 03/09 a 11/10: não é técnica, mas gasta o "finalmente" da seção 18 se o Editorial
-  contar os dias; só cabe apontando o silêncio, sem contá-lo.
-- (c) A conta do Gus Dragon sobre a duração do jogo, com o crédito dele explícito e cuidado com a L-25 (os personagens
-  não sabem que são pixels).
-- (d) A conta de quadros, 1 de 30: técnica, pede o mesmo cuidado com a L-25.
-
-**D14. Brinquedo da edição** (um por edição, no máximo):
-- (a) **Uma janela em CSS puro em que um quadrado verde anda 30 quadros e, com um interruptor, trava no primeiro
-  (Recomendada):** sem JavaScript (sem programa rodando no navegador), respeitando quem pede menos movimento no
-  aparelho.
-- (b) Nenhum brinquedo novo.
-- (c) Um brinquedo ligado à bateria do tema: depende da D6 (b), spoiler alto.
+Nenhuma pergunta de pauta segue aberta. As perguntas de produção que as decisões abriram (título em inglês, lugar do
+brinquedo, capa, pôster, datas da lápide, licença da primeira imagem e as outras) estão em `BRIEFS-EDICAO-8.md` §5,
+uma por decisão, a recomendada primeiro, e vão ao líder pelo AskUserQuestion, com o termo técnico explicado na hora
+(L-03 e L-07). O que ficou de fora por spoiler ou por ser do Gus Dragon vai dentro da pergunta.
 
 ---
 
 ## 13. Ondas (no máximo 4 agentes vivos; 1 trabalho pesado por vez)
 
-- **Onda 0 (main, sem agente):** pull do bus e recontagem (esperado: 1); arquivar a mensagem dos perfis em
-  `inbox/site/`; corrigir a linha velha do ledger; copiar a tabela verificada do scratchpad para um lugar durável fora
-  do repo; conferir as lacunas 1 a 10; rodada 1 do GATE-PAUTA.
-- **Onda 1 (planejador):** `BRIEFS-EDICAO-8.md`, peça a peça, depois da rodada que toca cada uma.
+- **Onda 0 (main, com os agentes que `BRIEFS-EDICAO-8.md` §6 indica):** a cópia durável da tabela verificada está
+  feita (`resources/arquivo_pessoal_petrus/edicao-8/`, fora do versionamento); a mensagem dos perfis já foi arquivada
+  (391d261); a rodada do GATE-PAUTA fechou (D1 a D14). Falta: pull do bus, leitura primeiro do que é do Gus Dragon e
+  recontagem (esperado: 1); estender a tabela verificada até 11/10 15:23; reconciliar as contagens que não fecham; as
+  duas conferências da D7; o título medido em 390px; as lacunas vivas; corrigir a linha velha do ledger. A lista com
+  passos, ordem e paralelismo está nos briefs (§6 de lá).
+- **Onda 1 (planejador):** `BRIEFS-EDICAO-8.md`, rev. 0 escrita em 21/12/2026; cada brief só se despacha depois da
+  tarefa de onda 0 que o trava.
 - **Onda 2 (textos):** Reportagem (narrative-writer); Programação e a parte técnica da Galeria (technical-writer);
-  revisão da #7 para a Errata (revisor-textual, só leitura); Cemitério e as atualizações das D9 e D10.
-- **Onda 3 (voz do Gus, sempre ao líder):** Editorial, bus, classificado, roteiro da HQ e Cartas (se a D7 deixar);
-  tradução EN de tudo.
+  revisão da #7 para a Errata (revisor-textual, só leitura, se o líder aprovar a PQ); Cemitério, a nota da D9 e a linha
+  da D10.
+- **Onda 3 (voz do Gus, sempre ao líder):** Editorial, bus, classificado, roteiro da HQ, legenda do brinquedo e Cartas
+  (só se a D7 passar); tradução EN de tudo.
 - **Onda 4 (arte e montagem):** capa, OG, pôster, brinquedo, receita do conversor, montagem, QA no Firefox (Gecko) em
   390 e 1280.
-- **Onda 5 (release, §1.5 do PIPELINE):** GATE-GO; ficha; a #9 em rascunho no mesmo commit; suíte; uptime; deploy do
-  líder; post que o líder posta; aviso ao Gus Dragon (L-15); registro de lançamentos; ledger.
+- **Onda 5 (release, §1.5 do PIPELINE):** GATE-GO, onde a D4 se decide; ficha; a #9 em rascunho no mesmo commit;
+  suíte; uptime; deploy do líder; post que o líder posta; aviso ao Gus Dragon (L-15); registro de lançamentos; ledger.
 - **Trilho próprio, a Seção 16:** perfil, perguntas, respostas e gates (§9); entra na onda 3 ou na 4 quando chegar.
 
 **Porte estrutural:** o da #7 (19 seções; de 8 a 10 peças novas; uma de tamanho L).
@@ -545,39 +502,65 @@ Não é erro: é promessa atropelada (a cobertura da v0.6.1.0 se confere, lacuna
 
 Sim, se cada caso contar uma descoberta: o número (o Gus Dragon), a peça verde que ninguém usava (06/09), a janela que
 parava (até 09/10) e a bateria do tema (no mundo). O fecho é a primeira imagem, trinta quadros de trinta, no dia em
-que a janela fecha; a revista não diz se isso é pronto. Se a D4 for (c), a edição fecha sem a Entrevista e continua
-inteira; se a D7 for (c), as Cartas viram vazio com graça, e o Gus Dragon segue no centro pela Reportagem.
+que a janela fecha; a revista não diz se isso é pronto. Se no GATE-GO o líder publicar sem a Entrevista (D4), a edição
+fecha sem ela e continua inteira; se as conferências da D7 falharem, as Cartas viram vazio com graça, a peça vai
+inteira para a #9, e o Gus Dragon segue no centro pela Reportagem.
 
 ---
 
 ## 15. Lacunas declaradas
 
 1. O texto original do Gus Dragon para o medidor (o comentário de 06/09 traz a versão reescrita). Ele não comentou nas
-   issues 8 e 11 na janela, além de abrir a 11.
-2. Se ele foi avisado da mudança de 06/09 09:47 (L-15).
+   issues 8 e 11 de 04/09 a 10/10, além de abrir a 11; de 11/10 até 15:23, confere-se na onda 0. Trava da D7.
+2. Se ele foi avisado da mudança de 06/09 09:47 (L-15). Trava da D7.
 3. O estado atual do medidor: o documento de desenho não está na versão atual do jogo.
 4. Quem escreveu a frase sobre a bateria pirata que vai entre aspas no comentário de 03/09: se for dele, crédito
-   (L-24).
-5. Se entrou código de jogo entre 04/09 e 11/10 (Nota).
+   (L-24). Trava o brief do classificado.
+5. Se entrou código de jogo entre 04/09 e 11/10 15:23 (Nota e Detonado); a versão que compila às 17:23 torna provável
+   que sim [INF].
 6. O que a v0.6.1.0 cobria: o ledger de 20/11 fala em janela, laço de quadro, OpenGL 3.3, retângulos e matemática, sem
-   entrada nem texto. Fecha a D10.
-7. O comentário de 11/10 13:24 da discussion #7, o catálogo do Gus Dragon: quem escreveu e o quê.
-8. Quem disse "Esse jogo é pra ser longo, para meses de jogo, não horas" (citada no comentário de 11/10).
-9. A origem do grupo de regras copiado na fundação e a sessão de 15/05 citada no `lore-bible.md` (D3).
-10. Se o Bento está no alcance dos perfis.
-11. As "7 conferências" da versão que compila (só se a D1 for (c)).
+   entrada nem texto. Só pesa se a linha da D10 disser o que a biblioteca cobre.
+7. O comentário de 11/10 13:24 da discussion #7, o catálogo do Gus Dragon: quem escreveu e o quê. Está dentro da
+   janela pela D1.
+8. Quem disse a frase sobre a duração citada no comentário de 11/10 18:23:52Z da issue 11.
+9. A origem do grupo de regras copiado na fundação e a sessão de 15/05 citada no `lore-bible.md`. Pela D3, não
+   bloqueia: a revista não afirma a origem.
+10. Se o Bento está no alcance dos perfis e em que lote: a mensagem de 20:05 põe no alcance o núcleo jogável mais os
+    históricos; o Bento é da party, então é provável que esteja [INF]; o lote não está escrito em lugar nenhum lido.
+11. As "7 conferências" da versão que compila: fora da janela pela D1, não se conferem para a #8.
 12. A recontagem do bus é do clone local, sem pull.
 
 ---
 
 ## 16. Decisões do líder já tomadas (verbatim)
 
-Registro: `TODO.md`, item `ED8-PAUTA` (commit cfb1e93, 21/12/2026).
+Registro: `TODO.md`, item `ED8-PAUTA` (commit cfb1e93, 21/12/2026; atualizado na rev. 1).
 
 - **Abrir a edição:** *"vamos para a próxima edição"*.
 - **Janela:** 04/09 a 11/10/2026, escolhida pelo líder no AskUserQuestion e esticada de 10/10 para 11/10 por causa da
   primeira imagem do GlintFx (11/10 00:29).
 - **Tema:** "Pronto não é pronto", escolhido pelo líder no AskUserQuestion.
 - **Entrevistado:** Bento "Requiem" Chevalier, escolhido pelo líder (o Cauã, oferecido por engano, saiu na #4).
-- **Seção 16:** *"Espera o perfil"*.
+- **Seção 16:** *"Espera o perfil"*. O trabalho do jogo, como o main o registra: o Cauã como piloto e o Bento no
+  primeiro lote [MAIN] (a mensagem do bus de 20:05 não nomeia lote; §9).
 - **Herdada da #7:** a D6, *"Abre a #8 (Recomendado)"* (`PAUTA-EDICAO-7.md` §16).
+- **GATE-PAUTA, rodadas 1 a 4** (21/12/2026, entre 20:53 e 21:17, por AskUserQuestion; rótulo da opção escolhida,
+  verbatim, como o main o registrou):
+  - **D1:** **Até 15:23 (Recomendada)**
+  - **D2:** **Achado do Gus (Recomendada)**
+  - **D3:** **Só o registro (Recomendada)**
+  - **D4:** **Produzir o resto (Recomendada)**
+  - **D5:** **No "Gus lê o bus" (Recomendada)**
+  - **D6:** **Só no mundo do jogo (Recomendada)**
+  - **D7:** **Só se confirmar (Recomendada)**
+  - **D8:** **"4 a 8 horas" (Recomendada)**. Nota do main [MAIN]: o epitáfio é do líder; nenhum agente o escreve.
+  - **D9:** **Nota seca na seção 9 (Recomendada)**
+  - **D10:** **Linha datada (Recomendada)**
+  - **D11:** **"Pronto Não É Pronto" (Recomendada)**. Nota do main [MAIN]: ainda se mede em 390px antes de virar final.
+  - **D12:** **HQ nova da revista (Recomendada)**. Nota do main [MAIN]: o roteiro vai ao líder.
+  - **D13:** **O roteiro propõe (Recomendada)**
+  - **D14:** texto livre do líder, verbatim: **opcao 1 com explicacao na legenda para o leitor não mandar mensagem ao
+    suporte dizendo que está quebrado**. Leitura do main [MAIN], que adoto: a opção 1 é a janela em CSS puro em que um
+    quadrado verde anda 30 quadros e, com um interruptor, trava no primeiro; a legenda explica que o travamento é de
+    propósito.
+- **L-07:** as palavras das perguntas e das opções são redação do main; o líder escolheu as opções.
