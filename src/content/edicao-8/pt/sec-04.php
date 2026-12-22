@@ -11,11 +11,11 @@
 
 <p>No sábado, 5 de setembro de 2026, às 12h02 (horário de Brasília), Gus Dragon, playtester, Revisor Adversarial de Design, abriu a issue 11 (um pedido no GitHub) do bus, o canal de mensagens entre as sessões de IA que trabalham no projeto. O título da issue:</p>
 
-<p>CITACAO-GUS-DRAGON-PENDENTE</p>
+<p>esse jogo vai durar bem mais que 8 horas</p>
 
 <p>No corpo, ele escreveu:</p>
 
-<p>CITACAO-GUS-DRAGON-PENDENTE</p>
+<p>um jogo com tanta coisa, lore, desenvolvimento como esse, deixa impossivel manter uma campanha de 4-8 horas sem cortes de funcoes, o que acho indesejavel, entao é possivel ""recalcular"" o tempo de jogo?</p>
 
 <p>O argumento dele era de escopo: com tudo o que já estava no papel, o jogo não cabia no tempo da regra sem perder partes.</p>
 

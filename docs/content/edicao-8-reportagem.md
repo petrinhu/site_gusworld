@@ -2,7 +2,7 @@
 
 > RASCUNHO v2, submeter ao líder. Escrito pelo `narrative-writer` em 21/12/2026 a partir do brief §4.1 de `docs/editorial/BRIEFS-EDICAO-8.md` (com a ordem de serviço comum da §3.2), da pauta rev. 1 (D1, D2, D3) e da tabela verificada privada (`VER`, em `resources/arquivo_pessoal_petrus/edicao-8/`, fora do versionamento). A v2 aplica as respostas do líder de 21/12/2026, por volta de 22:35, relatadas pelo main (Notas, seção 2).
 > Voz do editor, de fora (L-25: o técnico mora aqui). A única fala de personagem é a linha de prompt do molde da #7, que vai ao líder (T7).
-> Nenhuma palavra do Gus Dragon está neste arquivo: cada citação dele é o marcador `CITACAO-GUS-DRAGON-PENDENTE` (T4), e o main insere o texto na montagem, depois do GATE-CONTEUDO e do GATE-SPOILER (Notas, seção 1).
+> As palavras do Gus Dragon entraram em 22/12/2026, aprovadas pelo líder (título e corpo da issue 11, letra a letra; EN pela proposta A). Antes ficavam no marcador da T4.
 > Antes do GATE-CONTEUDO: `revisor-textual`; depois, parecer do `compliance-legal` (spoiler e sessões citadas). A tradução EN vai ao líder junto com a pt.
 
 ---
@@ -21,11 +21,11 @@ Esta reportagem cobre de 5 de setembro a 11 de outubro de 2026: do sábado em qu
 
 No sábado, 5 de setembro de 2026, às 12h02 (horário de Brasília), Gus Dragon, playtester, Revisor Adversarial de Design, abriu a issue 11 (um pedido no GitHub) do bus, o canal de mensagens entre as sessões de IA que trabalham no projeto. O título da issue:
 
-CITACAO-GUS-DRAGON-PENDENTE
+esse jogo vai durar bem mais que 8 horas
 
 No corpo, ele escreveu:
 
-CITACAO-GUS-DRAGON-PENDENTE
+um jogo com tanta coisa, lore, desenvolvimento como esse, deixa impossivel manter uma campanha de 4-8 horas sem cortes de funcoes, o que acho indesejavel, entao é possivel ""recalcular"" o tempo de jogo?
 
 O argumento dele era de escopo: com tudo o que já estava no papel, o jogo não cabia no tempo da regra sem perder partes.
 
@@ -69,11 +69,11 @@ This story covers September 5 to October 11, 2026: from the Saturday the number 
 
 On Saturday, September 5, 2026, at 12:02 PM (Brasília time), Gus Dragon, playtester, Adversarial Design Reviewer, opened issue 11 (a request on GitHub) on the bus, the message channel between the AI sessions that work on the project. The issue's title:
 
-CITACAO-GUS-DRAGON-PENDENTE
+this game is going to last way more than 8 hours
 
 In the body, he wrote:
 
-CITACAO-GUS-DRAGON-PENDENTE
+a game with so much stuff, lore, development like this one, makes it impossible to keep a 4-8 hour campaign without cutting features, which i think is undesirable, so is it possible to ""recalculate"" the play time?
 
 His argument was about scope: with everything already on paper, the game did not fit in the rule's time without losing parts.
 

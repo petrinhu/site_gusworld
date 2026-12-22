@@ -11,11 +11,11 @@
 
 <p>On Saturday, September 5, 2026, at 12:02 PM (Brasília time), Gus Dragon, playtester, Adversarial Design Reviewer, opened issue 11 (a request on GitHub) on the bus, the message channel between the AI sessions that work on the project. The issue's title:</p>
 
-<p>CITACAO-GUS-DRAGON-PENDENTE</p>
+<p>this game is going to last way more than 8 hours</p>
 
 <p>In the body, he wrote:</p>
 
-<p>CITACAO-GUS-DRAGON-PENDENTE</p>
+<p>a game with so much stuff, lore, development like this one, makes it impossible to keep a 4-8 hour campaign without cutting features, which i think is undesirable, so is it possible to ""recalculate"" the play time?</p>
 
 <p>His argument was about scope: with everything already on paper, the game did not fit in the rule's time without losing parts.</p>
 
