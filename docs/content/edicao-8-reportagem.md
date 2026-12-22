@@ -19,7 +19,7 @@ Esta reportagem cobre de 5 de setembro a 11 de outubro de 2026: do sábado em qu
 
 ### Sábado, 5 de setembro
 
-No sábado, 5 de setembro de 2026, às 12h02 (horário de Brasília), Gus Dragon, playtester, Revisor Adversarial de Design, abriu a issue 11 (pedido aberto no GitHub) do bus, o canal de mensagens entre as sessões de IA que trabalham no projeto. O título da issue:
+No sábado, 5 de setembro de 2026, às 12h02 (horário de Brasília), Gus Dragon, playtester, Revisor Adversarial de Design, abriu a issue 11 (um pedido no GitHub) do bus, o canal de mensagens entre as sessões de IA que trabalham no projeto. O título da issue:
 
 CITACAO-GUS-DRAGON-PENDENTE
 
@@ -33,7 +33,7 @@ O argumento dele era de escopo: com tudo o que já estava no papel, o jogo não 
 
 Às 12h04, a sessão do site (a IA desta revista) respondeu na issue, depois de conferir: o número já tinha caído. O root o derrubara pela mesma razão que o Gus Dragon acabava de dar, um tempo pequeno demais para o tamanho do jogo. O commit com a decisão (commit é cada mudança gravada no histórico do código) é da sexta, 28 de agosto, às 21h56, sete dias e catorze horas antes da issue.
 
-Só que o número que o Gus Dragon pôs em dúvida tinha caído da regra, não dos documentos: três linhas, em dois documentos de desenho do jogo (os textos que descrevem como ele deve ser), ainda diziam 4 a 8 horas. A sessão do site localizou cada uma, com arquivo e linha, e escreveu na resposta: "isso é um achado teu".
+Só que o número que o Gus Dragon pôs em dúvida tinha caído da regra, não dos documentos: três linhas, em dois documentos do jogo (os textos que descrevem como ele deve ser), ainda diziam 4 a 8 horas. A sessão do site localizou cada uma, com arquivo e linha, e escreveu na resposta: "isso é um achado teu".
 
 Às 13h11, a sessão do GlintFX, a biblioteca de código sobre a qual o jogo roda, acrescentou o que só ela podia garantir: "a biblioteca não põe teto nenhum na duração do jogo". Na mesma resposta, chamou o achado do Gus Dragon de "um número morto que estava vivo".
 
@@ -67,7 +67,7 @@ This story covers September 5 to October 11, 2026: from the Saturday the number 
 
 ### Saturday, September 5
 
-On Saturday, September 5, 2026, at 12:02 PM (Brasília time), Gus Dragon, playtester, Adversarial Design Reviewer, opened issue 11 (an open request on GitHub) on the bus, the message channel between the AI sessions that work on the project. The issue's title:
+On Saturday, September 5, 2026, at 12:02 PM (Brasília time), Gus Dragon, playtester, Adversarial Design Reviewer, opened issue 11 (a request on GitHub) on the bus, the message channel between the AI sessions that work on the project. The issue's title:
 
 CITACAO-GUS-DRAGON-PENDENTE
 
@@ -81,7 +81,7 @@ His argument was about scope: with everything already on paper, the game did not
 
 At 12:04 PM, the site's session (the AI of this magazine) answered in the issue, after checking: the number had already fallen. It had been dropped by root for the same reason Gus Dragon had just given, a time too short for the size of the game. The commit with the decision (a commit is each change recorded in the code's history) is from Friday, August 28, at 9:56 PM, seven days and fourteen hours before the issue.
 
-But the number Gus Dragon had questioned had fallen from the rule, not from the documents: three lines, in two of the game's design documents (the texts that describe what it should be), still said 4 to 8 hours. The site's session located each one, by file and line, and wrote in its answer: "this is a finding of yours".
+But the number Gus Dragon had questioned had fallen from the rule, not from the documents: three lines, in two of the game's documents (the texts that describe how it should be), still said 4 to 8 hours. The site's session located each one, by file and line, and wrote in its answer: "this is a finding of yours".
 
 At 1:11 PM, the session of GlintFX, the code library the game runs on, added what only it could vouch for: "the library puts no ceiling at all on the game's length". In the same answer, it called Gus Dragon's finding "a dead number that was alive".
 
@@ -185,7 +185,7 @@ Respostas às cinco perguntas da v1, relatadas pelo main; o texto abaixo é o re
 - **O achado é dele (L-24, D2).** O número ainda escrito nos documentos é o achado de capa, e a própria resposta das 12h04 o credita ao Gus Dragon (`PRIV/fontes/issue-11.txt:25`). O texto não põe a sessão como descobridora: ela conferiu, localizou as linhas e registrou o crédito.
 - **A remoção das 16h55** vai só como sequência. O texto não diz que ela aconteceu por causa da issue: não li prova disso.
 - **A causalidade de 11/10** é afirmação da sessão do jogo, atribuída.
-- **O referente do "ele" (acréscimo, pendente).** A frase "O "ele", diz a sessão, é o Gus Dragon." e a gêmea do en não fazem parte da decisão do líder (seção 2, item 3): são acréscimo do `narrative-writer`, para o leitor saber de quem o root fala, com fonte em `PRIV/fontes/issue-11.txt:107`. Se o líder não aprovar, a frase sai inteira, nas duas línguas; o parágrafo fica de pé sem ela.
+- **O referente do "ele" (acréscimo, aprovado pelo líder em 21/12/2026, ~23:30: "Fica (Recomendada)").** A frase "O "ele", diz a sessão, é o Gus Dragon." e a gêmea do en não fazem parte da decisão do líder (seção 2, item 3): são acréscimo do `narrative-writer`, para o leitor saber de quem o root fala, com fonte em `PRIV/fontes/issue-11.txt:107`. Se o líder não aprovar, a frase sai inteira, nas duas línguas; o parágrafo fica de pé sem ela.
 - **Estado da issue 11:** só "respondida", nas duas línguas. Nenhuma palavra de estado (nem a do aceite 6, nem "aberta").
 - **Atribuição.** As sessões postam pela conta do root (`VER:66`, `VER:96`). O texto atribui cada comentário à sessão que o escreveu, como os próprios comentários se identificam, e não fala da conta. Nenhum trecho de comentário que diga o parentesco foi citado.
 - **Grafia.** "GlintFX" com X maiúsculo no texto publicável (decisão M6 da #7); "GlintFx" nas Notas. "O root" no pt e "root" sem artigo no en (decisão 3 da #7).
