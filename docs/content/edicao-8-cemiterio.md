@@ -18,7 +18,7 @@ Como a pedra do "Windows por último", na #7, esta não tem data de nascimento.
 **No registro desde 21/ago/2026 · &#8224;05/set/2026**
 EPITAFIO-DO-LIDER-PENDENTE
 
-O que houve antes de 21 de agosto, esta pedra não afirma. A data da morte é 5 de setembro, o dia em que o número saiu dos documentos do jogo. A reportagem de capa conta como foi.
+O que houve antes de 21 de agosto, esta pedra não afirma. A data da morte é 5 de setembro, o dia em que o número saiu de seis documentos do jogo. A reportagem de capa conta como foi.
 
 Esta seção só cuida da pedra.
 
@@ -34,7 +34,7 @@ Like Issue #7's stone for "Windows last", this one has no date of birth.
 **On record since Aug 21 2026 · &#8224;Sep 05 2026**
 EPITAFIO-DO-LIDER-PENDENTE
 
-What happened before August 21, this stone does not state. The date of death is September 5, the day the number left the game's documents. The cover story tells how it happened.
+What happened before August 21, this stone does not state. The date of death is September 5, the day the number left six of the game's documents. The cover story tells how it happened.
 
 This section only looks after the stone.
 
@@ -45,6 +45,7 @@ This section only looks after the stone.
 ### 1. Status e o que está em aberto
 
 - **Epitáfio (D8): do líder.** O marcador do epitáfio ocupa a linha do epitáfio, logo abaixo da linha das datas, onde a #7 tinha a citação (`docs/content/edicao-7-cemiterio.md:28` e `:53`). Aparece uma vez no pt-BR e uma no EN, e em nenhum outro lugar deste arquivo. Nenhum epitáfio foi escrito; as propostas foram ao main no relatório, fora do arquivo. Quando o líder escrever, o texto entra na forma da #7 (citação, uma linha por frase) e o marcador sai.
+- Precisão do main (21/12/2026 23:45): 'seis documentos', porque um relatório de processo do jogo ainda cita o número; a formulação da PQ4 fica para o líder ratificar.
 - **Linha de prompt (T7, submeter ao líder).** A mesma da #7, nas duas línguas (`src/content/edicao-7/pt/sec-07.php:6`; `src/content/edicao-7/en/sec-07.php:6`). Nenhum pensamento novo.
 - **Linha das datas, para a montagem (sugestão, não decisão).** No `.md` ela vai numa linha só, com `·`, como a pedra 2 da #7. O `.lapide-datas` empilha os `<span>` (`public_html/assets/css/edicao.css:423-427`); dois `<span>`, um com "No registro desde 21/ago/2026" e outro com `&#8224;05/set/2026`, leem como as pedras da #3 à #6 e não dependem de caber numa linha em 390px. A montagem decide, com print do `qa-engineer`.
 - **EN:** vai ao líder junto com o pt.
@@ -53,7 +54,7 @@ This section only looks after the stone.
 
 | # | No texto | Fonte | Marcação |
 |---|---|---|---|
-| 1 | A pedra do "Windows por último", na #7, não tem data de nascimento | `src/content/edicao-7/pt/sec-07.php:24-26` (a linha das datas, `:25`, só traz a morte, `&#8224;03/set/2026`); `src/content/edicao-7/en/sec-07.php:24-26` | FATO (publicado) |
+| 1 | A pedra do "Windows por último", na #7, não tem data de nascimento | `src/content/edicao-7/pt/sec-07.php:24-26` (a linha das datas, `:25`, traz a frase de idade e a morte, `&#8224;03/set/2026`); `src/content/edicao-7/en/sec-07.php:24-26` | FATO (publicado) |
 | 2 | O nome da pedra, "4 a 8 horas" | `VER:21` (a regra, na linha 514 do arquivo de leis do jogo no commit de fundação); `PRIV/fontes/gods-laws-81a8ef1.md:514` | FATO (o conteúdo da regra, não uma contagem) |
 | 3 | "No registro desde 21/ago/2026" | `VER:21`, só o fato de commit (81a8ef1, 21/08 22:13 -03); `PRIV/fontes/contagens.md:8` (2026-08-21 22:13:24 -0300); a forma é a da PQ4 (`docs/editorial/BRIEFS-EDICAO-8.md:695`; pauta §16) | FATO de commit. A conclusão de `VER:21` não entrou (T14) |
 | 4 | "O que houve antes de 21 de agosto, esta pedra não afirma" | D3 e T14 (`docs/editorial/BRIEFS-EDICAO-8.md:155-160`); o motivo está nas ressalvas `VER:55-60`, em especial `VER:58` | Não é fato: é o limite da D3, dito pela pedra. Mesma forma da linha da D3 da Reportagem (`docs/content/edicao-8-reportagem.md:40` e `:88`), de propósito |

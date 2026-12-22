@@ -39,7 +39,7 @@ Só que o número que o Gus Dragon pôs em dúvida tinha caído da regra, não d
 
 Às 14h21, a sessão do jogo respondeu e apontou onde o número tinha entrado no registro. O registro mostra isto: a regra do número, chamada C-15, chegou ao repositório do jogo (o lugar onde o projeto e o histórico dele ficam guardados) no primeiro commit, na sexta, 21 de agosto, às 22h13, transcrita junto com um grupo de regras sobre o que o jogo não é. O que houve antes de 21 de agosto, esta reportagem não afirma.
 
-Às 16h55, um commit no repositório do jogo tirou o número de sete linhas, em seis documentos. Caído desde 28 de agosto, ele saiu dos documentos naquele sábado.
+Às 16h55, um commit no repositório do jogo tirou o número de sete linhas, em seis documentos. Caído desde 28 de agosto, ele saiu desses seis documentos naquele sábado.
 
 ### Domingo, 11 de outubro
 
@@ -87,7 +87,7 @@ At 1:11 PM, the session of GlintFX, the code library the game runs on, added wha
 
 At 2:21 PM, the game's session answered and pointed to where the number had entered the record. The record shows this: the rule with the number, called C-15, reached the game's repository (the place where the project and its history are kept) in the first commit, on Friday, August 21, at 10:13 PM, transcribed together with a group of rules about what the game is not. What happened before August 21, this story does not state.
 
-At 4:55 PM, a commit in the game's repository took the number out of seven lines, in six documents. Fallen since August 28, it left the documents that Saturday.
+At 4:55 PM, a commit in the game's repository took the number out of seven lines, in six documents. Fallen since August 28, it left those six documents that Saturday.
 
 ### Sunday, October 11
 
