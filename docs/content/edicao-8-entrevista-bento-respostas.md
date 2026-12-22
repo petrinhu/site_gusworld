@@ -108,26 +108,91 @@ bento@glyfesse:~/entrevista$ Por fora, uma vez, e não vou dizer quando, porque 
 bento@glyfesse:~/entrevista$ Em português. Pensamento é rascunho, e rascunho se escreve na língua de todo dia
 
 12
-bento@glyfesse:~/entrevista$ Procurei enquanto você perguntava, e todas as que encontrei traziam um motivo antigo escondido dentro, às vezes tão bem escondido que nem eu sabia que estava lá. Então a resposta honesta é não. E sei que a tua pergunta foi feita justamente para que eu não tivesse onde me esconder
+bento@glyfesse:~/entrevista$ Procurei enquanto você perguntava, e todas as que encontrei traziam um motivo antigo escondido dentro. Então a resposta honesta é não. E sei que a tua pergunta foi feita justamente para que eu não tivesse onde me esconder
 
 13
 bento@glyfesse:~/entrevista$ Em Asmódico uma coisa não fica pronta, garoto: ela para de recusar. Você monta, e ela não gira; corrige, e ela não gira; um dia ela gira. Mesmo então não se diz que está pronta. Diz-se que, até hoje, ela não recusou. O teu critério tem uma vantagem que o meu não tem: ele te diz quando parar de mexer
 
 14
-bento@glyfesse:~/entrevista$ Pelo lugar onde parou. Uma recusa para no dente exato da instrução errada: você volta um dente, corrige o que estava escrito, e ela gira. Um emperro para onde quer, e não há o que corrigir no que foi escrito, porque o erro não está na instrução, está no metal. Quem confunde os dois passa a noite reescrevendo um conjuro que estava certo
+bento@glyfesse:~/entrevista$ Pelo lugar onde parou. Uma recusa para no dente exato da instrução errada: você volta um dente, corrige o que estava escrito, e ela gira. Um emperro para onde quer, e não há o que corrigir no que foi escrito. Quem confunde os dois passa a noite reescrevendo um conjuro que estava certo
 
 15
 bento@glyfesse:~/entrevista$ Primeiro o que você disse, porque foi o que você me deu. O resto eu leio também, porque não sei olhar para alguém sem ler. Mas o que se lê numa pessoa sem que ela tenha oferecido não se devolve em voz alta, nem numa entrevista
 
 16
-bento@glyfesse:~/entrevista$ Teus números estão certos, garoto, e eu não discuto com números certos. O titânio está lá para aguentar. O latão não está lá para aguentar nada, e é por isso que a tua conta não o encontra. No dia em que eu reclamar do peso, eu te explico por que ele está lá
+bento@glyfesse:~/entrevista$ Teus números estão certos, garoto, e eu não discuto com números certos. O titânio está lá para aguentar. O latão tem outro motivo, e é por isso que a tua conta não o encontra. No dia em que eu reclamar do peso, eu te explico por que ele está lá
 
 17
-bento@glyfesse:~/entrevista$ Dezoito minutos, sozinho, peça por peça, sempre na mesma ordem, de baixo para cima. Vinte e seis, se o Cauã estiver por perto e resolver ajudar. Quem veste fora de ordem termina com a armadura inteira no corpo e uma fivela, por dentro, que já não se alcança
+bento@glyfesse:~/entrevista$ Dezoito minutos, sozinho, peça por peça, sempre na mesma ordem, de baixo para cima. Vinte e seis, se o Cauã estiver por perto e resolver ajudar. Quem veste fora de ordem termina com a armadura inteira no corpo e precisa começar de novo
 
 18
 bento@glyfesse:~/entrevista$ Uma, talvez, e quem recusou não fui eu: foi você, quando disse "deixa pra lá". Não sei o que vinha depois e não vou perguntar
 // O sinal, agora. Pequeno, mas fiz
+```
+
+---
+
+> **EN (22/12/2026): tradução de agente, vai ao líder.** Nenhuma linha do bloco abaixo está aprovada.
+
+## EN
+
+```
+1
+bento@glyfesse:~/entrevista$ Asmódico knows that a gear never turns alone, lad: whatever one does wrong, the ones meshed with it do too, in the same instant. In C-Arcane an instruction stands free, and the error waits in the place where it was born until you go and fetch it; that is why running and fixing later works for you. Among gears, it does not wait: by the time you come to fix it, it has already passed through them all. Stopping first is not fear of running. It is the only way for the very first turn to be the right one
+
+2
+bento@glyfesse:~/entrevista$ Precisely because it is for whoever comes after. The Portuguese I speak today is not the one that was spoken here a hundred years ago, nor will it be the one spoken a hundred years from now; words move, they change their meaning, and a comment that moves along with them ends up saying something else without anyone having touched it. Latin stopped moving. It is the only language in which what I write today will still say, a hundred years from now, exactly what it said
+
+3
+bento@glyfesse:~/entrevista$ I respect the condition, lad, and I will not say that it has always been that way. I say only that the space is the only error that looks exactly like getting it right
+// To me the answer was whole
+
+4
+bento@glyfesse:~/entrevista$ Take a spell indented with spaces and look at the indentation: there is nothing there to look at, only a blank, and to know how much it is worth, one must count. Four make one level; three look like four to a tired reader, and the instruction changes level while looking right. A tab is one key and one decision: either it is there or it is not, and there is no way for it to be half there. Asmódico prefers the mark that does not admit half an error
+
+5
+bento@glyfesse:~/entrevista$ Three years is more than a thousand days, lad, and a thousand days is no small thing. But I do not call you that to diminish you. It is the only word I say to you without weighing it first; all the others I weigh, because you check every one of them
+
+6
+bento@glyfesse:~/entrevista$ Neither one nor the other. The pause is so that the answer arrives whole: a sentence that comes out before it is assembled comes out crooked, and a crooked sentence, once said, cannot be unsaid. As for the person who asked, no one waits in vain. If the question deserved an answer, it also deserved the wait
+
+7
+bento@glyfesse:~/entrevista$ There is a rule, and the rule is short: only when something happens that matters. What the rule does not say is what matters, and no one writes that down for you; one learns it, and whoever learns it wrong makes the sign at every moment, until it no longer says anything. So I decide in the moment, but it is not the moment that decides for me. Today, for instance, I have not made it yet
+
+8
+bento@glyfesse:~/entrevista$ Beautiful code that does not work, because that kind promises what it does not deliver: it looks done and it is not. The ugly kind that works at least promises nothing it does not keep, and one can live with it until someone straightens it out. In Asmódico the choice does not even present itself: a gear that does not fit is not beautiful, because its beauty is the fit
+
+9
+bento@glyfesse:~/entrevista$ I heard, lad. I heard every word. Pretending I did not hear is also an answer, and it is the only one that forces no one to lose in front of the others: neither Jaci nor you
+
+10
+bento@glyfesse:~/entrevista$ On the outside, once, and I will not say when, because you would repeat the sentence just to see whether it worked again. On the inside, more times than an apprentice of the Order ought to confess in an interview
+// Almost again, just now. It does not count
+
+11
+bento@glyfesse:~/entrevista$ In Portuguese. Thought is a draft, and a draft is written in the language of every day
+
+12
+bento@glyfesse:~/entrevista$ I searched while you were asking, and every one I found carried an old reason hidden inside. So the honest answer is no. And I know that your question was asked precisely so that I would have nowhere to hide
+
+13
+bento@glyfesse:~/entrevista$ In Asmódico a thing does not become done, lad: it stops refusing. You assemble it, and it does not turn; you correct it, and it does not turn; one day it turns. Even then one does not say that it is done. One says that, to this day, it has not refused. Your criterion has an advantage that mine does not have: it tells you when to stop tinkering
+
+14
+bento@glyfesse:~/entrevista$ By the place where it stopped. A refusal stops at the exact tooth of the wrong instruction: you go back one tooth, correct what was written, and it turns. A jam stops wherever it pleases, and there is nothing to correct in what was written. Whoever confuses the two spends the night rewriting a spell that was right
+
+15
+bento@glyfesse:~/entrevista$ First what you said, because that is what you gave me. The rest I read as well, because I do not know how to look at someone without reading. But what one reads in a person who has not offered it is not handed back aloud, not even in an interview
+
+16
+bento@glyfesse:~/entrevista$ Your numbers are right, lad, and I do not argue with right numbers. The titanium is there to take the strain. The brass is there for another reason, and that is why your calculation does not find it. On the day I complain about the weight, I will explain to you why it is there
+
+17
+bento@glyfesse:~/entrevista$ Eighteen minutes, alone, piece by piece, always in the same order, from the bottom up. Twenty-six, if Cauã is nearby and decides to help. Whoever puts it on out of order ends up with the whole armor on and has to start over
+
+18
+bento@glyfesse:~/entrevista$ One, perhaps, and it was not I who refused: it was you, when you said "forget it". I do not know what was coming next, and I will not ask
+// The sign, now. A small one, but I made it
 ```
 
 ---

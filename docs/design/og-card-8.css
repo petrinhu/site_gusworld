@@ -1,0 +1,58 @@
+/* docs/design/og-card-8.css: o que e' PROPRIO da Edicao #8 "Pronto Nao E Pronto":
+   o painel da direita e' a CAPA da edicao, a arte gerada no Grok (fichas de
+   papel pautado, uma circulada, e um monitor antigo com um visto ciano). O PNG
+   public_html/assets/edicao-8/capa-pronto.png (1200x1200, quadrado, sem
+   metadados) e' o mesmo arquivo que vira `frame` da edicao em data/edicoes.php.
+
+   Mesmo painel da #7 (og-card-7.css): `image-rendering: pixelated` e' a regra
+   herdada de .capa-frame/.ed-frame/.lt-item-frame (edicao.css).
+
+   O chassi (navy, scanlines, wordmark, tagline, rodape) vive em og-card.css.
+   Compartilhado pelo par pt/en: og-card-8.html e og-card-8-en.html. So o TEXTO
+   difere entre os dois; o desenho e' este, um so'. */
+
+  /* dek aprovado (docs/content/edicao-8-copies-curtas.md, bloco Dek), palavra
+     por palavra. Corpo de 28px, como nas #6 e #7, para a escala ser igual. */
+  .tagline { font-size: 28px; line-height: 1.32; text-wrap: balance; }
+
+  /* ── O PAINEL: a tela onde a capa aparece ─────────────────────────────────── */
+  .tela {
+    position: absolute;
+    z-index: 2;
+    right: 84px; top: 165px;
+    width: 300px; height: 300px;
+    border: 2px solid var(--borda);
+    background: var(--navy);
+    box-shadow:
+      inset 0 0 40px rgba(0,0,0,.5),
+      0 0 0 6px rgba(13,21,32,.6),
+      0 0 34px rgba(77,217,232,.20);
+  }
+
+  .tela .interior { position: absolute; inset: 0; overflow: hidden; }
+
+  /* a arte inteira: quadrado contra quadrado, sem recorte nem sobra */
+  .tela .frame {
+    position: absolute;
+    left: 0; top: 0;
+    width: 300px; height: 300px;
+    image-rendering: pixelated;
+  }
+
+  /* scanlines locais: dentro da moldura a varredura e' mais forte (igual #2 a #7) */
+  .tela .varredura {
+    position: absolute; inset: 0;
+    background: repeating-linear-gradient(
+      to bottom,
+      rgba(0,0,0,0) 0px,
+      rgba(0,0,0,0) 2px,
+      rgba(0,0,0,.22) 3px,
+      rgba(0,0,0,0) 4px
+    );
+  }
+
+  /* vinheta interna mais leve que a da #5 */
+  .tela .vinheta {
+    position: absolute; inset: 0;
+    box-shadow: inset 0 0 34px 6px rgba(13,21,32,.5);
+  }

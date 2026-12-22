@@ -261,7 +261,7 @@ return [
     // colofão da §19 ("todos os direitos reservados"); (2) declarar o uso de IA em ARTE,
     // não só em código, NOMEANDO a ferramenta; (3) zero defesa por intenção ("a IA é
     // ferramenta, o criativo é do criador") e zero defesa por credencial. Declarar é a defesa.
-    'rodape_licenca'    => 'Código do site: Apache 2.0. Texto e arte da revista: todos os direitos reservados, exceto obras de terceiros creditadas no Expediente. Feito com IA: o código com Claude; o texto rascunhado com agentes de IA e revisado pelo editor; a arte com PixelLab (sprites; logo, gerado), Grok Imagine (logo, tratado; pôster, gerado) e Tripo3D (pôster 3D).',
+    'rodape_licenca'    => 'Código do site: Apache 2.0. Texto e arte da revista: todos os direitos reservados, exceto obras de terceiros creditadas no Expediente. Feito com IA: o código com Claude; o texto rascunhado com agentes de IA e revisado pelo editor; a arte com PixelLab (sprites; logo, gerado), Grok Imagine (logo, tratado; pôster da #7, gerado; capa da #8, gerada com prompt de Claude) e Tripo3D (pôster 3D da #2). O pôster da #8 foi desenhado por um programa de exemplo do GlintFX, uma biblioteca escrita com agentes de IA.',
     'rodape_contato'    => 'Fale com a redação',
     // link do rodapé para a Política de Privacidade (REMED-LGPD) — presente em
     // todo rodapé, nos dois idiomas.

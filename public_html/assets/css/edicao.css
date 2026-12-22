@@ -3171,3 +3171,11 @@ html.lightbox-aberto{overflow:hidden}
   .ed8-janela30-chk:checked ~ .ed8-janela30-janela .ed8-janela30-cel:nth-child(n+2){display:none}
 }
 /* <<< ED8 JANELA 30 (fim) <<< */
+
+/* >>> ED8 M6 (inicio) >>> */
+/* §13 da #8 · pôster deitado (640 x 480). Variante de 4:3 de .chapa.retrato, só para
+   o modificador .deitada, que só a #8 usa: #5 a #7 não mudam. A imagem é desenhada
+   pelo programa de exemplo (não é pixel art), então não herda image-rendering:pixelated. */
+.conteudo .enc .chapa.deitada{aspect-ratio:4/3; background:var(--tinta-preta)}
+.conteudo .enc .chapa.deitada img{display:block; width:100%; height:100%; object-fit:contain}
+/* <<< ED8 M6 (fim) <<< */

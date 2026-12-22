@@ -40,7 +40,7 @@ gus@glyfesse:~/entrevista$ bento, por que você me chama de garoto? são só tr�
 /* eu chamo ele de bento. ele me chama de garoto. a conta não fecha, e eu já conferi duas vezes */
 
 gus@glyfesse:~/entrevista$ você sempre para um tempão antes de responder. é pra pensar, ou é pra quem perguntou ficar esperando?
-/* eu também paro antes de responder, um segundo, pra ver se a resposta vai assustar quem ouve. a dele é mais comprida. eu medi. não vou dizer quanto */
+/* eu também paro antes de responder, um segundo. a dele é mais comprida. eu medi. não vou dizer quanto */
 
 gus@glyfesse:~/entrevista$ e o sinal do compilador no peito: tem regra pra quando fazer, ou você decide na hroa?
 // eu tentei achar o padrão. ainda não achei, e isso me incomoda
@@ -77,6 +77,68 @@ gus@glyfesse:~/entrevista$ ...deixa pra la. quanto tempo você leva pra vestir a
 
 gus@glyfesse:~/entrevista$ das perguntas de hoje, teve alguma que o asmódico teria recusado?
 /* essa fica aberta. se ele recusar, pelo menos eu vou saber que foi recusa e não silêncio */
+```
+
+---
+
+> **EN (22/12/2026): tradução de agente, vai ao líder.** Nenhuma linha do bloco abaixo está aprovada.
+
+## EN
+
+```
+gus@glyfesse:~/entrevista$ i wanted to start with what we argue about the most, but not to argue: c-arcane optimizes before it makes a mistake and asmódico refuses before it makes a mistake. optimizing i udnerstand, it's what i do all day. refusing i still haven't really understood. what does asmódico know that makes it prefer stopping to running and fixing it later?
+/* long question on purpose, as always. except with him the trick runs backwards: the more i explain, the longer the answer comes back */
+
+gus@glyfesse:~/entrevista$ another thing ive never understood: comments are there so whoever comes after can understand the code. why are yours in latin?
+// he's going to answer in latin. i know he is
+
+gus@glyfesse:~/entrevista$ and tabs instead of spaces: what's the technical reason? and you can't answer "because it's always been that way"
+// if he answers that, the point's mine
+
+gus@glyfesse:~/entrevista$ huh?
+/* i understood the beginning and i understood the end. the middle had so many subordinate clauses it overflowed my stack... asking again is annoying, pretending i understood is worse */
+
+gus@glyfesse:~/entrevista$ bento, why do you call me lad? theres only a three year difference
+/* i call him bento. he calls me lad. the math doesn't add up, and i've already checked twice */
+
+gus@glyfesse:~/entrevista$ you always pause for ages before answering. is it to think, or is it to keep the person who asked waiting?
+/* i pause before answering too, for one second. his is longer. i measured. i'm not saying by how much */
+
+gus@glyfesse:~/entrevista$ and the sign of the compiler on your chest: is there a rule for when to make it, or do you decide in the momnet?
+// i tried to find the pattern. i haven't found it yet, and that bothers me
+
+gus@glyfesse:~/entrevista$ what bothers you more: ugly code that works, or beautiful code that doesn't work?
+// it's a trap. any answer makes one of us look bad
+
+gus@glyfesse:~/entrevista$ when jaci takes my side in the language argumnet, you pretend you didn't hear. did you hear?
+/* she already told me seeing him sulk is a bonus. i'm not going to tell him that. maybe i will */
+
+gus@glyfesse:~/entrevista$ have you ever laughed at something i said? for real, on the outside?
+// i don't think so. i'd remember
+
+gus@glyfesse:~/entrevista$ do you think in latin or in portuguese?
+/* silly question, i know. but half of what i think already comes out in c-arcane, and i never asked anyone if it's the same for other people */
+
+gus@glyfesse:~/entrevista$ is there anything new, acutally new, that you like without needing an old reason to like it?
+// if he says none, i believe him. if he takes a while to say none, i don't
+
+gus@glyfesse:~/entrevista$ in c-arcane, if it compiled without complaining and the measurement checked out, it's done. in asmódico, when is something done?
+/* for me done is a number: compiled, measured, checked out. i never asked him what done is when the answer isn't a number */
+
+gus@glyfesse:~/entrevista$ and when an asmódico spell stops in silence, how do you know if it refused or if it just jammed?
+/* in c-arcane, crashing and refusing give different messages. in asmódico both arrive as the same silence... i don't know how to read that silence, and he does */
+
+gus@glyfesse:~/entrevista$ when you keep looking at me for a long time before answering, are you reading what i said, or are you reading me?
+// there aren't any gears in this one. i took them all out
+
+gus@glyfesse:~/entrevista$ changing the subejct: the brass in your armor weighs almost twice as much as the titanium and, for the same weight, it can take a lot less. why is it there?
+// density i know how to calculate. the rest of this conversation, i don't
+
+gus@glyfesse:~/entrevista$ ...forget it. how long does it take you to put on the whole armor?
+// this one's only about armor. i swear it's only about armor
+
+gus@glyfesse:~/entrevista$ out of today's questions, was there one asmódico would have refused?
+/* i'm leaving this one open. if he refuses, at least i'll know it was a refusal and not silence */
 ```
 
 ---
