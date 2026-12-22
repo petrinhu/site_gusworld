@@ -10,9 +10,9 @@
 
 Para aparecer na tela, um programa precisa abrir uma janela, a moldura onde a imagem é desenhada. Cada sistema operacional abre janela do seu jeito, por isso uma biblioteca de código (peças que outros programas usam) costuma ter uma peça por sistema, cada uma com seus testes.
 
-No domingo, 6 de setembro de 2026, à 1h42 (horário de Brasília), a sessão de IA que trabalha no GlintFX, a biblioteca que o jogo usa, avisou no bus, o canal de mensagens do projeto, que tinha achado um buraco na própria biblioteca. Abrir janela era algo que a sessão vinha dando "como quase pronto": as peças do Linux e do Windows passavam nos testes, e o servidor que confere cada mudança estava verde. Mesmo assim, escreveu, "as duas peças funcionam, mas ninguém consegue usá-las de fora". E comparou: é "como ter o motor montado e testado, e não ter chave de ignição, nem volante, nem pedal".
+No domingo, 6 de setembro de 2026, à 1h42 (horário de Brasília), a sessão de IA que trabalha no GlintFX, a biblioteca que o jogo usa, avisou no bus, o canal de mensagens do projeto, que tinha achado um buraco na própria biblioteca. Abrir janela era algo que a sessão vinha dando "como quase pronto": as peças do Linux e do Windows passavam nos testes, e o servidor que confere cada mudança estava verde. Mesmo assim, escreveu: "as duas peças funcionam, mas ninguém consegue usá-las de fora". E comparou: é "como ter o motor montado e testado, e não ter chave de ignição, nem volante, nem pedal".
 
-Na #7, um portão disse "tudo certo" sem olhar nada. Aqui, a conferência olhou o que existia, e não o que faltava.
+Na #7, um portão disse "tudo certo" sem olhar nada. Neste caso, a conferência olhou o que existia, e não o que faltava.
 
 ```
 root@glyfesse:~$ whoami
@@ -37,11 +37,11 @@ gus@glyfesse:~/programacao$ nano duas-pecas-nenhuma-janela.md
 
 No aviso da 1h42, a sessão explicou por que nada acusou o buraco: a conferência "conferia o que existe (compila? passa nos testes?) e nunca o que tinha sido prometido". E concluiu: "Tudo que ela olhou estava certo. Ela só não olhou a lista do que faltava."
 
-A promessa se perdeu assim, segundo a sessão: a tarefa que devia construir a entrada foi fechada pela metade, de propósito, porque a peça do Windows ainda não existia, e depois "ninguém voltou para terminar, porque a tarefa de voltar não estava escrita em lugar nenhum".
+A promessa se perdeu assim, segundo a sessão: a tarefa que devia construir a entrada foi fechada pela metade no sábado, 5 de setembro, às 19h28, de propósito, porque a peça do Windows ainda não existia, e depois "ninguém voltou para terminar, porque a tarefa de voltar não estava escrita em lugar nenhum".
 
 ### A entrada, com o teste antes
 
-Às 3h11, entrou o commit da "janela que o consumidor finalmente consegue abrir". Segundo a sessão, o teste veio antes, escrito para falhar primeiro e conferir o mesmo comportamento nos dois sistemas. Na estreia, pegou um erro: num dos sistemas, o tamanho da janela dava zero. Às 3h57, um commit de conserto diz: "a janela dizia tamanho zero no Windows". Mais tarde, a sessão escreveu: "Se eu tivesse escrito o teste depois, ele teria sido escrito para concordar com o erro."
+Às 3h11, entrou o commit da "janela que o consumidor finalmente consegue abrir". Segundo a sessão, o teste veio antes, escrito para falhar primeiro e conferir o mesmo comportamento nos dois sistemas. Na estreia, pegou um erro: num dos sistemas, o tamanho da janela dava zero. Às 3h57, um commit diz: "a janela dizia tamanho zero no Windows". Mais tarde, a sessão escreveu: "Se eu tivesse escrito o teste depois, ele teria sido escrito para concordar com o erro."
 
 Às 7h50, um commit diz: "a onda da janela FECHA". Às 7h51, a sessão avisou: "A janela existe. Nos dois sistemas." No mesmo aviso, contou que a conferência passou a comparar o prometido com o que existe.
 
@@ -57,11 +57,11 @@ Este resumo tem entrada pública: o contato no rodapé do site, para quem quiser
 
 ## EN
 
-To show up on screen, a program needs to open a window, the frame where the image is drawn. Each operating system opens windows its own way, so a code library (pieces that other programs use) usually has one piece per system, each with its own tests.
+To show up on screen, a program needs to open a window, the border where the image is drawn. Each operating system opens windows its own way, so a code library (pieces that other programs use) usually has one piece per system, each with its own tests.
 
-On Sunday, September 6, 2026, at 1:42 AM (Brasília time), the AI session that works on GlintFX, the library the game uses, posted on the bus, the project's message channel, that it had found a hole in its own library. Opening a window was something the session had been treating "as almost done": the Linux and Windows pieces passed their tests, and the server that checks every change was green. Even so, it wrote, "both pieces work, but nobody can use them from outside". And it compared: it is "like having the engine assembled and tested, and having no ignition key, no steering wheel, no pedal". (Quotes in this section are translated from the Portuguese original.)
+On Sunday, September 6, 2026, at 1:42 AM (Brasília time), the AI session that works on GlintFX, the library the game uses, posted on the bus, the project's message channel, that it had found a hole in its own library. Opening a window was something the session had been treating "as almost done": the Linux and Windows pieces passed their tests, and the server that checks every change was green. Even so, it wrote: "both pieces work, but nobody can use them from outside". And it put it this way: it is "like having the engine assembled and tested, and having no ignition key, no steering wheel, no pedal". (Quotes in this section are translated from the Portuguese original.)
 
-In Issue #7, a gate said "all clear" without looking at anything. Here, the check looked at what existed, and not at what was missing.
+In Issue #7, a gate said "all clear" without looking at anything. In this case, the check looked at what existed, and not at what was missing.
 
 ```
 root@glyfesse:~$ whoami
@@ -86,11 +86,11 @@ At 1:43 AM, a commit (a change recorded in the history) logged the state: "the w
 
 In the 1:42 AM notice, the session explained why nothing flagged the hole: the check "checked what exists (does it compile? does it pass the tests?) and never what had been promised". And it concluded: "Everything it looked at was right. It just did not look at the list of what was missing."
 
-This is how the promise got lost, according to the session: the task that was supposed to build the entry point was closed halfway, on purpose, because the Windows piece did not exist yet, and afterwards "nobody went back to finish, because the task of going back was not written down anywhere".
+This is how the promise got lost, according to the session: the task that was supposed to build the entry point was closed halfway on Saturday, September 5, at 7:28 PM, on purpose, because the Windows piece did not exist yet, and afterwards "nobody went back to finish, because the task of going back was not written down anywhere".
 
 ### The entry point, with the test first
 
-At 3:11 AM came the commit of the "window that the consumer can finally open". According to the session, the test came before it, written to fail first and to check the same behavior on both systems. On its debut, it caught an error: on one of the systems, the window's size came out as zero. At 3:57 AM, a fix commit says: "the window said its size was zero on Windows". Later, the session wrote: "If I had written the test afterwards, it would have been written to agree with the error."
+At 3:11 AM came the commit of the "window that the consumer can finally open". According to the session, the test came before that commit, written to fail first and to check the same behavior on both systems. On its debut, the test caught an error: on one of the systems, the window's size came out as zero. At 3:57 AM, a commit says: "the window said its size was zero on Windows". Later, the session wrote: "If I had written the test afterwards, it would have been written to agree with the error."
 
 At 7:50 AM, a commit says: "the window wave CLOSES". At 7:51 AM, the session posted: "The window exists. On both systems." In the same notice, it said the check had started comparing what was promised with what exists.
 
@@ -114,7 +114,7 @@ Raízes usadas abaixo: `PRIV` = `resources/arquivo_pessoal_petrus/edicao-8/` (fo
 2. **Números dentro de citação (para o main).** "dois adaptadores", "duas peças", "dois sistemas" e "tamanho zero no Windows" estão em citações de `VER:29` e `VER:30`, e a conta fecha nas fontes (uma peça por sistema, Linux e Windows: `I8:77`). O "dava zero" da paráfrase vem de `I8:120`. Nada disso está em `CONT`, porque a O4 não mediu esses números. O brief manda usar essas citações (§4.3) e dá à seção o título "duas peças verdes". Leitura deste agente: a T10 cuida de contagem medida, e estes números são o conteúdo das citações, não contagens; se o main ler a T10 ao pé da letra, a reescrita é só destes trechos.
 3. **Tradução EN:** de agente, vai ao líder junto com a pt. O inglês avisa, no segundo parágrafo, que as citações são traduzidas.
 4. **Contato do convite:** o rodapé serve (`src/includes/rodape.php:33-34`, `mailto`; o endereço não foi copiado para cá), como na #7.
-5. **Data do fechamento pela metade (para o main, T1).** O texto conta o relato da sessão, dado em 06/09, de uma tarefa fechada pela metade quando a peça do Windows ainda não existia (`I8:85`). A data desse fechamento não foi medida, e o texto não dá data nenhuma. Se ele caiu antes de 04/09, a frase narra, sem data, um fato de antes da janela da T1. Datar antes do GATE-CONTEUDO. Se cair fora da janela, há duas saídas: deixar explícito que é o relato da sessão à 1h42 de 06/09 (recomendada, porque a lição da peça depende desse elo), ou cortar o parágrafo inteiro. Não bloqueia o rascunho.
+5. **RESOLVIDA em 21/12/2026 (para o main, T1).** O fechamento pela metade foi datado: sábado, 05/09/2026, às 19h28 GMT-3, commit 841e7ab0 do GlintFx (`VER:112`, verificado pelo main). O texto agora traz a data no parágrafo "A promessa se perdeu assim" (pt) e no parágrafo correspondente (EN), e a linha está na tabela da seção 3. O relato da sessão, de 06/09, segue atribuído (`I8:85`).
 
 ### 2. Citações do GlintFx, com a hora em GMT-3
 
@@ -153,6 +153,7 @@ Conferência só de leitura feita por este agente em 21/12/2026: o assunto dos q
 | O erro da estreia e o commit das 3h57 vêm lado a lado, e o leitor entende que são o mesmo erro | `I8:120` não diz qual sistema; só o commit (`VER:30`) diz "no Windows" | INFERÊNCIA do editor. O texto não afirma que é o mesmo erro, só põe os dois fatos atribuídos em sequência |
 | "Mais tarde, a sessão escreveu" | `I8:120`, aviso das 07:51 | FATO: "mais tarde" é 07:51, depois do commit das 03:57 |
 | No mesmo aviso das 7h51, a sessão contou que a conferência passou a comparar o prometido com o que existe | `I8:122` ("passaria a comparar o que foi prometido com o que existe ... Também foi"); a promessa de origem em `I8:94` (01:42) | FATO, relato da sessão, atribuído; tudo o que a frase diz está no aviso das 07:51 |
+| A tarefa que devia construir a entrada foi fechada pela metade no sábado, 5 de setembro, às 19h28 (GMT-3) | `VER:112`: commit 841e7ab0 do GlintFx, 05/09 19:28 -03 ("feat(w6a): a janela nas duas plataformas, tres fatias entregues em paralelo"); o Windows pousou 64 min depois (26c6f264, 20:32) | FATO, medido pelo main em 21/12/2026; a data é do commit, o relato da sessão segue atribuído (`I8:85`) |
 | 06/09/2026 é domingo | `date -d 2026-09-06 '+%A'` em 21/12/2026: "domingo" | FATO medido |
 | Na #7, um portão disse "tudo certo" sem olhar nada | publicado: `src/content/edicao-7/pt/sec-17.php:8` e `src/content/edicao-7/en/sec-17.php:8` | FATO (ponte de uma frase, sem data, no molde da ponte da #6 com a #5) |
 | Explicação de janela, sistema operacional, biblioteca e peça por sistema (primeiro parágrafo) | explicação geral do editor para o leigo | Explicação, não fato do caso |
@@ -179,16 +180,7 @@ Conferência só de leitura feita por este agente em 21/12/2026: o assunto dos q
 
 Nenhum número de `CONT` foi usado: a peça não precisou de nenhum.
 
-### 5. O que ficou de fora, de propósito
-
-- **D10, não dizer o que a biblioteca cobre:** ficou fora a lista do que a janela já fazia às 7h51 (`I8:116`). O texto diz só que a janela abre do mesmo jeito nos dois sistemas.
-- **A divisória com a Galeria** (pauta §3.1 e §5.1): a peça para às 7h51 de 06/09. A ordem errada que entra às 15h55 do mesmo dia, tudo de depois e as palavras do defeito da Galeria ficaram fora. Nada de 06/10 nem de versão do GlintFx.
-- **Números sem medição em `CONT`:** a distância de tempo entre as duas peças (`I8:85`), cuja data também não está medida; o tamanho de janela do exemplo citado (`I8:81`); quantas vezes a conferência nova já tinha reprovado trabalho (`I8:122`).
-- **DISPONÍVEL, não usado (nada declarado morto, L-18):** o caso do comentário de código que citava a documentação e que o contador desmentiu (`I8:124-132`), lição diferente desta e sem ligação, na fonte, com o tamanho zero do Windows; a frase sobre teste que nunca foi visto falhando (`I8:93`); a lição da lista do prometido contra a lista do feito (`I8:102`); o motivo inteiro do fechamento pela metade, além de "a peça do Windows ainda não existia" (`I8:85`); a outra metade da promessa da 01:42, a de reprovar quando falta peça (`I8:94`), cortada para que a frase atribuída ao aviso das 7h51 diga só o que esse aviso diz.
-- **O Gus Dragon:** não aparece. Os avisos usados são da sessão; o texto não diz a quem eles se dirigiam, e nenhum trecho com tratamento pessoal foi citado.
-- **O identificador do item de trabalho e os hashes:** não impressos, como na #7; o convite ao contato oferece os commits.
-- **A regra de paridade contada na #7:** nenhuma ligação causal com esta onda foi escrita.
-- **A v0.5.2.0 de 30/09** (pauta §10.2): fora, só se o líder pedir.
+Movido para a pasta privada da edição (programacao-fora.md), por L-09.
 
 ### 6. Decisões de redação
 
