@@ -760,3 +760,9 @@ A terceira linha faz o Firefox usar só fontes do sistema, que já estão na má
 ### Resultado do M7, segunda rodada (22/12/2026, 11:09, GMT-3, rodado pelo Caetano)
 
 **Veredito: PASSA.** Com o CSS do HEAD 6f16caf, que já inclui o bloco ED8 QA-RENDER, os 8 pares da #6 e da #7 saíram com hash igual, e o par #5 en 1280 também. Nos outros três pares da #5, as únicas diferenças são faixas de 4 px nas barras de rolagem das caixas de código, dentro do adendo da #5. O limite declarado continua o mesmo, e as fotos ficam em /var/tmp/qa-ed8m7b/.
+
+### Decisões do líder, 22/12/2026 ~11:40 (Editorial)
+- Versão: "A, como está (Recomendada)". Crédito: "Crédito completo (Recomendada)". Nome: "Só o Bento (Recomendada)". Inglês: "Aprovar (Recomendada)".
+
+### Ordem do líder, 22/12/2026 11:31 (GATE-GO)
+- Verbatim: "autorizo push/merge/tag/deploy". A ordem de serviço segue a §1.5 do PIPELINE-EDICAO: render final, prova final, virada da ficha com o uptime, deploy e, depois do deploy, o post do X, que vai ao líder para aprovar e que só ele posta.
