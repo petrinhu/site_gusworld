@@ -590,3 +590,4 @@ Cada item vem com a recomendação do main. Nada aqui bloqueia o resto da produ�
 |---|---|---|---|
 | F1 | Aprovar a redação das 4 linhas do Gus na Programação (pt e en), que seguem a fórmula das #4 a #7, e o texto da desculpa do root | `docs/content/edicao-8-programacao.md`, pt nas linhas 18 a 29 e 54, en nas linhas 67 a 78 e 103 | Aprovar como está |
 | F2 | Tradução EN da Programação, feita por agente | mesmo arquivo | Aprovar depois da revisão |
+| F3 | Perguntas do Gus ao Bento, v1: 18 perguntas. São 6 escolhas: (1) refrões novos x as frases da #7; (2) a pausa da P6, com motivo; (3) o tema nas P13, P14 e P18; (4) a citação da Jaci (#5) na P9; (5) o "hã?" na P4; (6) o Bento dentro do círculo do Gus | `docs/content/edicao-8-entrevista-bento-perguntas.md` | (1) manter os novos; (2) manter; (3) manter; (4) manter; (5) na P4; (6) sim. As respostas do Bento só são escritas depois dessa aprovação |
