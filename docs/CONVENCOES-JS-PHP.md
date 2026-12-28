@@ -4,7 +4,7 @@
 
 ## Camadas (CONTRACT §5 aplicado a JS)
 - **Lógica pura ≠ DOM.** A lógica de um mini-app (colisão, interpolação, mapeamento de tecla, máquina de estado) vive em **módulo puro** — sem `document`/`window`/`canvas` — **testável em isolamento** por `node --test`. O DOM/canvas/eventos são a **casca impura** que consome o módulo.
-- Referência viva: `docs/design/mockups/js/quadradinho-core.js` (puro) ↔ o `<script>` do mock (casca). Todo mini-app novo segue esse padrão (é o que torna a DoD "testes verdes" possível).
+- Referência viva: `public_html/assets/js/quadradinho-core.js` (puro, com teste em `tests/quadradinho-core.test.js`) ↔ `quadradinho.js` (casca). Todo mini-app novo segue esse padrão (é o que torna a DoD "testes verdes" possível).
 
 ## `file://` e Firefox (Gecko)
 - Mockups abrem via **`file://`** no Firefox do líder. **ES modules (`import`/`export`) quebram no `file://`** por CORS.
