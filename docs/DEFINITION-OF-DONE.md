@@ -13,10 +13,10 @@ Uma **peça** (página, seção, mini-app, ou mock que vira produção) só est�
 - [ ] **Zero terceiro por padrão** (sem CDN/Google Fonts/analytics/embed que vaze o IP do visitante — AUD-LGPD) e **zero segredo** (CONTRACT §8).
 - [ ] **Sem spoiler e sem nome de menor** (só "Gus"/"Gus Dragon") em arquivo, `alt-text`, nome-de-arquivo **ou mensagem de commit** (imutável, irreversível — ver AUD-SPOILER).
 - [ ] **Commit Conventional Commits** citando o **ID do item** do `TODO.md` (frescor: o hook `todo_sync` depende do ID na mensagem).
-- [ ] **`scripts/preci.sh` passa** (testes + higiene) antes do push.
+- [ ] **`scripts/preci.sh` passa** (segredo e nome de menor) antes do push, e o **CI fecha verde** (testes).
 
 ---
 
 ### Fora do escopo desta DoD (por decisão, não esquecimento)
-- Testes/auditorias travados por stack (SQLi, CVE/SCA, CI, carga, SAST) → entram no **`D-STACK`**. Hoje o site é estático + JS mínimo, sem backend (`ZERO-DADO`).
+- Testes/auditorias travados por stack (SQLi, CVE/SCA, carga, SAST) → entram no **`D-STACK`**. Hoje o site é estático + JS mínimo, sem backend (`ZERO-DADO`).
 - **SAFe/ART/PI** (AGILE §15-21) **não se aplica** — projeto solo; seria "cerimônia parasitária" (AGILE §15.2). O que se usa da AGILE aqui: DoD, INVEST, WSJF/ondas (via a skill `/tab_pendencias`).

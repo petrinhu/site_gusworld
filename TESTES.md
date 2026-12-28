@@ -1,7 +1,7 @@
 # TESTES.md — site_gusworld
 
 > **Status:** v0.1 (2026-07-15). **Parcial por decisão do líder:** cobre só o que **independe de stack**.
-> A stack está em aberto (`D-STACK`) — framework de teste, CI, SAST e runner entram quando ela fechar.
+> A stack está em aberto (`D-STACK`) — framework de teste, SAST e runner entram quando ela fechar.
 > Manual do projeto. O board é o `TODO.md`; o conceito é `docs/design/conceito.md`.
 
 ---
@@ -25,7 +25,19 @@ E o critério de sucesso **não é métrica** (ver `conceito.md` §4): *"se apen
 
 ## Comando da suite
 
-`scripts/testes.sh` roda todo `tests/*.test.php` e `tests/*.test.js`, um arquivo por vez, e imprime as contagens; `scripts/testes.sh --autoteste` prova que o próprio portão reprova o que deve reprovar. O `scripts/preci.sh` chama o primeiro.
+`scripts/testes.sh` roda todo `tests/*.test.php` e `tests/*.test.js`, um arquivo por vez, e imprime as contagens; `scripts/testes.sh --autoteste` prova que o próprio portão reprova o que deve reprovar. Quem roda a suite é o CI; o gancho de push não roda teste.
+
+## CI
+
+`.github/workflows/ci.yml`, under the rule of T15 of the testing manual. Only the job `final` needs to be required on `main`.
+
+- **Every run:** gitleaks reads the whole history.
+- **The suite** runs on PHP 8.3, the version production serves, and Node 22, when something a test reads has changed. When the hosting moves to another PHP, change `php-version` in the same week.
+- **Text:** the texts that no test opens are listed in `FORA`, in `.github/ci_modo.py`, and changing them runs no test. A test that starts to read one of them takes it out of the list. `docs/content/` is read by tests and stays out of it.
+- **Tests of the mockups** (`docs/design/mockups/js/`) run when that folder changes.
+- **Selection by file** (`SELECIONA`) is off: turn it on when the suite passes 2 min. Today, selecting would cost more than running.
+- **The minor's name is not checked in the cloud.** `scripts/preci.sh`, run by the pre-push hook, checks it on the machine that has the list, together with secrets. Without the list the push is blocked.
+- Do not write `[skip ci]` in a commit message: it also skips the secret scan.
 
 ---
 
@@ -94,6 +106,6 @@ Estes nascem quando a peça nascer, mas ficam registrados desde já:
 
 ## O que entra quando a stack fechar (`D-STACK`)
 
-Framework de teste, runner, CI (host único GitHub desde 2026-07-25; **este projeto ainda não tem workflow** em `.github/workflows/`, o gate hoje é local via `scripts/preci.sh`), SAST/lint, teste de integração, e — **se e somente se** houver backend — SQLi, flood/rate-limit, e teste de carga.
+Framework de teste, runner, SAST/lint, teste de integração, e — **se e somente se** houver backend — SQLi, flood/rate-limit, e teste de carga.
 
 **Hoje o site não tem backend nem coleta dado** (`ZERO-DADO`), então essa faixa inteira está vazia por decisão, não por esquecimento.
