@@ -31,7 +31,7 @@ E o critério de sucesso **não é métrica** (ver `conceito.md` §4): *"se apen
 
 `.github/workflows/ci.yml`, under the rule of T15 of the testing manual. Only the job `final` needs to be required on `main`.
 
-- **Every run:** gitleaks reads the whole history.
+- **Every push, of any branch or tag, and every pull request:** gitleaks reads the whole history (`.github/workflows/secrets.yml`).
 - **The suite** runs on PHP 8.3, the version production serves, and Node 22, when something a test reads has changed. When the hosting moves to another PHP, change `php-version` in the same week.
 - **Text:** the texts that no test opens are listed in `FORA`, in `.github/ci_modo.py`, and changing them runs no test. A test that starts to read one of them takes it out of the list. `docs/content/` is read by tests and stays out of it.
 - **Drafts have no test** (`docs/design/mockups/`): the piece that goes live has its own, in `tests/`.
