@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# .githooks/pre-push - roda o gate scripts/preci.sh antes de todo `git push`.
+# .githooks/pre-push - roda o portao de privacidade scripts/preci.sh antes de todo `git push`.
 #
 # Quem liga: scripts/instalar-gancho.sh grava .git/hooks/pre-push com uma linha
 # que executa ESTE arquivo. Nao use `core.hooksPath` local (sobrepoe o global e
