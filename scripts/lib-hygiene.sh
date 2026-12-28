@@ -9,11 +9,22 @@
 # Ver docs/DEFINITION-OF-DONE.md e docs/CONVENCOES-JS-PHP.md.
 
 HYGIENE_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-HYGIENE_BLOCKLIST="${HYGIENE_BLOCKLIST:-$HYGIENE_DIR/.name-blocklist}"
+
+# Git ignores the list, so a linked worktree has no copy: the one in the main tree
+# is used there. With neither, the path does not exist and the caller blocks.
+hygiene_blocklist_path() {
+  local comum
+  if [[ ! -f "$HYGIENE_DIR/.name-blocklist" ]] &&
+     comum="$(git -C "$HYGIENE_DIR" rev-parse --path-format=absolute --git-common-dir 2>/dev/null)"; then
+    printf '%s' "$(dirname "$comum")/scripts/.name-blocklist"
+  else
+    printf '%s' "$HYGIENE_DIR/.name-blocklist"
+  fi
+}
+HYGIENE_BLOCKLIST="${HYGIENE_BLOCKLIST:-$(hygiene_blocklist_path)}"
 
 # Ecoa os padroes ERE de nome bloqueado, um por linha (ignora #comentario e
-# linhas vazias). Sai com 1 se a lista local nao existir - o chamador decide
-# se avisa (pre-push) ou bloqueia (deploy de producao, fail-safe).
+# linhas vazias). Sai com 1 se a lista local nao existir: o chamador bloqueia.
 hygiene_name_patterns() {
   [[ -f "$HYGIENE_BLOCKLIST" ]] || return 1
   grep -vE '^[[:space:]]*(#|$)' "$HYGIENE_BLOCKLIST" || true

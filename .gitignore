@@ -45,3 +45,6 @@ resources/referencias/
 # repositorio do glintfx (Projects/loucura_c_asm/docs/); esta copia e registro
 # LOCAL, por decisao do lider. Fica no disco, fora do git.
 docs/arquivo/RELATORIO-2026-08-16-ecosistema-gus-e-glintfx.md
+
+# Agent worktrees: only code lives here, never committed.
+.worktrees/
