@@ -31,7 +31,6 @@ jobs:
       testes: ${{ steps.decidir.outputs.testes }}
       fechamento: ${{ steps.decidir.outputs.fechamento }} # no such job here; `final` requires the answer
       cve: ${{ steps.decidir.outputs.cve }} # same
-      base: ${{ steps.decidir.outputs.base }} # proven commit
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with: {ref: "${{ github.event.pull_request.head.sha || github.sha }}", fetch-depth: 0}
@@ -71,22 +70,13 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
-        with: {ref: "${{ github.event.pull_request.head.sha || github.sha }}", fetch-depth: 0}
+        with: {ref: "${{ github.event.pull_request.head.sha || github.sha }}"}
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with: {node-version: "22"}
       - uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # 2.41.0
         with: {php-version: "8.3", coverage: none} # the version production runs
       - name: Tests
         run: bash scripts/testes.sh
-      - name: Tests of the mockups, when they changed
-        env:
-          BASE: ${{ needs.modo.outputs.base }}
-        run: |
-          if [ -n "$BASE" ] && git diff --quiet "$BASE" HEAD -- docs/design/mockups/js/; then
-            echo "unchanged since $BASE"
-          else
-            node --test 'docs/design/mockups/js/**/*.test.js'
-          fi
 
   final:
     needs: [modo, protecao, testes]

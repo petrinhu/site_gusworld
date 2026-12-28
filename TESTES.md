@@ -34,7 +34,7 @@ E o critério de sucesso **não é métrica** (ver `conceito.md` §4): *"se apen
 - **Every run:** gitleaks reads the whole history.
 - **The suite** runs on PHP 8.3, the version production serves, and Node 22, when something a test reads has changed. When the hosting moves to another PHP, change `php-version` in the same week.
 - **Text:** the texts that no test opens are listed in `FORA`, in `.github/ci_modo.py`, and changing them runs no test. A test that starts to read one of them takes it out of the list. `docs/content/` is read by tests and stays out of it.
-- **Tests of the mockups** (`docs/design/mockups/js/`) run when that folder changes.
+- **Drafts have no test** (`docs/design/mockups/`): the piece that goes live has its own, in `tests/`.
 - **Selection by file** (`SELECIONA`) is off: turn it on when the suite passes 2 min. Today, selecting would cost more than running.
 - **The minor's name is not checked in the cloud.** `scripts/preci.sh`, run by the pre-push hook, checks it on the machine that has the list, together with secrets. Without the list the push is blocked.
 - Do not write `[skip ci]` in a commit message: it also skips the secret scan.

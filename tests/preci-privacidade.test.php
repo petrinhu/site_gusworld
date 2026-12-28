@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 /**
  * tests/preci-privacidade.test.php - the privacy gate that runs before every push
- * (.githooks/pre-push and scripts/preci.sh), in throwaway repositories. The name on
- * the list is invented: the real list never leaves its machine and is never read here.
+ * (.githooks/pre-push and scripts/preci.sh) and the name check of scripts/deploy.sh,
+ * in throwaway repositories. Nothing is deployed. The name on the list is invented: the real list never leaves its machine and is never read here.
  *   php tests/preci-privacidade.test.php
  */
 
@@ -99,5 +99,29 @@ eq(0, $rc, 'clean linked worktree passes: ' . $out);
 file_put_contents($base . '/ligada/pagina.txt', NOME . "\n");
 [$rc] = rodar_gancho($base . '/ligada');
 eq(1, $rc, 'name in the linked worktree: push blocked');
+
+// 6. the name check of deploy.sh. Only that block runs, cut from the script: never the deploy itself.
+preg_match('/^# --- 2\. higiene.*?(?=^# --- 3\.)/ms', (string) file_get_contents(RAIZ . '/scripts/deploy.sh'), $m);
+$bloco = $m[0] ?? '';
+verdadeiro(str_contains($bloco, 'hygiene_name_ere'), 'deploy: the name check was found in the script');
+verdadeiro(preg_match('/\b(rsync|ssh|curl)\b/', $bloco) === 0, 'deploy: the block that runs here reaches no server');
+foreach ([
+    'clean' => [$lista, 'a diagonal line', 0],
+    'name-alone' => [$lista, NOME, 1],
+    'name-beside-ordinary-word' => [$lista, 'a diagonal of ' . NOME, 1],
+    'broken-list' => [NOME . "(\n", 'nothing to see', 1],
+    'missing-list' => [null, 'nothing to see', 1],
+] as $caso => [$conteudo, $linha, $esperado]) {
+    $dir = "{$base}/deploy-{$caso}";
+    repo_com_gate($dir, $conteudo, "nothing to see\n");
+    foreach (['public_html', 'src', 'data'] as $pasta) {
+        mkdir("{$dir}/{$pasta}");
+    }
+    file_put_contents($dir . '/src/pagina.php', $linha . "\n");
+    file_put_contents($dir . '/bloco.sh', "set -euo pipefail\nROOT=\"\$PWD\"\ndie(){ echo \"\$*\" >&2; exit 1; }\n" . $bloco);
+    [$rc, $out] = sh('cd ' . escapeshellarg($dir) . ' && bash bloco.sh');
+    eq($esperado, $rc, "deploy {$caso}: exit code");
+    verdadeiro(stripos($out, NOME) === false, "deploy {$caso}: the output does not carry the name");
+}
 
 terminar();

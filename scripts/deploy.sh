@@ -66,9 +66,13 @@ command -v ssh   >/dev/null || die "ssh nao encontrado."
 # NAO fica neste script rastreado. Ver scripts/lib-hygiene.sh.
 source "$ROOT/scripts/lib-hygiene.sh"
 if _ere="$(hygiene_name_ere)"; then
-  if grep -rniE "$_ere" public_html/ src/ data/ 2>/dev/null | grep -qv -i 'iago'; then
-    die "HIGIENE: nome real de menor encontrado no conteudo a subir. Deploy abortado."
-  fi
+  _rc=0
+  grep -rqiE -e "$_ere" public_html/ src/ data/ 2>/dev/null || _rc=$?
+  case $_rc in
+    0) die "HIGIENE: nome real de menor encontrado no conteudo a subir. Deploy abortado." ;;
+    1) ;; # nothing found
+    *) die "HIGIENE: a busca do nome de menor falhou (grep saiu $_rc). Deploy abortado (fail-safe)." ;;
+  esac
 else
   die "HIGIENE: scripts/.name-blocklist ausente - nao da pra verificar nome de menor. Deploy abortado (fail-safe)."
 fi
