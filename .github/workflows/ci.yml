@@ -65,7 +65,7 @@ jobs:
 
   testes:
     needs: modo
-    if: needs.modo.outputs.testes != ''
+    if: needs.modo.outputs.testes != 'false' # empty is a lost answer: runs the suite
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
