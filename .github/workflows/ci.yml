@@ -1,0 +1,101 @@
+# Minimal CI: tests what changed since the last proven commit; in doubt, tests everything.
+# The site has no dependencies, so there is no vulnerability job and no daily run. The minor's name is
+# not checked here: the list never leaves the owner's machine, where the pre-push hook checks it.
+name: CI
+
+on:
+  push: {branches: [main], tags: ["v*"]}
+  pull_request: {branches: [main]}
+  workflow_dispatch:
+
+permissions: {contents: read}
+
+# A new push cancels the previous run of the same PR. Main, tags and manual runs are never cancelled.
+concurrency:
+  group: ci-${{ github.event_name == 'pull_request' && github.ref || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+defaults:
+  run:
+    shell: bash
+
+# Every checkout uses the commit of the branch, not the merge that GitHub simulates: the commit
+# recorded in the run is then exactly the tree tested, which ci_modo.py relies on. The merge is
+# tested by the push to main. Never expand an expression inside `run:`; pass it through `env:`.
+jobs:
+  modo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions: {contents: read, actions: read}
+    outputs:
+      testes: ${{ steps.decidir.outputs.testes }}
+      fechamento: ${{ steps.decidir.outputs.fechamento }} # no such job here; `final` requires the answer
+      cve: ${{ steps.decidir.outputs.cve }} # same
+      base: ${{ steps.decidir.outputs.base }} # proven commit
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with: {ref: "${{ github.event.pull_request.head.sha || github.sha }}", fetch-depth: 0}
+      - id: decidir
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: python3 .github/ci_modo.py decidir
+
+  # Secrets and privacy: in every run, whatever the change.
+  protecao:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with: {ref: "${{ github.event.pull_request.head.sha || github.sha }}", fetch-depth: 0}
+      # The binary, not the action: the action reads only part of a PR, and nothing on a tag.
+      - name: Secrets in the whole history
+        env:
+          VERSAO: "8.30.1" # changes together with the checksum
+          SHA256: 551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb
+        run: |
+          cd "$RUNNER_TEMP"
+          curl -fsSL --retry 3 -o gitleaks.tgz "https://github.com/gitleaks/gitleaks/releases/download/v${VERSAO}/gitleaks_${VERSAO}_linux_x64.tar.gz"
+          echo "$SHA256  gitleaks.tgz" | sha256sum -c
+          tar -xzf gitleaks.tgz gitleaks
+          cd "$OLDPWD"
+          "$RUNNER_TEMP/gitleaks" git --no-color --redact --exit-code 1 . 2>&1 | tee "$RUNNER_TEMP/gitleaks.log"
+          grep -Eq '(^|[^0-9])[1-9][0-9]* commits scanned' "$RUNNER_TEMP/gitleaks.log" ||
+            { echo "gitleaks scanned no commit"; exit 1; }
+
+  testes:
+    needs: modo
+    if: needs.modo.outputs.testes != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with: {ref: "${{ github.event.pull_request.head.sha || github.sha }}", fetch-depth: 0}
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with: {node-version: "22"}
+      - uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # 2.41.0
+        with: {php-version: "8.3", coverage: none} # the version production runs
+      - name: Tests
+        run: bash scripts/testes.sh
+      - name: Tests of the mockups, when they changed
+        env:
+          BASE: ${{ needs.modo.outputs.base }}
+        run: |
+          if [ -n "$BASE" ] && git diff --quiet "$BASE" HEAD -- docs/design/mockups/js/; then
+            echo "unchanged since $BASE"
+          else
+            node --test 'docs/design/mockups/js/**/*.test.js'
+          fi
+
+  final:
+    needs: [modo, protecao, testes]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with: {ref: "${{ github.event.pull_request.head.sha || github.sha }}"}
+      - env:
+          NEEDS: ${{ toJSON(needs) }}
+        run: python3 .github/ci_modo.py conferir
