@@ -1,6 +1,7 @@
 # Minimal CI: tests what changed since the last proven commit; in doubt, tests everything.
 # The site has no dependencies, so there is no vulnerability job and no daily run. The minor's name is
 # not checked here: the list never leaves the owner's machine, where the pre-push hook checks it.
+# Secrets are in secrets.yml. In the branch protection, require the jobs `final` and `protecao`.
 name: CI
 
 on:
@@ -38,12 +39,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
-          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+          BASE: ${{ github.event.pull_request.base.sha }}
         run: python3 .github/ci_modo.py decidir
-
-  # Secrets: in every run, whatever the change.
-  protecao:
-    uses: ./.github/workflows/secrets.yml
 
   testes:
     needs: modo
@@ -61,7 +58,7 @@ jobs:
         run: bash scripts/testes.sh
 
   final:
-    needs: [modo, protecao, testes]
+    needs: [modo, testes]
     if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 5
