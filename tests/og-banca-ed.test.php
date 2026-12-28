@@ -24,6 +24,7 @@ declare(strict_types=1);
  */
 
 require_once __DIR__ . '/../src/lib/render-banca.php';
+require_once __DIR__ . '/apoio/acervo.php';
 
 $falhas = 0;
 $n = 0;
@@ -73,8 +74,8 @@ eq(null, og_card_banca([['numero' => 8, 'og_image' => null]], null), 'mais nova 
 // ═══ 2. A FIAÇÃO REAL (a banca renderizada de ponta a ponta) ═════════════════
 /**
  * Renderiza a home num idioma com o `?ed=` dado (null = sem parâmetro).
- * O 3º parâmetro é o seam de teste do render_banca() (null = o dado real): só
- * o usa o guard anti-rascunho lá embaixo, que precisa de um rascunho COM card.
+ * O 3º parâmetro é o seam de teste do render_banca() (null = o dado real): quem
+ * depende de qual é a mais nova ou de um rascunho usa o acervo inventado.
  */
 function render_com_ed(?string $ed, string $idioma = 'pt', ?array $edicoes = null): string
 {
@@ -121,17 +122,13 @@ $com_abc = render_com_ed('abc');
 $com_tra = render_com_ed('../etc/passwd');
 $com_tag = render_com_ed('<script>alert(1)</script>');
 
-// O dado real de hoje (2026-12-22): as OITO publicadas têm card próprio — a
-// #8 (a mais nova) ganhou o dela; a #7 tem o dela; a #6 tem o dela; a #5 tem o dela; a #4 tem o do
-// Rosto e a Voz; a #3 tem o do Quadrado Azul; a #2 tem o da Arquitetura; a #1
-// declara o card de lançamento, que por coincidência é o MESMO arquivo que o
-// head.php usa de default. O rascunho da vez é a #9 (o exemplo de drip que o
-// data/edicoes.php mantém de propósito) — é ela que exercita o guard
-// anti-rascunho, mais abaixo.
-// ⚠️ Como ninguém mais está sem card, os dois caminhos de FALLBACK deixaram de
-// ter fixture no dado real: eles são cobertos por fixture no bloco "GUARD DO
-// DEFAULT" lá embaixo. Sem isso, o default só seria exercitado por lixo de URL.
-eq($base . '/assets/edicao-8/og-edicao-8.jpg', og_do_html($sem), 'sem parâmetro → o card da mais nova (#8): a porta da frente mostra o que acabou de sair');
+// Os permalinks (?ed=1, 2, 3) e o lixo de URL usam o dado real: os posts já
+// publicados apontam para eles, e uma edição nova não os muda. O que depende de
+// qual é a mais nova, de um rascunho ou de uma edição sem card usa o acervo
+// inventado: três publicadas, a #903 na frente, e o rascunho #904.
+$acervo = acervo_inventado();
+$inv_pt = render_com_ed(null, 'pt', $acervo);
+eq($base . '/assets/og-edicao-3.jpg', og_do_html($inv_pt), 'sem parâmetro → o card da mais nova (#903): a porta da frente mostra o que acabou de sair');
 eq($base . '/assets/og-edicao-2.jpg', og_do_html($com_2), '?ed=2 → o card da #2');
 // ⚠️ MENSAGEM CORRIGIDA (era "?ed=1 (sem card próprio) → o default"): a #1
 // DECLARA `og_image` desde 2026-07-25. O arquivo bate com o default, então o
@@ -164,7 +161,8 @@ $total_publicadas = count($capas_reais);
 
 eq('/assets/og-launch.jpg', (string) ($por_numero[1]['og_image'] ?? ''), 'pré-condição: a #1 DECLARA card próprio, e ele é o mesmo arquivo do default');
 eq('/assets/og-launch.jpg', og_card_banca($capas_reais, '1'), '?ed=1 RESOLVE no card da #1 (não-null): não é o default agindo por coincidência');
-eq('/assets/edicao-8/og-edicao-8.jpg', og_card_banca($capas_reais, null), 'link nu → resolve no card da mais nova (#8), sem passar pelo default');
+eq($capas_reais[0]['og_image'], og_card_banca($capas_reais, null), 'link nu → resolve no card da mais nova do dado real');
+eq($base . ($capas_reais[0]['og_image'] ?? '/assets/og-launch.jpg'), og_do_html($sem), 'e é esse o card que a home de verdade serve');
 
 eq($base . '/assets/og-launch.jpg', og_do_html($com_99), '?ed=99 (não existe) → default');
 eq($base . '/assets/og-launch.jpg', og_do_html($com_abc), '?ed=abc → default');
@@ -212,84 +210,46 @@ eq(corpo_do_html($sem), corpo_do_html($com_tag), '?ed=<script> renderiza o corpo
 
 // e a estante lista as MESMAS edições (o `?ed=` só toca meta tag)
 $conta = static fn (string $html): int => substr_count($html, 'class="ed folha"');
-eq($total_publicadas, $conta($sem), "a banca de hoje mostra {$total_publicadas} capas publicadas (#8, #7, #6, #5, #4, #3, #2, #1)");
+eq($total_publicadas, $conta($sem), "a banca de hoje mostra as {$total_publicadas} capas publicadas");
 eq($conta($sem), $conta($com_2), '?ed=2 não muda a quantidade de capas');
 eq($conta($sem), $conta($com_3), '?ed=3 não muda a quantidade de capas');
 
 // ── O GUARD ANTI-RASCUNHO: um rascunho não vaza card nem folha ──────────────
-// A #8 era o fixture deste guard enquanto era rascunho; ela foi PUBLICADA
-// (decisão editorial), então o guard mudou de fixture, não de valor: rascunho
-// continua tendo que ficar fora da banca e fora do `?ed=`.
-// ⚠️ A #9 (o rascunho deliberado do dado) nasce SEM card, e sem card o `?ed=9`
-// cairia no default DE QUALQUER JEITO — inclusive com o filtro anti-rascunho
-// quebrado, o que faria este teste passar sem testar nada. Por isso o card é
-// injetado AQUI, em memória, com um nome que não existe em lugar nenhum: assim
-// a ÚNICA coisa que segura esse card fora do HTML é o estado 'rascunho'.
-// ($edicoes_reais e $por_numero já vêm do bloco "RESOLVEU × CAIU NO DEFAULT".)
-eq('rascunho', (string) ($por_numero[9]['estado'] ?? ''), 'pré-condição: a #9 é o rascunho que serve de fixture deste guard');
+// O rascunho inventado (#904) tem card e data mais nova que todas: a ÚNICA coisa
+// que o segura fora do HTML é o estado 'rascunho'.
+$rasc_904 = render_com_ed('904', 'pt', $acervo);
 
-const CARD_VAZAMENTO = '/assets/og-rascunho-NAO-DEVE-VAZAR.jpg';
-$com_rascunho_com_card = [];
-foreach ($edicoes_reais as $e) {
-    if ((int) $e['numero'] === 9) {
-        $e['og_image'] = CARD_VAZAMENTO;
-    }
-    $com_rascunho_com_card[] = $e;
-}
+eq($base . '/assets/og-launch.jpg', og_do_html($rasc_904), '?ed=904 (RASCUNHO com card) → default: o drip não vaza pelo permalink');
+eq(false, str_contains($rasc_904, 'og-edicao-4'), 'o card do rascunho não aparece em NENHUM lugar do HTML (?ed=904)');
+eq(false, str_contains($inv_pt, 'og-edicao-4'), 'nem no link nu: o rascunho nunca é a "mais nova" da vitrine');
+eq(3, $conta($rasc_904), '?ed=904 (rascunho) não faz a #904 aparecer na estante (segue em 3 folhas)');
+eq(3, $conta($inv_pt), 'o rascunho não entra na estante nem sem parâmetro');
 
-$rasc_9   = render_com_ed('9', 'pt', $com_rascunho_com_card);
-$rasc_sem = render_com_ed(null, 'pt', $com_rascunho_com_card);
-
-eq($base . '/assets/og-launch.jpg', og_do_html($rasc_9), '?ed=9 (RASCUNHO com card) → default: o drip não vaza pelo permalink');
-eq(false, str_contains($rasc_9, 'NAO-DEVE-VAZAR'), 'o card do rascunho não aparece em NENHUM lugar do HTML (?ed=9)');
-eq(false, str_contains($rasc_sem, 'NAO-DEVE-VAZAR'), 'nem no link nu: o rascunho nunca é a "mais nova" da vitrine');
-eq($total_publicadas, $conta($rasc_9), "?ed=9 (rascunho) não faz a #9 aparecer na estante (segue em {$total_publicadas} folhas)");
-eq($total_publicadas, $conta($rasc_sem), 'o rascunho não entra na estante nem sem parâmetro');
-
-// ── O GUARD DO DEFAULT: os dois fallbacks, que perderam o fixture real ──────
-// Até 2026-08-04 o dado real exercitava sozinho os dois caminhos de fallback,
-// porque havia edição publicada SEM card (a #3 era uma). Com todas as publicadas
-// declarando card, o default passou a ser alcançado só por lixo de URL (?ed=abc
-// e companhia) — e lixo de URL exercita o ramo "não casou com ninguém", que é
-// OUTRO ramo. Os dois abaixo ficariam sem cobertura no HTML renderizado, e a
-// regressão típica deles é justamente a que o `?ed=` existe para impedir: cair
-// no card da MAIS NOVA e reescrever o preview de um post já publicado.
-// Fixture pelo mesmo seam do guard anti-rascunho: cópia do dado real, sem card.
-$sem_o_card_da = static function (array $edicoes, int $numero): array {
-    $saida = [];
-    foreach ($edicoes as $e) {
-        if ((int) $e['numero'] === $numero) {
-            unset($e['og_image'], $e['capa_en']);
-        }
-        $saida[] = $e;
-    }
-
-    return $saida;
-};
+// ── O GUARD DO DEFAULT: os dois fallbacks de uma edição sem card ────────────
+// Lixo de URL exercita o ramo "não casou com ninguém". Aqui é o OUTRO ramo, e a
+// regressão típica dele é a que o `?ed=` existe para impedir: cair no card da
+// MAIS NOVA e reescrever o preview de um post já publicado.
 
 // (a) a MAIS NOVA sem card próprio → o link nu cai no default do head.php.
-//     Se caísse na "próxima que tenha card", sairia o og-edicao-7.jpg.
-$fix_mais_nova = $sem_o_card_da($edicoes_reais, 8);
+//     Se caísse na "próxima que tenha card", sairia o og-edicao-2.jpg.
+$fix_mais_nova = sem_card($acervo, 903);
 eq($base . '/assets/og-launch.jpg', og_do_html(render_com_ed(null, 'pt', $fix_mais_nova)), 'mais nova SEM card → link nu cai no default (não busca a próxima que tenha)');
 eq($base . '/assets/og-launch.jpg', og_do_html(render_com_ed(null, 'en', $fix_mais_nova)), 'en: idem — o default é o mesmo arquivo nos dois idiomas');
 
 // (b) `?ed=N` de uma PUBLICADA sem card próprio → default fixo, NUNCA o card da
-//     mais nova. A #2 é o fixture certo aqui: o card dela (og-edicao-2.jpg) não
-//     coincide com o default, então o valor esperado só é alcançável pelo
-//     fallback — e o valor da regressão (og-edicao-8.jpg) é distinto dos dois.
-$fix_2  = $sem_o_card_da($edicoes_reais, 2);
-$ed2_og = og_do_html(render_com_ed('2', 'pt', $fix_2));
-eq($base . '/assets/og-launch.jpg', $ed2_og, '?ed=2 (publicada, SEM card) → default fixo');
-eq(false, str_contains($ed2_og, 'og-edicao-8'), 'e o permalink NÃO herda o card da mais nova (o preview do post antigo não se reescreve)');
-eq($total_publicadas, $conta(render_com_ed('2', 'pt', $fix_2)), 'a edição sem card continua na estante (o card ausente não some com a folha)');
+//     mais nova (og-edicao-3.jpg).
+$fix_902 = sem_card($acervo, 902);
+$sem_902 = render_com_ed('902', 'pt', $fix_902);
+eq($base . '/assets/og-launch.jpg', og_do_html($sem_902), '?ed=902 (publicada, SEM card) → default fixo, e não o card da mais nova');
+eq(3, $conta($sem_902), 'a edição sem card continua na estante (o card ausente não some com a folha)');
 
 // ── o gêmeo EN: o card é único, o parâmetro funciona igual ──────────────────
-$en_sem = render_com_ed(null, 'en');
+$en_sem = render_com_ed(null, 'en', $acervo);
 $en_2   = render_com_ed('2', 'en');
 $en_1   = render_com_ed('1', 'en');
-eq($base . '/assets/edicao-8/og-edicao-8.jpg', og_do_html($en_sem), 'en: sem parâmetro → o card da mais nova, em PORTUGUÊS (o social não tem idioma)');
-eq(og_do_html($sem), og_do_html($en_sem), 'en: o card do link nu é o MESMO do pt (o card não tem idioma)');
-eq(false, str_contains(og_do_html($en_sem), '-en.jpg'), 'en: a variante inglesa da capa (og-edicao-8-en) NÃO vaza para a meta tag');
+eq($base . '/assets/og-edicao-3.jpg', og_do_html($en_sem), 'en: sem parâmetro → o card da mais nova, em PORTUGUÊS (o social não tem idioma)');
+eq(og_do_html($inv_pt), og_do_html($en_sem), 'en: o card do link nu é o MESMO do pt (o card não tem idioma)');
+eq(false, str_contains(og_do_html($en_sem), '-en.jpg'), 'en: a variante inglesa da capa (og-edicao-3-en) NÃO vaza para a meta tag');
 eq($base . '/assets/og-edicao-2.jpg', og_do_html($en_2), 'en: ?ed=2 → o mesmo card (o card é único, não tem idioma)');
 // ⚠️ MENSAGEM CORRIGIDA (era "en: ?ed=1 → default"): mesma coincidência de
 // arquivo do caso pt lá em cima — a #1 resolve, não cai no default.
