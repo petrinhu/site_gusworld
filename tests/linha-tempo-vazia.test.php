@@ -23,6 +23,7 @@ declare(strict_types=1);
  */
 
 require_once __DIR__ . '/../src/lib/render-banca.php';
+require_once __DIR__ . '/apoio/acervo.php';
 
 $falhas = 0;
 $n = 0;
@@ -141,34 +142,13 @@ eq(true, str_contains($com_ponto, 'data-num="3"'), 'com pontos: a #3 (publicada,
 eq(true, str_contains($com_ponto, 'data-rotulo='), 'com pontos: o rótulo curto da marca vai no data-*');
 eq(false, str_contains($com_ponto, 'class="lt-vazio"'), 'com pontos: o vazio-com-graça some');
 
-// ═══ 3. O GUARD ANTI-RASCUNHO (mudou de fixture, não de valor) ══════════════
-// A #8 era o rascunho que provava "rascunho não entra na linha". Publicada ela,
-// o fixture passa a ser a #9 — o exemplo de drip que o data/edicoes.php mantém
-// de propósito, e que já nasce com na_linha_tempo => true.
-// ⚠️ A #9 nasce SEM frame (para não spoilar), e edição sem frame não vira ponto
-// de jeito nenhum: o teste passaria mesmo com o filtro anti-rascunho quebrado.
-// Por isso o frame é injetado AQUI, em memória — assim a ÚNICA coisa que segura
-// a #9 fora do scrubber é o estado 'rascunho'.
-$por_numero = [];
-foreach ($edicoes as $e) {
-    $por_numero[(int) $e['numero']] = $e;
-}
-eq('rascunho', (string) ($por_numero[9]['estado'] ?? ''), 'pré-condição: a #9 é o rascunho que serve de fixture deste guard');
-eq(true, ($por_numero[9]['na_linha_tempo'] ?? false) === true, 'pré-condição: a #9 é da era visual (só o estado a segura fora)');
+// ═══ 3. O GUARD ANTI-RASCUNHO ═══════════════════════════════════════════════
+// O rascunho inventado (#904) é visual e tem frame: a ÚNICA coisa que o segura
+// fora do scrubber é o estado 'rascunho'.
+$com_rascunho = secao_linha(html_banca('pt', acervo_inventado()));
 
-$rascunho_visual = [];
-foreach ($edicoes as $e) {
-    if ((int) $e['numero'] === 9) {
-        $e['frame']        = '/assets/frames/edicao-3.png'; // um frame qualquer que exista em disco
-        $e['frame_alt_pt'] = 'frame de teste';
-        $e['frame_alt_en'] = 'test frame';
-    }
-    $rascunho_visual[] = $e;
-}
-$com_rascunho = secao_linha(html_banca('pt', $rascunho_visual));
-
-eq(true, str_contains($com_rascunho, 'data-num="3"'), 'controle: a #3 (publicada) continua sendo ponto da linha');
-eq(false, str_contains($com_rascunho, 'data-num="9"'), 'guard: a #9 (RASCUNHO, visual E com frame) fica fora da linha');
+eq(true, str_contains($com_rascunho, 'data-num="903"'), 'controle: a #903 (publicada) é ponto da linha');
+eq(false, str_contains($com_rascunho, 'data-num="904"'), 'guard: a #904 (RASCUNHO, visual E com frame) fica fora da linha');
 
 if ($falhas > 0) {
     fwrite(STDERR, "\n{$falhas} de {$n} asserções FALHARAM\n");
